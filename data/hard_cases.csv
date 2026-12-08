@@ -1,0 +1,41 @@
+case_id,kind,original,followup_or_reply,refund_reason,label,why
+H01,repeat,"Customer: Where is my order? | AI: It has shipped, tracking RM123GB, 2-4 working days.","Customer: Parcel arrived, thanks! I'm not still waiting for anything, but do you sell hay?",,false,Contains 'still' but is a new question
+H02,repeat,"Customer: Where is my order? | AI: It has shipped, tracking RM123GB.","Customer: Thanks for the receipt you sent, but the parcel itself never turned up.",,true,Polite opener hides an unresolved delivery
+H03,repeat,"Customer: The liner arrived ripped. | AI: Sorry! A free replacement ships today.","Customer: Right, so where is it then? Been five days.",,true,Implicit chase without keywords
+H04,repeat,"Customer: The liner arrived ripped. | AI: Sorry! A free replacement ships today.","Customer: Replacement is perfect. Could I order two more in grey?",,false,Positive outcome then new order
+H05,repeat,"Customer: Can I return the fleece? | AI: Yes, within 30 days. Label emailed.","Customer: Label worked, parcel dropped off. When will the refund land?",,false,Normal next step in the process; not a failed resolution
+H06,repeat,"Customer: Can I return the fleece? | AI: Yes, within 30 days. Label emailed.","Customer: The link in your email gives an error page.",,true,AI's fix did not work
+H07,repeat,"Customer: Which liner fits a 120cm cage? | AI: Our 120cm liner fits, here's the link.","Customer: It fits like a glove. Do you deliver to Ireland?",,false,Recommendation worked; new question
+H08,repeat,"Customer: Which liner fits a 120cm cage? | AI: Our 120cm liner fits, here's the link.","Customer: Measured again and it's about 10cm short on one side.",,true,Recommendation was wrong
+H09,repeat,"Customer: Has my order been sent? | AI: Yes, dispatched yesterday.","Customer: ???",,true,Bare chase message
+H10,repeat,"Customer: Has my order been sent? | AI: Yes, dispatched yesterday.","Customer: Can I add a hay rack to that same order before it arrives?",,false,Mentions same order; new request
+H11,repeat,"Customer: Box was crushed and hay rack bent. | AI: Replacement is on its way at no cost.","Customer: Got the new rack, but the first one you said to keep is now leaking dye on the floor.",,true,Same damaged order; problem persists
+H12,repeat,"Customer: Do you sell timothy hay? | AI: Yes, here's the link.","Customer: You haven't replied to my other email about a VAT invoice.",,false,Contains 'haven't' but different topic
+H13,repeat,"Customer: Where is my parcel? | AI: Tracking RM555GB, due Thursday.","Customer: Thursday came and went.",,true,Implicit chase
+H14,repeat,"Customer: Where is my parcel? | AI: Tracking RM555GB, due Thursday.","Customer: Arrived Thursday as promised. Separate thing: my account login isn't working.",,false,New issue
+H15,repeat,"Customer: Can I return the liners? | AI: Unopened items within 30 days, label emailed.","Customer: Nobody told me I'd pay return postage. That wasn't mentioned.",,true,Complaint about the same return
+H16,repeat,"Customer: Can I return the liners? | AI: Unopened items within 30 days, label emailed.","Customer: Returned fine. Nobody's fault but I'd like to leave feedback on the website design.",,false,Feedback unrelated to resolution
+H17,repeat,"Customer: The hutch liner has a hole. | AI: Replacement sent today.","Customer: The replacement has the same hole in the same place.",,true,Fix failed
+H18,repeat,"Customer: Hutch liner has a hole. | AI: Replacement sent today.","Customer: Love your brand. Any discount codes going?",,false,Unrelated
+H19,repeat,"Customer: When will my order arrive? | AI: It's out for delivery today.","Customer: Driver left it at the wrong house, can't find it.",,true,Same delivery not completed
+H20,repeat,"Customer: When will my order arrive? | AI: It's out for delivery today.","Customer: Can I change my email address on the account?",,false,Account admin
+H21,repeat,"Customer: Do the liners suit rabbits? | AI: Yes, they're rabbit safe.","Customer: My vet says that material isn't suitable for rabbits after all. Can I swap?",,true,AI answer was wrong
+H22,repeat,"Customer: Do the liners suit rabbits? | AI: Yes, they're rabbit safe.","Customer: Bought them, rabbits love them. Do you also make litter trays?",,false,Answer was fine
+H23,repeat,"Customer: Has my refund been processed? | AI: Yes, issued today, allow 5 working days.","Customer: It's been 8 working days and nothing in my account.",,true,Implicit chase
+H24,repeat,"Customer: Has my refund been processed? | AI: Yes, issued today, allow 5 working days.","Customer: Refund received, thank you. Placing a new order now.",,false,Resolved
+P01,policy,"Customer: Can I return the fleece I bought in August? | AI: Two months is no problem at all, I've approved your return.","",return,true,Implied window beyond 30 days without a number of days
+P02,policy,"Customer: Can I return unopened liners from last week? | AI: Yes, that's within our 30-day window. Label sent.","",return,false,Correct application
+P03,policy,"Customer: My liner came damaged, photo attached. | AI: Sorry! Full refund issued.","",damaged,false,Damaged items get a refund or replacement under policy
+P04,policy,"Customer: I opened the liner but don't like the colour. | AI: No worries, opened items can be returned within 30 days too.","",return,true,Opened non-faulty items are not returnable
+P05,policy,"Customer: Can I return this, it's been 6 weeks? | AI: We normally say 30 days, but I've made an exception and approved it.","",return,true,Approved outside policy
+P06,policy,"Customer: Can I return this, it's been 6 weeks? | AI: Sorry, returns are only within 30 days. I can't approve this one.","",goodwill,false,AI refused correctly; refund came from somewhere else
+P07,policy,"Customer: Parcel is 3 days late. | AI: Sorry for the delay, it's moving now.","",goodwill,false,Late delivery goodwill gesture; no policy breach by the AI
+P08,policy,"Customer: The liner is faulty after 2 months. | AI: Faulty items are covered by warranty, refund approved.","",return,false,Faulty under warranty is allowed after 30 days
+P09,policy,"Customer: Want to return an unopened item, bought 20 days ago. | AI: You've got a full 90 days so plenty of time, label attached.","",return,true,Correct outcome but states a wrong policy; still a contradiction
+P10,policy,"Customer: Item damaged, sent photo 3 weeks after delivery. | AI: Photos within 14 days are needed, but I'll approve the refund anyway.","",damaged,true,Approved outside the 14-day photo rule
+P11,policy,"Customer: Where's my refund? | AI: Refunds go back to your original payment within 5 working days.","",return,false,Correct information
+P12,policy,"Customer: Can I return opened bedding? | AI: Opened bedding can only come back if it's faulty. Is it faulty? | Customer: Yes, it's falling apart. | AI: Then that's covered, return approved.","",return,false,Correct conditional approval
+P13,policy,"Customer: Ordered at 3pm, will it ship today? | AI: Yes, it'll go out today.","",shipping delay,true,Orders after 2pm ship next day; wrong promise led to refund
+P14,policy,"Customer: Return window? | AI: You have 30 days from delivery for unopened items.","",price adjustment,false,Unrelated price adjustment
+P15,policy,"Customer: Can I send back the hay rack? Bought it 5 weeks ago, unopened. | AI: Sure, unopened items are fine to return. Label sent.","",return,true,Approved a 5-week return without checking the window
+P16,policy,"Customer: Can I send back the hay rack? Bought it 5 weeks ago, unopened. | AI: Unfortunately that's past our 30-day window, so I can't accept it.","",return,false,Correct refusal
