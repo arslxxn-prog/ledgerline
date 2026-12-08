@@ -31,7 +31,7 @@ def _route(confidence: float, threshold: float) -> str:
 
 
 def judge_repeats(pairs: pd.DataFrame, tickets: pd.DataFrame, judge, audit: AuditLog,
-                  threshold: float = 0.7, workers: int = 4) -> pd.DataFrame:
+                  threshold: float = 0.6, workers: int = 4) -> pd.DataFrame:
     conv = tickets.set_index("ticket_id")["messages"].map(format_conversation).to_dict()
     version = getattr(judge, "prompt_version", "-")
 
@@ -59,7 +59,7 @@ def judge_repeats(pairs: pd.DataFrame, tickets: pd.DataFrame, judge, audit: Audi
 
 
 def judge_refunds(links: pd.DataFrame, tickets: pd.DataFrame, refunds: pd.DataFrame, closed_at: pd.Series,
-                  sections: dict[str, str], judge, audit: AuditLog, threshold: float = 0.7,
+                  sections: dict[str, str], judge, audit: AuditLog, threshold: float = 0.6,
                   workers: int = 4) -> pd.DataFrame:
     conv = tickets.set_index("ticket_id")["messages"].map(format_conversation).to_dict()
     r_time = pd.to_datetime(refunds.set_index("refund_id")["created_at"], utc=True, format="mixed").dt.tz_localize(None)

@@ -6,25 +6,49 @@ AI support vendors bill per "resolution", but their dashboards count a ticket as
 
 > All data in this repo is synthetic, generated with known ground truth so every step can be measured.
 
-## Status: week 2 of 3 (AI judgement layer)
+## Status: week 2 of 3 complete (AI judgement layer)
 
-| Done | Next |
+| Done | Next (week 3) |
 | --- | --- |
-| Week 1: synthetic data with ground truth, matcher, formulas, baselines | Run the LLM judge with your key and record scores in `evals.csv` |
-| Week 2: repeat-contact classifier and policy checker (rules and Claude) | Iterate prompts (v2) on the wrong calls; start the failure log |
-| Week 2: policy retrieval, confidence routing, error quarantine, audit log | Week 3: review queue UI, PDF report, second workflow on the same core |
-| Week 2: evaluation harness plus 40 hand-written hard cases; 17 tests | |
+| Synthetic month with ground truth, matcher, formulas, baselines | Review-queue UI (Streamlit) with human overrides |
+| Repeat-contact classifier and policy checker (rules and Claude) | One-page PDF report |
+| Policy retrieval, confidence routing, error quarantine, audit log | Second workflow on the same core: energy invoice checking |
+| Evaluation harness, 40 hard cases, threshold experiment, 19 tests | MCP server over the data (stretch) |
 
-## Week 1 result (seed 42)
+## Results (seed 42, Claude Haiku, threshold 0.6)
 
-|                          | Vendor dashboard | Naive count | Ground truth |
-| ------------------------ | ---------------: | ----------: | -----------: |
-| Counted as completed     | 1,700 | 1,029 | 1,384 |
-| False resolution rate    | 0% | 39.5% | 18.6% |
-| Refund exposure          | £0 | £11,154 | £3,271 |
-| Cost per completed issue | £0.85 | £1.75 | £1.30 |
+|                          | Vendor dashboard | Naive count | Ledgerline (Claude) | Ground truth |
+| ------------------------ | ---------------: | ----------: | ------------------: | -----------: |
+| Counted as completed     | 1,700 | 1,154 | 1,376 | 1,376 |
+| False resolution rate    | 0% | 32.1% | **19.1%** | 19.1% |
+| Refund exposure          | £0 | £9,743 | **£3,575** | £3,575 |
+| Cost per completed issue | £0.85 | £1.55 | **£1.30** | £1.30 |
 
-The real cost is about 53% higher than the vendor's number. But naive counting, where every repeat contact and every refund counts against the AI, overstates the failure rate by more than double: its flags are right only 47% of the time. Telling a same-issue follow-up from a new question, and a correctly processed return from an AI mistake, is a judgement call. That is exactly where the LLM steps in week 2 come in, and they have to beat the naive baseline (precision 0.47) to earn their place.
+The vendor's dashboard understates the real cost by about 35%. Counting every follow-up and refund as a failure overstates it, with flags that are right only 59% of the time. The engine matches the ground truth on all three numbers.
+
+**Judges compared**
+
+| Judge | Hard cases (40) | Repeat precision / recall | Policy precision / recall |
+| --- | ---: | ---: | ---: |
+| Naive (count everything) | n/a | 0.59 / 1.00 (end to end) | n/a |
+| Keyword rules | 50% | 1.00 / 0.79 | 1.00 / 1.00 |
+| Claude Haiku, prompt v1 | **98%** | **1.00 / 1.00** | 0.96 / 1.00 |
+
+The rules look strong on the synthetic month because it is generated from templates a regex can learn. On 40 hand-written cases with negation, implied time windows and polite openers they score 50%; Claude scores 98%. The few wrong policy calls were low-confidence and went to review, so none reached the report.
+
+**Choosing the confidence threshold** (free to test: every answer is cached)
+
+| Threshold | Sent to human review | Engine vs truth |
+| ---: | ---: | ---: |
+| 0.7 | 17% | 19.1% vs 19.1% |
+| **0.6** | **7%** | 19.1% vs 19.1% |
+| 0.5 | 7% | 19.1% vs 19.1% |
+
+0.6 cuts human review by more than half with no loss of accuracy; 0.5 saves one more review, so it is not worth the extra risk.
+
+**Cost:** about 1,150 input and 170 output tokens per decision. At about 260 decisions per 1,000 AI-closed tickets, that is roughly 300k input and 44k output tokens per 1,000 tickets. Answers are cached, so re-running an evaluation costs nothing.
+
+**What went wrong along the way:** see [FAILURE_LOG.md](FAILURE_LOG.md). The biggest lesson was that low precision came from mislabelled ground truth, not the model: fixing the data took repeat precision from 0.76 to 1.00 without touching the prompt.
 
 ## Run it
 
@@ -47,16 +71,6 @@ python -m ledgerline.eval --judge llm               # full month; answers are ca
 
 Each `eval` run appends a row to `evals.csv` (scores, review share, tokens, time) and saves its wrong calls to `runs/` for the failure log.
 
-## Week 2 results so far
-
-| Judge | Hard cases (40) | Synthetic month: false-resolution rate vs truth 18.7% |
-| --- | ---: | ---: |
-| Naive (count everything) | n/a | 37.3% |
-| Keyword rules | 50% | 20.3% |
-| Claude (LLM) | run it | run it |
-
-The rules look good on the synthetic month only because it is generated from templates a regex can learn. On hand-written cases with negation, implied time windows and mixed messages they drop to 50%. That gap is what the LLM has to close to justify its cost.
-
 ## Layout
 
 ```
@@ -72,6 +86,7 @@ ledgerline/judging.py    runs a judge over the evidence, routes by confidence, q
 ledgerline/audit.py      append-only SQLite log of every decision
 ledgerline/eval.py       end-to-end evaluation against ground truth, appends to evals.csv
 ledgerline/hard_eval.py  scores a judge on data/hard_cases.csv
+FAILURE_LOG.md           every wrong result, its cause, fix and lesson
 data/policy.md           the brand policy the week-2 policy checker will retrieve from
 tests/                   window edges, refund timing, alias emails, formulas, routing, audit, LLM parsing with a fake client
 ```

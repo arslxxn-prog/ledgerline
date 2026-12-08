@@ -107,3 +107,16 @@ def test_llm_raises_after_second_invalid_output(tmp_path, monkeypatch):
     j = make_llm(tmp_path, monkeypatch, [{"same_issue": "maybe"}, {"confidence": 2}])
     with pytest.raises(Exception):
         j.repeat("a", "b", 1)
+
+
+def test_long_reason_is_trimmed_not_failed():
+    from ledgerline.schemas import PolicyVerdict
+    v = PolicyVerdict(contradicts_policy=True, ai_quote="x" * 500, policy_quote="", confidence=0.9, reason="y" * 500)
+    assert len(v.reason) == 300 and len(v.ai_quote) == 300 and v.contradicts_policy
+
+
+def test_bad_confidence_still_fails():
+    from pydantic import ValidationError
+    from ledgerline.schemas import RepeatVerdict
+    with pytest.raises(ValidationError):
+        RepeatVerdict(same_issue=True, confidence=1.5, reason="ok")

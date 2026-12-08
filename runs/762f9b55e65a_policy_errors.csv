@@ -1,0 +1,2 @@
+ticket_id,refund_id,amount_gbp,partial,reason,match_rule,ai_caused,confidence,route,policy_section,truth
+T-10643,R-50064,6.36,True,"The AI cited a 30-day window and approved a return, which the policy does not state. But the policy covers only damaged items, and this customer says the fleece doesn't fit, so the refund is a goodwill payment outside the policy's scope.",order_number,True,0.35,review,Damaged or faulty items,False

@@ -38,7 +38,8 @@ def main():
     ap.add_argument("--judge", choices=["rules", "llm"], default="rules")
     ap.add_argument("--model", default=None)
     ap.add_argument("--prompt-version", default="v1")
-    ap.add_argument("--threshold", type=float, default=0.7)
+    ap.add_argument("--threshold", type=float, default=0.6,
+                    help="confidence needed to count a decision; 0.6 chosen from the threshold experiment (see README)")
     ap.add_argument("--limit", type=int, default=0, help="judge only the first N candidates of each kind")
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--price-in", type=float, default=None, help="USD per million input tokens, for the cost line")

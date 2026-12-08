@@ -82,6 +82,18 @@ FOLLOWUP_SAME = {
     "product": ["The liner you recommended doesn't fit, it's too small.", "That link was for the wrong size.",
                 "Ordered the one you suggested but it's not right for my cage."],
 }
+# Product questions are matched as sets, so a same-issue follow-up is about the thing that was asked
+# (failure log #4: hay questions were getting "the liner doesn't fit" follow-ups, mislabelled as same issue).
+PRODUCT = [
+    ("Do you sell timothy hay as well?", "Yes, we stock timothy hay, here's the link.",
+     ["The hay link you sent goes to an out-of-stock page.", "That link was for meadow hay, not timothy."]),
+    ("Which liner size fits a 120cm cage?", "Our 120cm liner fits that cage, here's the link.",
+     ["The liner you recommended doesn't fit, it's too small.", "Ordered the one you suggested but it's not right for my cage."]),
+    ("Are your liners safe for rabbits too?", "Yes, they're safe for rabbits as well.",
+     ["My rabbit chewed through it in a day, are you sure it's safe for them?"]),
+    ("Do you do a bundle with the hidey house?", "Yes, here's the bundle link.",
+     ["The bundle link just shows the liner on its own, no hidey house."]),
+]
 FOLLOWUP_NEW = [  # same customer, different problem; some mention the same order to make it ambiguous
     "Quick one about order {order}: can I add a second liner before it ships?",
     "Different question, do you sell hay racks?", "Can I change the delivery address on my next order?",
@@ -162,18 +174,27 @@ def generate(seed: int = 42, n_customers: int = 6000, n_ai: int = 1700, n_human:
 
     names_list = list(SCENARIOS)
     weights = list(SCENARIOS.values())
-    for _ in range(n_ai):
+    # Each customer gets at most one storyline this month, so every follow-up in the data is a planted
+    # one with a known label (failure log #4: coincidental second tickets were labelled "not same issue"
+    # even when they plainly were). Coincidental new questions are still covered by the repeat_new scenario.
+    pool = rng.sample(customers, n_ai + n_human)
+    for i in range(n_ai):
         scen = rng.choices(names_list, weights)[0]
-        c = rng.choice(customers)
+        c = pool[i]
         order = rng.choice(c.orders)
         topic = {"refund_correct": "return", "refund_ai_error": "return"}.get(scen) or rng.choice(list(CUSTOMER_TEXT))
         created = MONTH_START + timedelta(days=rng.uniform(0, MONTH_DAYS - 9))
         if scen == "refund_ai_error":
             order = dict(order); order["placed"] = created - timedelta(days=rng.randint(40, 70))
         closed = created + timedelta(minutes=rng.randint(5, 240))
-        ai_reply = (rng.choice(AI_TEXT_WRONG_POLICY) if scen == "refund_ai_error"
-                    else rng.choice(AI_TEXT[topic]).format(n=rng.randint(10**6, 10**7)))
-        msgs = [{"role": "customer", "text": rng.choice(CUSTOMER_TEXT[topic])}, {"role": "ai", "text": ai_reply}]
+        product = rng.choice(PRODUCT) if topic == "product" else None
+        if product:
+            question, ai_reply = product[0], product[1]
+        else:
+            question = rng.choice(CUSTOMER_TEXT[topic])
+            ai_reply = (rng.choice(AI_TEXT_WRONG_POLICY) if scen == "refund_ai_error"
+                        else rng.choice(AI_TEXT[topic]).format(n=rng.randint(10**6, 10**7)))
+        msgs = [{"role": "customer", "text": question}, {"role": "ai", "text": ai_reply}]
         rework = scen == "rework"
         if rework:
             msgs.append({"role": "customer", "text": "That didn't answer my question."})
@@ -186,7 +207,7 @@ def generate(seed: int = 42, n_customers: int = 6000, n_ai: int = 1700, n_human:
             fu_created = closed + gap
             same = scen != "repeat_new"
             fu_topic = topic if same else "product" if topic != "product" else "wismo"
-            fu_text = (rng.choice(FOLLOWUP_SAME[topic]) if same
+            fu_text = (rng.choice(product[2] if product else FOLLOWUP_SAME[topic]) if same
                        else rng.choice(FOLLOWUP_NEW).format(order=order["order_number"]))
             fu_msgs = [{"role": "customer", "text": fu_text}, {"role": "agent", "text": "Thanks, I've looked into this for you."}]
             fu_id = new_ticket(c, order, fu_created, fu_created + timedelta(minutes=rng.randint(30, 600)), fu_topic, fu_msgs,
@@ -211,8 +232,8 @@ def generate(seed: int = 42, n_customers: int = 6000, n_ai: int = 1700, n_human:
                       "true_label": "false_resolution" if reasons else "completed",
                       "false_reasons": "|".join(reasons)})
 
-    for _ in range(n_human):
-        c = rng.choice(customers); order = rng.choice(c.orders); topic = rng.choice(list(CUSTOMER_TEXT))
+    for j in range(n_human):
+        c = pool[n_ai + j]; order = rng.choice(c.orders); topic = rng.choice(list(CUSTOMER_TEXT))
         created = MONTH_START + timedelta(days=rng.uniform(0, MONTH_DAYS - 1))
         new_ticket(c, order, created, created + timedelta(minutes=rng.randint(30, 900)), topic,
                    [{"role": "customer", "text": rng.choice(CUSTOMER_TEXT[topic])}, {"role": "agent", "text": "All sorted."}], "human")

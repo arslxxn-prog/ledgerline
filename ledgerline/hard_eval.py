@@ -36,23 +36,33 @@ def main():
     rows = []
     for c in cases.itertuples():
         original = to_conversation(c.original)
-        if c.kind == "repeat":
-            v, _ = judge.repeat(original, to_conversation(c.followup_or_reply), 48)
-            pred, conf = v.same_issue, v.confidence
-        else:
-            head, body = best_section(original + " " + c.refund_reason, sections)
-            v, _ = judge.policy(f"## {head}\n{body}", original, c.refund_reason, 30.0, False, 48)
-            pred, conf = v.contradicts_policy, v.confidence
-        rows.append({"case_id": c.case_id, "kind": c.kind, "label": str(c.label).strip().lower() == "true", "pred": bool(pred),
-                     "confidence": conf, "reason": v.reason, "why": c.why})
+        label = str(c.label).strip().lower() == "true"
+        try:
+            if c.kind == "repeat":
+                v, _ = judge.repeat(original, to_conversation(c.followup_or_reply), 48)
+                pred, conf = v.same_issue, v.confidence
+            else:
+                head, body = best_section(original + " " + c.refund_reason, sections)
+                v, _ = judge.policy(f"## {head}\n{body}", original, c.refund_reason, 30.0, False, 48)
+                pred, conf = v.contradicts_policy, v.confidence
+            rows.append({"case_id": c.case_id, "kind": c.kind, "label": label, "pred": bool(pred),
+                         "confidence": conf, "reason": v.reason, "why": c.why, "error": ""})
+        except Exception as e:  # record and carry on, like the main pipeline's quarantine
+            rows.append({"case_id": c.case_id, "kind": c.kind, "label": label, "pred": None,
+                         "confidence": None, "reason": "", "why": c.why, "error": repr(e)[:200]})
     r = pd.DataFrame(rows)
-    r["correct"] = r.label == r.pred
+    r["correct"] = r.pred.notna() & (r.label == r.pred)
     print(f"Judge: {judge.name} ({judge.model})\n")
     for kind, g in r.groupby("kind"):
         print(f"{kind:7s} accuracy {g.correct.mean():.0%}  ({g.correct.sum()}/{len(g)})")
-    print(f"overall accuracy {r.correct.mean():.0%}\n\nWrong calls:")
-    for x in r[~r.correct].itertuples():
+    errors = r[r.error != ""]
+    print(f"overall accuracy {r.correct.mean():.0%}  (errors counted as wrong: {len(errors)})\n\nWrong calls:")
+    for x in r[~r.correct & (r.error == "")].itertuples():
         print(f"  {x.case_id} expected {x.label}, got {x.pred} ({x.confidence:.2f}): {x.why}")
+    for x in errors.itertuples():
+        print(f"  {x.case_id} ERROR: {x.error}")
+    if hasattr(judge, "usage"):
+        print(f"\nTokens: {judge.usage['input_tokens']:,} in / {judge.usage['output_tokens']:,} out")
     Path("runs").mkdir(exist_ok=True)
     r.to_csv(f"runs/hard_{judge.name}.csv", index=False)
 

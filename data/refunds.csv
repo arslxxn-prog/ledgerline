@@ -1,256 +1,269 @@
 refund_id,order_number,customer_email,created_at,amount_gbp,reason,partial
-R-50001,#5751,ella.mills3600@example.com,2026-11-14 22:29:30,67.46,return,False
-R-50002,#8672,fatima.evans5770@example.com,2026-11-13 09:36:21,110.99,return,False
-R-50003,#8952,erin.reid5976@example.com,2026-11-22 08:43:05,118.28,return,False
-R-50004,#8032,hana.ward5288@example.com,2026-11-14 11:21:53,94.91,return,False
-R-50005,#5411,isla.gray3340@example.com,2026-11-07 11:29:57,85.78,return,False
-R-50006,#6995,leo.walker4529@example.com,2026-11-10 11:21:10,64.91,return,False
-R-50007,#2793,ravi.khan1360@example.com,2026-11-22 00:12:50,47.15,return,False
-R-50008,#5446,hana.patel3367@example.com,2026-11-10 00:00:49,17.07,goodwill,True
-R-50009,#2821,holly.gray1380@example.com,2026-11-13 11:12:22,111.64,return,False
-R-50010,#6800,jack.hughes4384@example.com,2026-11-10 02:18:54,42.74,return,False
-R-50011,#1405,amira.taylor309@example.com,2026-11-22T22:13:06Z,89.63,return,False
-R-50012,#6136,adam.khan3884@example.com,2026-11-10 06:04:44,81.13,return,False
-R-50013,#8497,ruby.khan5633@example.com,2026-11-20 01:07:25,119.44,return,False
-R-50014,#3086,sam.baker1580@example.com,2026-11-14 14:23:57,86.15,return,False
-R-50015,#6841,ravi.mills4414@example.com,2026-11-14 22:18:29,118.46,return,False
-R-50016,#3407,omar.ward1826@example.com,2026-11-20 21:10:55,55.94,return,False
-R-50017,#5965,imran.lewis3754@example.com,2026-11-17 21:25:22,80.68,return,False
-R-50018,#2464,omar.hussain1107@example.com,2026-11-21 19:43:32,111.95,return,False
-R-50019,#5493,erin.lewis3403@example.com,2026-11-22 18:54:50,117.79,return,False
-R-50020,#2303,sam.gray988@example.com,2026-11-18 02:59:53,5.63,goodwill,True
-R-50021,#4171,amira.begum2400@example.com,2026-11-26 07:16:07,102.25,return,False
-R-50022,#1766,luke.green584@example.com,2026-11-10 17:32:59,32.61,return,False
-R-50023,#7703,sofia.mills5045@example.com,2026-11-08 13:42:49,94.44,return,False
-R-50024,#8427,fatima.khan5578@example.com,2026-11-21 04:07:53,13.38,goodwill,True
-R-50025,#1634,erin.turner483@example.com,2026-11-16 06:12:44,8.08,goodwill,True
-R-50026,#7230,josh.hart4696@example.com,2026-11-20 15:04:08,87.48,return,False
-R-50027,#4902,amira.brown2958@example.com,2026-11-24 10:33:06,25.3,goodwill,True
-R-50028,#7907,yusuf.evans5192@example.com,2026-11-08 14:21:55,49.29,cancelled,False
-R-50029,#2150,yusuf.price869@example.com,2026-11-08 17:36:02,30.99,return,False
-R-50030,#1712,finn.ali543@example.com,2026-11-13 09:00:33,31.05,return,False
-R-50031,#5360,yusuf.gray3301@example.com,2026-11-13 06:46:39,62.77,return,False
-R-50032,#4371,mei.gray2552@example.com,2026-11-18 18:44:47,10.31,goodwill,True
-R-50033,#1792,fatima.gray602@example.com,2026-11-03 02:36:01,103.91,return,False
-R-50034,#6687,ali.ahmed4300@example.com,2026-11-14 06:01:26,51.18,return,False
-R-50035,#7449,fatima.gray4858@example.com,2026-11-06 21:01:28,111.96,return,False
-R-50036,#7464,ravi.bell4868@example.com,2026-11-19 02:01:33,6.04,goodwill,True
-R-50037,#4603,isla.ali2730@example.com,2026-11-05 14:19:07,74.74,cancelled,False
-R-50038,#2798,josh.wright1363@example.com,2026-11-22 15:15:53,22.24,goodwill,True
-R-50039,#8459,zara.dean5605@example.com,2026-11-09 12:41:56,76.81,return,False
-R-50040,#8881,nina.clarke5924@example.com,2026-11-21 22:40:05,50.57,return,False
-R-50041,#4095,imran.khan2344@example.com,2026-11-10 22:28:37,56.21,return,False
-R-50042,#3038,imran.brown1543@example.com,2026-11-06 10:17:08,32.55,goodwill,True
-R-50043,#7808,omar.shah5125@example.com,2026-11-20 18:08:36,85.68,return,False
-R-50044,#8241,maya.hart5439@example.com,2026-11-13 22:18:06,15.66,cancelled,False
-R-50045,#4855,aisha.gray2920@example.com,2026-11-15 11:05:27,102.28,return,False
-R-50046,#3663,theo.turner2016@example.com,2026-11-07 23:06:33,17.42,return,False
-R-50047,#2686,joe.scott1275@example.com,2026-11-25T18:18:39Z,31.69,goodwill,True
-R-50048,#6524,ben.kaur4180@example.com,2026-11-22 11:11:09,117.84,return,False
-R-50049,#2855,chloe.walker1404@example.com,2026-11-24 12:28:06,5.42,goodwill,True
-R-50050,#4651,ryan.green2764@example.com,2026-11-10 11:07:40,22.57,goodwill,True
-R-50051,#6033,amira.hussain3807@example.com,2026-11-05 10:35:10,34.94,return,False
-R-50052,#8155,dan.evans5374@example.com,2026-11-09 11:41:11,85.16,return,False
-R-50053,#1671,leah.kaur513@example.com,2026-11-14 05:48:57,100.3,return,False
-R-50054,#5591,holly.evans3470@example.com,2026-11-06 12:06:54,90.14,return,False
-R-50055,#4035,leo.hughes2300@example.com,2026-11-11 10:07:02,36.84,return,False
-R-50056,#2876,sofia.ward1418@example.com,2026-11-15 15:10:37,17.75,return,False
-R-50057,#8107,omar.kaur5341@example.com,2026-11-09 09:30:44,53.6,return,False
-R-50058,#4774,adam.clarke2861@example.com,2026-11-17 13:17:26,73.94,return,False
-R-50059,#6549,sofia.hughes4199@example.com,2026-11-08 01:24:07,57.75,return,False
-R-50060,#1037,sam.cox30@example.com,2026-11-21 17:59:08,71.88,return,False
-R-50061,#3703,priya.hall2050@example.com,2026-11-17 19:22:37,87.91,return,False
-R-50062,#8805,adam.young5866@example.com,2026-11-19 06:57:29,58.32,return,False
-R-50063,#4831,yusuf.jones2904@example.com,2026-11-18 23:25:46,88.89,return,False
-R-50064,#6858,jack.kaur4425@example.com,2026-11-07T12:09:46Z,8.42,goodwill,True
-R-50065,#1120,adam.mills91@example.com,2026-10-31 13:26:54,59.12,cancelled,False
-R-50066,#5386,mei.hill3322@example.com,2026-11-26 17:52:28,55.22,return,False
-R-50067,#7805,dan.begum5122@example.com,2026-11-07 12:03:17,41.84,return,False
-R-50068,#5787,jack.green3622@example.com,2026-11-04 15:47:02,70.51,return,False
-R-50069,#5285,imran.hart3245@example.com,2026-11-12 05:30:55,103.53,cancelled,False
-R-50070,#5808,ben.jones3637@example.com,2026-11-10 07:45:40,41.23,return,False
-R-50071,#6058,ruby.hughes3826@example.com,2026-11-07 04:15:15,117.01,return,False
-R-50072,#3521,isla.mills1913@example.com,2026-11-06 09:42:41,55.82,return,False
-R-50073,#3240,kai.moore1698@example.com,2026-11-05 04:48:00,34.51,return,False
-R-50074,#3745,holly.bell2082@example.com,2026-11-18 13:31:36,74.29,return,False
-R-50075,#7755,chloe.hussain5084@example.com,2026-11-21 22:02:44,111.86,return,False
-R-50076,#5466,joe.reid3383@example.com,2026-11-05 19:37:56,29.59,return,False
-R-50077,#4433,erin.jones2599@example.com,2026-11-12 22:07:25,86.53,return,False
-R-50078,#6291,theo.wright4005@example.com,2026-11-24 05:01:42,97.04,return,False
-R-50079,#3711,luke.hart2056@example.com,2026-11-12 20:29:05,73.4,return,False
-R-50080,#1418,sofia.dean318@example.com,2026-11-19 11:25:08,49.8,return,False
-R-50081,#7757,fatima.ward5086@example.com,2026-11-11 19:26:19,93.05,return,False
-R-50082,#8057,grace.green5305@example.com,2026-11-16 21:40:51,88.51,return,False
-R-50083,#8707,imran.ahmed5794@example.com,2026-11-06 09:11:53,70.27,cancelled,False
-R-50084,#7371,anya.ali4802@example.com,2026-11-09 19:15:48,51.87,return,False
-R-50085,#6001,yusuf.baker3784@example.com,2026-11-24 19:41:27,106.68,return,False
-R-50086,#6662,chloe.ward4284@example.com,2026-11-10 09:35:11,110.2,return,False
-R-50087,#1831,max.reid635@example.com,2026-11-14 07:14:51,9.93,goodwill,True
-R-50088,#1042,erin.moore34@example.com,2026-11-08 21:17:32,113.19,return,False
-R-50089,#1645,aisha.green492@example.com,2026-11-06 05:35:04,33.01,return,False
-R-50090,#7375,amira.patel4805@example.com,2026-11-09 10:19:45,40.87,return,False
-R-50091,#8533,max.dean5660@example.com,2026-11-19 08:35:29,73.52,cancelled,False
-R-50092,#5925,joe.bell3726@example.com,2026-11-02 07:59:23,41.28,cancelled,False
-R-50093,#8833,sofia.ahmed5887@example.com,2026-11-21 04:48:02,76.2,return,False
-R-50094,#2380,theo.turner1046@example.com,2026-11-09 05:45:20,31.87,goodwill,True
-R-50095,#3350,mei.clarke1779@example.com,2026-11-06 21:12:31,94.77,return,False
-R-50096,#3356,josh.reid1784@example.com,2026-11-10T19:41:44Z,96.86,cancelled,False
-R-50097,#2515,nina.scott1146@example.com,2026-11-09 16:11:03,87.04,return,False
-R-50098,#1843,aisha.ali643@example.com,2026-11-07 13:19:29,83.44,cancelled,False
-R-50099,#4859,priya.rose2923@example.com,2026-11-15 15:10:52,102.41,return,False
-R-50100,#2100,ravi.ali831@example.com,2026-11-17 20:41:03,95.0,return,False
-R-50101,#6074,anya.moore3837@example.com,2026-11-07 01:58:22,100.13,cancelled,False
-R-50102,#8766,zara.kaur5837@example.com,2026-11-15 06:01:47,28.45,return,False
-R-50103,#5951,max.khan3745@example.com,2026-10-30 08:57:08,57.6,cancelled,False
-R-50104,#3951,kai.taylor2234@example.com,2026-11-06 05:22:47,77.5,return,False
-R-50105,#7183,fatima.patel4665@example.com,2026-11-11 12:23:27,23.42,return,False
-R-50106,#2491,nina.wilson1129@example.com,2026-11-11 00:24:01,34.01,return,False
-R-50107,#3446,josh.ward1857@example.com,2026-11-05 20:45:32,34.49,return,False
-R-50108,#4537,anya.shah2679@example.com,2026-11-08 01:11:47,87.18,cancelled,False
-R-50109,#5104,hana.mills3107@example.com,2026-11-03 09:27:44,100.73,cancelled,False
-R-50110,#1043,theo.mason35@example.com,2026-11-11 04:33:04,66.37,return,False
-R-50111,#5413,chloe.jones3341@example.com,2026-11-08 20:46:30,39.75,return,False
-R-50112,#2366,dan.cox1037@example.com,2026-11-18 04:44:47,29.96,return,False
-R-50113,#8589,joe.mason5708@example.com,2026-11-06 04:19:46,50.2,cancelled,False
-R-50114,#1972,lucy.rose737@example.com,2026-11-06 00:09:13,2.93,goodwill,True
-R-50115,#1014,jack.smith9@example.com,2026-11-15 00:55:03,15.77,return,False
-R-50116,#2778,leo.ali1350@example.com,2026-11-06 11:24:03,37.17,return,False
-R-50117,#8085,amira.lewis5326@example.com,2026-11-08 21:39:00,58.16,return,False
-R-50118,#8219,ben.wood5419@example.com,2026-11-14 16:51:20,10.58,goodwill,True
-R-50119,#3682,mei.smith2030@example.com,2026-11-15 10:52:18,22.31,goodwill,True
-R-50120,#3049,lucy.jones1551@example.com,2026-11-21 10:54:15,38.74,return,False
-R-50121,#2617,ruby.taylor1224@example.com,2026-11-04 11:17:44,97.67,return,False
-R-50122,#7825,fatima.turner5137@example.com,2026-11-24 08:00:31,71.05,return,False
-R-50123,#4034,sam.turner2299@example.com,2026-11-07 10:56:21,111.34,return,False
-R-50124,#8263,yusuf.wright5455@example.com,2026-11-12 05:28:30,101.79,return,False
-R-50125,#1504,ali.ali384@example.com,2026-11-05 04:23:28,13.0,goodwill,True
-R-50126,#2395,erin.turner1056@example.com,2026-11-07 22:45:09,90.4,return,False
-R-50127,#1417,theo.lewis317@example.com,2026-11-18 14:14:37,81.54,cancelled,False
-R-50128,#7659,maya.brown5014@example.com,2026-11-09 08:13:30,29.52,cancelled,False
-R-50129,#8206,kai.ahmed5411@example.com,2026-11-18 14:21:27,29.85,return,False
-R-50130,#3964,joe.hughes2245@example.com,2026-11-17 07:06:19,39.3,return,False
-R-50131,#5937,nina.moore3734@example.com,2026-11-14 21:15:05,32.78,return,False
-R-50132,#1803,dan.brown612@example.com,2026-11-11 12:27:50,27.65,return,False
-R-50133,#5685,theo.jones3544@example.com,2026-11-11 18:13:13,95.47,return,False
-R-50134,#6683,lucy.hughes4297@example.com,2026-11-18 16:05:37,46.65,return,False
-R-50135,#2216,ruby.reid920@example.com,2026-11-16 08:44:07,36.18,return,False
-R-50136,#7253,joe.baker4712@example.com,2026-11-15T23:41:37Z,22.01,goodwill,True
-R-50137,#5715,omar.begum3571@example.com,2026-11-12 02:58:02,47.29,return,False
-R-50138,#6171,aisha.wright3909@example.com,2026-11-07 22:39:43,25.76,return,False
-R-50139,#7602,leah.baker4972@example.com,2026-11-13 20:16:15,27.58,return,False
-R-50140,#4381,ruby.bell2561@example.com,2026-11-10 04:51:28,27.26,return,False
-R-50141,#7417,ali.ahmed4835@example.com,2026-11-17 00:49:36,48.23,return,False
-R-50142,#3978,imran.moore2256@example.com,2026-11-06 12:52:17,60.08,return,False
-R-50143,#5367,anya.baker3306@example.com,2026-11-08 09:33:31,16.31,return,False
-R-50144,#4873,finn.reid2933@example.com,2026-11-03 15:13:40,5.81,goodwill,True
-R-50145,#4095,imran.khan2344@example.com,2026-11-16 12:04:54,56.21,cancelled,False
-R-50146,#2375,joe.smith1043@example.com,2026-11-18 21:33:58,44.96,return,False
-R-50147,#7902,sam.hill5189@example.com,2026-11-21 06:56:58,111.02,return,False
-R-50148,#1094,ben.rose72@example.com,2026-11-15 14:03:11,80.9,cancelled,False
-R-50149,#8875,erin.reid5920@example.com,2026-11-06 17:01:46,38.3,goodwill,True
-R-50150,#6529,omar.walker4184@example.com,2026-11-20 15:59:49,91.92,return,False
-R-50151,#8289,imran.walker5474@example.com,2026-11-14 10:23:19,21.64,return,False
-R-50152,#8711,priya.hart5796@example.com,2026-11-02 23:07:52,117.49,return,False
-R-50153,#1456,jack.scott349@example.com,2026-11-22 09:57:57,117.11,return,False
-R-50154,#1219,lucy.green166@example.com,2026-11-04 22:55:56,19.8,goodwill,True
-R-50155,#6143,yusuf.hart3889@example.com,2026-11-10 00:56:50,20.65,return,False
-R-50156,#3953,isla.young2235@example.com,2026-11-24 12:30:44,13.46,goodwill,True
-R-50157,#6912,imran.turner4466@example.com,2026-11-23 18:08:36,110.84,return,False
-R-50158,#3924,erin.bell2212@example.com,2026-11-04 08:39:16,104.58,return,False
-R-50159,#7573,mei.green4951@example.com,2026-11-13 00:45:44,17.78,return,False
-R-50160,#8684,fatima.lloyd5778@example.com,2026-11-21 16:09:37,86.83,return,False
-R-50161,#5039,dan.hughes3059@example.com,2026-11-01 05:55:39,108.9,cancelled,False
-R-50162,#4150,sofia.hughes2383@example.com,2026-11-16 08:29:07,54.59,return,False
-R-50163,#5175,erin.shah3158@example.com,2026-11-19 00:53:41,21.8,return,False
-R-50164,#3045,luke.bell1548@example.com,2026-11-17 00:41:05,25.16,goodwill,True
-R-50165,#1350,imran.begum268@example.com,2026-11-17 03:05:58,118.82,cancelled,False
-R-50166,#7905,zara.ali5191@example.com,2026-11-03 06:21:39,71.43,return,False
-R-50167,#2214,finn.ward919@example.com,2026-11-10T03:08:55Z,5.16,goodwill,True
-R-50168,#7901,omar.gray5188@example.com,2026-11-02 22:19:43,72.06,return,False
-R-50169,#6111,ravi.cox3866@example.com,2026-11-13 10:58:14,57.73,return,False
-R-50170,#8980,ruby.ahmed5995@example.com,2026-11-14 22:56:42,41.4,goodwill,True
-R-50171,#7501,lucy.taylor4898@example.com,2026-11-13 14:56:13,108.94,return,False
-R-50172,#6517,adam.cox4175@example.com,2026-11-18 23:40:38,83.23,return,False
-R-50173,#7149,anya.patel4640@example.com,2026-11-24 21:27:34,115.94,return,False
-R-50174,#3799,sofia.ward2120@example.com,2026-11-13 12:11:08,11.18,goodwill,True
-R-50175,#4712,ravi.patel2814@example.com,2026-11-12 09:01:24,79.06,return,False
-R-50176,#1484,jack.patel369@example.com,2026-11-06 18:59:17,46.25,return,False
-R-50177,#4762,chloe.brown2851@example.com,2026-11-06 23:13:31,10.74,goodwill,True
-R-50178,#6170,ella.clarke3908@example.com,2026-11-11 21:01:57,29.55,return,False
-R-50179,#7682,fatima.kaur5031@example.com,2026-11-09 19:17:08,13.53,goodwill,True
-R-50180,#7642,dan.smith4998@example.com,2026-11-11 06:28:52,73.81,cancelled,False
-R-50181,#1671,leah.kaur513@example.com,2026-11-22 10:02:39,100.3,return,False
-R-50182,#5140,nina.reid3135@example.com,2026-11-12T06:49:41Z,40.68,return,False
-R-50183,#8609,priya.dean5723@example.com,2026-11-10 15:44:50,117.63,return,False
-R-50184,#6442,ben.lloyd4118@example.com,2026-11-04 20:21:31,41.37,return,False
-R-50185,#7372,sofia.khan4803@example.com,2026-11-07 17:35:23,32.21,return,False
-R-50186,#8973,theo.bell5990@example.com,2026-11-14 06:29:43,10.16,goodwill,True
-R-50187,#1500,omar.moore382@example.com,2026-11-20 04:16:38,35.92,goodwill,True
-R-50188,#2429,leo.lewis1083@example.com,2026-11-01 18:43:22,95.95,cancelled,False
-R-50189,#4773,dan.ahmed2860@example.com,2026-10-31 00:07:15,70.42,cancelled,False
-R-50190,#5211,nina.kaur3185@example.com,2026-11-15 02:43:29,91.6,return,False
-R-50191,#1892,imran.ward678@example.com,2026-11-03T05:44:46Z,33.9,goodwill,True
-R-50192,#3863,kai.ali2164@example.com,2026-11-10 23:36:24,26.68,return,False
-R-50193,#3949,priya.lewis2232@example.com,2026-11-18 10:16:27,24.95,goodwill,True
-R-50194,#4395,sofia.wilson2571@example.com,2026-11-05 09:26:37,75.34,return,False
-R-50195,#8370,max.lewis5533@example.com,2026-11-21 07:45:28,62.32,return,False
-R-50196,#7043,omar.turner4566@example.com,2026-11-25 06:06:39,23.12,price adjustment,True
-R-50197,#1904,lucy.smith686@example.com,2026-11-14 22:25:54,16.63,price adjustment,True
-R-50198,#8632,mei.clarke5740@example.com,2026-11-02 20:00:08,19.96,price adjustment,True
-R-50199,#7941,lucy.mills5217@example.com,2026-11-28 17:10:32,24.68,price adjustment,True
-R-50200,#4035,leo.hughes2300@example.com,2026-11-01 05:02:52,12.44,price adjustment,True
-R-50201,#3799,sofia.ward2120@example.com,2026-11-30 21:40:06,17.45,price adjustment,True
-R-50202,#4729,holly.ward2827@example.com,2026-11-04 05:00:29,28.5,price adjustment,True
-R-50203,#8387,zara.brown5546@example.com,2026-11-20 21:31:08,5.12,price adjustment,True
-R-50204,#1552,yusuf.shah422@example.com,2026-11-06 05:32:59,38.71,price adjustment,True
-R-50205,#1584,omar.bell447@example.com,2026-11-14 05:24:45,25.98,price adjustment,True
-R-50206,#5692,sofia.patel3551@example.com,2026-11-12 04:43:42,6.86,price adjustment,True
-R-50207,#4313,imran.clarke2506@example.com,2026-11-23 22:07:49,12.82,price adjustment,True
-R-50208,#8398,imran.ward5557@example.com,2026-11-12 23:53:26,11.5,price adjustment,True
-R-50209,#6134,anya.walker3882@example.com,2026-11-08 08:40:59,14.23,price adjustment,True
-R-50210,#2936,zara.smith1465@example.com,2026-11-22 14:57:40,41.39,price adjustment,True
-R-50211,#1231,erin.kaur176@example.com,2026-11-16 15:43:14,8.78,price adjustment,True
-R-50212,#2863,max.clarke1409@example.com,2026-11-09 05:23:59,8.44,price adjustment,True
-R-50213,#5258,kai.rose3223@example.com,2026-11-05 04:29:17,12.72,price adjustment,True
-R-50214,#7219,zara.mills4689@example.com,2026-11-22 06:56:31,21.85,price adjustment,True
-R-50215,#8392,fatima.evans5551@example.com,2026-11-29 05:21:52,14.81,price adjustment,True
-R-50216,#5603,leo.patel3481@example.com,2026-11-24T15:20:52Z,20.18,price adjustment,True
-R-50217,#4535,josh.wilson2677@example.com,2026-11-01 14:44:58,10.92,price adjustment,True
-R-50218,#5839,holly.kaur3661@example.com,2026-11-28 22:59:04,24.86,price adjustment,True
-R-50219,#8570,sofia.mills5692@example.com,2026-11-14 21:18:09,19.76,price adjustment,True
-R-50220,#6914,sam.brown4468@example.com,2026-11-28 01:57:20,9.22,price adjustment,True
-R-50221,#6499,isla.ward4160@example.com,2026-11-27 05:53:40,18.66,price adjustment,True
-R-50222,#4124,ella.wood2365@example.com,2026-11-06 22:19:50,8.29,price adjustment,True
-R-50223,#5636,kai.rose3507@example.com,2026-11-14 01:52:19,24.25,price adjustment,True
-R-50224,#3035,luke.walker1541@example.com,2026-11-04 07:33:35,9.9,price adjustment,True
-R-50225,#7589,luke.lloyd4963@example.com,2026-11-29 11:30:23,15.98,price adjustment,True
-R-50226,#7198,ella.kaur4674@example.com,2026-11-26 23:20:17,10.76,price adjustment,True
-R-50227,#2689,sam.green1278@example.com,2026-11-13 21:26:16,21.96,price adjustment,True
-R-50228,#8655,max.walker5758@example.com,2026-11-10 02:46:35,16.53,price adjustment,True
-R-50229,#5965,imran.lewis3754@example.com,2026-11-14 17:54:52,18.35,price adjustment,True
-R-50230,#7969,zara.hart5238@example.com,2026-11-10 09:24:13,11.0,price adjustment,True
-R-50231,#3925,yusuf.price2213@example.com,2026-11-12 12:46:19,12.28,price adjustment,True
-R-50232,#5123,hana.clarke3120@example.com,2026-11-27 01:23:36,3.51,price adjustment,True
-R-50233,#5399,fatima.hall3331@example.com,2026-11-11 02:41:05,5.67,price adjustment,True
-R-50234,#4481,anya.jones2635@example.com,2026-11-23 21:11:32,17.69,price adjustment,True
-R-50235,#4234,tom.baker2449@example.com,2026-11-19 11:44:54,14.28,price adjustment,True
-R-50236,#3169,priya.price1643@example.com,2026-11-09 17:58:11,6.5,price adjustment,True
-R-50237,#3496,amira.ahmed1895@example.com,2026-11-27 08:28:21,6.01,price adjustment,True
-R-50238,#1773,leah.turner588@example.com,2026-11-11 22:09:31,3.69,price adjustment,True
-R-50239,#7885,ryan.green5177@example.com,2026-11-05 03:29:16,14.74,price adjustment,True
-R-50240,#5649,mei.hughes3517@example.com,2026-11-20 13:20:07,12.41,price adjustment,True
-R-50241,#3878,kai.walker2175@example.com,2026-11-19 02:27:39,37.41,price adjustment,True
-R-50242,#6968,grace.price4509@example.com,2026-11-12 09:18:15,12.05,price adjustment,True
-R-50243,#1498,fatima.wood380@example.com,2026-11-16T13:51:24Z,14.92,price adjustment,True
-R-50244,#8227,luke.walker5427@example.com,2026-11-25 13:51:36,14.19,price adjustment,True
-R-50245,#3896,sam.ward2190@example.com,2026-11-28 08:16:44,6.85,price adjustment,True
-R-50246,#4915,josh.khan2967@example.com,2026-11-18 21:02:29,7.48,price adjustment,True
-R-50247,#3603,ravi.shah1970@example.com,2026-11-25 17:31:44,21.15,price adjustment,True
-R-50248,#3942,ella.reid2227@example.com,2026-11-04 18:31:34,18.73,price adjustment,True
-R-50249,#2559,theo.lewis1183@example.com,2026-11-17 09:05:02,9.27,price adjustment,True
-R-50250,#4218,zara.lloyd2436@example.com,2026-11-10 13:57:50,14.28,price adjustment,True
-R-50251,#1842,aisha.ali643@example.com,2026-11-12 20:24:36,22.68,price adjustment,True
-R-50252,#7007,ryan.smith4538@example.com,2026-11-26 21:41:29,5.31,price adjustment,True
-R-50253,#8569,amira.moore5691@example.com,2026-11-18 00:47:20,22.36,price adjustment,True
-R-50254,#7898,tom.walker5185@example.com,2026-11-17 07:20:10,23.0,price adjustment,True
-R-50255,#7248,hana.price4707@example.com,2026-11-25 23:24:54,11.29,price adjustment,True
+R-50001,#6131,mei.reid3880@example.com,2026-11-15 06:15:19,91.73,return,False
+R-50002,#7192,ben.mason4670@example.com,2026-11-17 10:39:51,97.0,return,False
+R-50003,#2309,ella.green994@example.com,2026-11-20 05:58:38,40.86,return,False
+R-50004,#1053,kai.lewis43@example.com,2026-11-14 12:37:42,99.38,return,False
+R-50005,#3087,ben.khan1581@example.com,2026-11-19 19:48:45,84.91,return,False
+R-50006,#2401,aisha.hart1061@example.com,2026-11-12 13:15:27,81.27,cancelled,False
+R-50007,#3081,omar.hart1576@example.com,2026-11-21 23:07:17,83.27,return,False
+R-50008,#2891,ravi.kaur1429@example.com,2026-11-20 10:29:56,64.39,return,False
+R-50009,#6093,grace.clarke3853@example.com,2026-11-04 12:38:33,65.36,return,False
+R-50010,#3130,leo.shah1614@example.com,2026-11-11 13:25:31,76.47,return,False
+R-50011,#4727,ryan.clarke2825@example.com,2026-11-11 13:43:45,13.74,goodwill,True
+R-50012,#7739,isla.moore5073@example.com,2026-11-10T00:36:32Z,19.7,return,False
+R-50013,#3609,ella.walker1976@example.com,2026-11-24 23:43:23,106.57,return,False
+R-50014,#2485,luke.mills1125@example.com,2026-11-13 13:29:03,55.83,cancelled,False
+R-50015,#8478,ali.mason5619@example.com,2026-11-17 19:39:28,3.57,goodwill,True
+R-50016,#6793,lucy.hussain4377@example.com,2026-11-05 08:16:10,60.09,cancelled,False
+R-50017,#8345,leah.reid5517@example.com,2026-11-16 18:37:14,100.04,return,False
+R-50018,#7363,chloe.hall4795@example.com,2026-11-22T22:25:58Z,5.51,goodwill,True
+R-50019,#3168,mei.lloyd1642@example.com,2026-11-18 19:31:58,28.77,return,False
+R-50020,#5214,yusuf.baker3187@example.com,2026-11-20 22:11:36,114.1,return,False
+R-50021,#6838,ryan.hughes4412@example.com,2026-11-19 18:03:19,18.05,goodwill,True
+R-50022,#2860,yusuf.hill1407@example.com,2026-11-14 03:45:53,110.5,return,False
+R-50023,#3779,hana.mills2105@example.com,2026-11-16 13:22:10,65.72,return,False
+R-50024,#6102,maya.ward3859@example.com,2026-11-08 14:21:55,41.81,cancelled,False
+R-50025,#6992,ravi.patel4527@example.com,2026-11-20 09:39:33,44.04,return,False
+R-50026,#7985,joe.hughes5250@example.com,2026-11-09 22:34:55,55.02,return,False
+R-50027,#2381,zara.jones1047@example.com,2026-11-08 13:55:38,104.48,return,False
+R-50028,#1931,theo.clarke707@example.com,2026-11-19 02:01:33,8.72,goodwill,True
+R-50029,#4969,omar.hill3007@example.com,2026-11-11 09:46:32,38.13,cancelled,False
+R-50030,#7917,leah.rose5200@example.com,2026-11-13 22:58:17,40.69,cancelled,False
+R-50031,#4789,leo.hall2873@example.com,2026-11-09 20:33:30,104.4,return,False
+R-50032,#7681,finn.ali5030@example.com,2026-11-25 05:58:02,51.66,return,False
+R-50033,#7001,ruby.moore4534@example.com,2026-11-08 18:02:55,22.54,return,False
+R-50034,#3124,chloe.clarke1609@example.com,2026-11-11 20:08:13,118.21,return,False
+R-50035,#7995,amira.walker5259@example.com,2026-11-07 16:50:08,56.27,return,False
+R-50036,#5358,lucy.gray3299@example.com,2026-11-08 13:19:55,6.01,goodwill,True
+R-50037,#2583,tom.wright1200@example.com,2026-11-17 18:40:52,66.27,return,False
+R-50038,#4813,hana.walker2891@example.com,2026-11-23 15:15:56,54.49,return,False
+R-50039,#3151,anya.taylor1631@example.com,2026-11-26 10:30:39,51.05,return,False
+R-50040,#3269,priya.dean1719@example.com,2026-11-03T17:54:05Z,28.92,goodwill,True
+R-50041,#1534,sam.hart408@example.com,2026-11-17 17:28:52,76.36,return,False
+R-50042,#1160,tom.dean120@example.com,2026-11-24 02:30:55,44.47,goodwill,True
+R-50043,#3772,erin.hughes2101@example.com,2026-11-08 13:49:21,13.61,goodwill,True
+R-50044,#2487,theo.evans1126@example.com,2026-11-03 00:00:57,68.13,return,False
+R-50045,#5204,theo.wright3180@example.com,2026-11-19 02:59:27,10.89,goodwill,True
+R-50046,#2727,aisha.wright1311@example.com,2026-11-08 18:44:17,82.79,return,False
+R-50047,#4066,ruby.hart2324@example.com,2026-11-09 11:41:11,65.32,return,False
+R-50048,#1245,fatima.khan186@example.com,2026-11-19T06:39:53Z,10.3,goodwill,True
+R-50049,#5060,max.jones3074@example.com,2026-11-03 12:48:50,100.63,return,False
+R-50050,#2646,zara.wilson1246@example.com,2026-11-17 05:23:45,20.21,return,False
+R-50051,#5773,joe.shah3613@example.com,2026-11-09 13:11:18,11.56,goodwill,True
+R-50052,#3203,lucy.gray1671@example.com,2026-11-05 21:57:13,93.69,return,False
+R-50053,#2107,ella.turner836@example.com,2026-11-15 15:16:06,33.64,return,False
+R-50054,#1990,hana.kaur751@example.com,2026-11-07 03:44:45,18.26,goodwill,True
+R-50055,#1285,tom.khan218@example.com,2026-11-07 22:41:00,96.27,return,False
+R-50056,#5604,leah.cox3482@example.com,2026-11-20 17:59:15,99.23,return,False
+R-50057,#4072,omar.wright2328@example.com,2026-11-21 07:09:47,63.17,return,False
+R-50058,#8387,zara.brown5546@example.com,2026-11-18 16:24:19,17.34,return,False
+R-50059,#1315,imran.turner241@example.com,2026-11-19 01:24:24,33.35,goodwill,True
+R-50060,#2653,aisha.young1249@example.com,2026-11-14 10:26:36,56.07,cancelled,False
+R-50061,#2635,adam.bell1237@example.com,2026-11-13 04:30:56,90.15,return,False
+R-50062,#3831,omar.ali2144@example.com,2026-11-06 09:08:36,62.71,return,False
+R-50063,#6779,tom.price4366@example.com,2026-11-18 04:50:29,96.59,return,False
+R-50064,#7473,zara.kaur4876@example.com,2026-11-20 23:13:27,6.36,goodwill,True
+R-50065,#2463,hana.bell1106@example.com,2026-11-04 15:55:18,62.76,return,False
+R-50066,#3717,fatima.bell2061@example.com,2026-11-06 02:06:50,24.09,goodwill,True
+R-50067,#1215,priya.jones163@example.com,2026-11-18 10:10:13,50.81,return,False
+R-50068,#7805,dan.begum5122@example.com,2026-11-13 08:27:18,15.63,goodwill,True
+R-50069,#7039,theo.bell4563@example.com,2026-11-17T09:38:36Z,84.49,return,False
+R-50070,#8216,fatima.lloyd5417@example.com,2026-11-03 18:44:29,27.65,return,False
+R-50071,#2108,ravi.green837@example.com,2026-11-12 11:38:17,111.78,cancelled,False
+R-50072,#6521,kai.reid4178@example.com,2026-11-12 04:13:12,100.94,return,False
+R-50073,#8019,ryan.taylor5278@example.com,2026-11-07 21:58:33,120.0,cancelled,False
+R-50074,#3704,kai.walker2051@example.com,2026-11-18 00:17:54,16.59,goodwill,True
+R-50075,#3468,luke.lloyd1874@example.com,2026-11-03 22:31:22,39.53,cancelled,False
+R-50076,#5849,aisha.begum3669@example.com,2026-11-24T00:31:38Z,19.25,goodwill,True
+R-50077,#7731,anya.hart5068@example.com,2026-10-30 14:42:12,94.03,cancelled,False
+R-50078,#4103,ali.moore2349@example.com,2026-11-22 04:06:28,116.75,return,False
+R-50079,#4474,zara.clarke2630@example.com,2026-10-31 03:26:09,106.58,cancelled,False
+R-50080,#7479,adam.lewis4881@example.com,2026-11-01 15:30:11,110.28,cancelled,False
+R-50081,#8309,zara.turner5487@example.com,2026-11-01 01:09:08,25.54,cancelled,False
+R-50082,#1850,finn.lewis648@example.com,2026-11-10 15:43:13,24.64,cancelled,False
+R-50083,#2167,amira.jones882@example.com,2026-11-25 05:05:28,26.66,goodwill,True
+R-50084,#8239,aisha.mills5438@example.com,2026-11-16 14:23:40,73.46,return,False
+R-50085,#5327,ruby.gray3277@example.com,2026-11-12 11:26:42,63.13,return,False
+R-50086,#1553,finn.gray423@example.com,2026-11-09 03:04:11,35.3,return,False
+R-50087,#4012,anya.mills2281@example.com,2026-10-30 14:01:39,61.8,cancelled,False
+R-50088,#3810,joe.brown2129@example.com,2026-11-20 13:47:23,13.17,goodwill,True
+R-50089,#5542,aisha.khan3435@example.com,2026-11-22 12:54:31,116.33,return,False
+R-50090,#3722,dan.mills2064@example.com,2026-11-12 20:56:38,62.24,return,False
+R-50091,#4008,yusuf.scott2278@example.com,2026-11-11 10:48:40,99.3,return,False
+R-50092,#7825,fatima.turner5137@example.com,2026-11-06 01:01:24,71.05,return,False
+R-50093,#3202,luke.cox1670@example.com,2026-11-14 23:52:40,46.37,return,False
+R-50094,#4802,jack.price2883@example.com,2026-11-06 01:33:43,100.79,cancelled,False
+R-50095,#7409,holly.cox4830@example.com,2026-11-06 03:44:34,30.33,goodwill,True
+R-50096,#3281,aisha.gray1728@example.com,2026-11-06 17:14:59,17.86,goodwill,True
+R-50097,#4711,ravi.patel2814@example.com,2026-11-12 17:18:27,7.84,goodwill,True
+R-50098,#3067,mei.rose1564@example.com,2026-11-06 03:44:40,3.76,goodwill,True
+R-50099,#4602,luke.shah2729@example.com,2026-11-09 21:21:04,24.66,cancelled,False
+R-50100,#1835,dan.taylor637@example.com,2026-11-16 23:57:05,29.07,goodwill,True
+R-50101,#4982,ali.scott3015@example.com,2026-11-22 10:55:41,54.43,return,False
+R-50102,#3145,dan.ward1626@example.com,2026-11-11 21:58:45,117.77,cancelled,False
+R-50103,#2404,lucy.wood1063@example.com,2026-11-15 08:58:01,115.65,return,False
+R-50104,#2743,holly.baker1323@example.com,2026-11-16 11:45:50,20.7,goodwill,True
+R-50105,#4612,amira.ahmed2738@example.com,2026-11-06 06:29:58,47.15,return,False
+R-50106,#5365,isla.lewis3304@example.com,2026-11-11 10:09:25,118.68,return,False
+R-50107,#1560,yusuf.hart428@example.com,2026-11-10 05:16:05,117.73,return,False
+R-50108,#3594,anya.jones1963@example.com,2026-11-25 07:32:38,96.84,return,False
+R-50109,#8866,ruby.wilson5913@example.com,2026-11-17 00:17:13,86.8,return,False
+R-50110,#3934,aisha.hill2220@example.com,2026-11-03 22:22:04,26.87,goodwill,True
+R-50111,#2179,ali.mason890@example.com,2026-11-25 16:04:38,36.67,goodwill,True
+R-50112,#5573,erin.price3457@example.com,2026-11-05 13:02:48,66.29,cancelled,False
+R-50113,#5932,grace.clarke3730@example.com,2026-11-11 14:13:30,80.74,return,False
+R-50114,#1094,ben.rose72@example.com,2026-11-14 16:12:32,80.9,cancelled,False
+R-50115,#2177,mei.turner888@example.com,2026-11-22 06:22:35,92.35,return,False
+R-50116,#2063,ryan.smith803@example.com,2026-11-23 21:24:29,4.44,goodwill,True
+R-50117,#4586,priya.reid2717@example.com,2026-11-18 03:32:24,20.76,return,False
+R-50118,#8096,finn.lewis5334@example.com,2026-11-14 20:01:15,36.92,return,False
+R-50119,#6282,jack.mason3997@example.com,2026-11-23 19:46:09,31.61,return,False
+R-50120,#4974,ella.hughes3010@example.com,2026-11-10 05:32:06,90.77,return,False
+R-50121,#2608,fatima.mason1217@example.com,2026-11-09 00:53:09,4.24,goodwill,True
+R-50122,#1324,kai.turner247@example.com,2026-11-14T18:04:53Z,8.05,goodwill,True
+R-50123,#6369,luke.wood4062@example.com,2026-11-15 20:39:31,78.57,return,False
+R-50124,#4930,hana.dean2979@example.com,2026-11-16 05:16:50,19.04,return,False
+R-50125,#6381,max.hughes4070@example.com,2026-11-04 14:32:01,47.36,cancelled,False
+R-50126,#4093,sam.lloyd2342@example.com,2026-11-20 15:39:08,112.45,return,False
+R-50127,#3294,imran.baker1737@example.com,2026-11-16 19:15:27,79.05,return,False
+R-50128,#1768,isla.ali585@example.com,2026-11-07 17:24:47,11.88,goodwill,True
+R-50129,#6083,sofia.lewis3845@example.com,2026-11-08 16:20:52,50.96,return,False
+R-50130,#4250,holly.green2461@example.com,2026-11-14 12:42:14,42.97,return,False
+R-50131,#5767,lucy.wright3610@example.com,2026-11-16 23:35:30,59.33,return,False
+R-50132,#6966,ella.lewis4507@example.com,2026-11-05 02:32:20,109.5,return,False
+R-50133,#5474,mei.mason3388@example.com,2026-11-23 03:10:56,63.06,return,False
+R-50134,#3051,sam.khan1552@example.com,2026-11-19 15:59:09,78.29,return,False
+R-50135,#4224,ryan.hussain2441@example.com,2026-11-20 03:19:44,7.62,goodwill,True
+R-50136,#1134,jack.cox101@example.com,2026-11-14 07:08:20,44.2,return,False
+R-50137,#3031,dan.mills1539@example.com,2026-11-24 04:09:23,111.72,return,False
+R-50138,#1249,zara.lloyd189@example.com,2026-11-20 21:59:32,79.03,return,False
+R-50139,#8796,theo.scott5861@example.com,2026-11-08 13:07:10,33.02,cancelled,False
+R-50140,#4792,leah.reid2875@example.com,2026-11-09 11:27:26,76.21,return,False
+R-50141,#4999,ali.baker3026@example.com,2026-11-23 00:33:07,16.75,goodwill,True
+R-50142,#5381,finn.ali3318@example.com,2026-11-14 20:23:10,92.08,cancelled,False
+R-50143,#4127,finn.price2367@example.com,2026-11-04 05:54:13,76.4,cancelled,False
+R-50144,#1103,amira.wood78@example.com,2026-11-12 00:05:49,53.22,cancelled,False
+R-50145,#3830,ryan.jones2143@example.com,2026-11-16 08:44:07,119.17,return,False
+R-50146,#1807,holly.scott616@example.com,2026-11-16 00:24:36,74.67,return,False
+R-50147,#2490,erin.dean1128@example.com,2026-11-23 10:41:18,32.07,goodwill,True
+R-50148,#8230,luke.wright5430@example.com,2026-11-12T08:45:41Z,16.56,goodwill,True
+R-50149,#3558,erin.rose1941@example.com,2026-11-15 04:22:19,8.61,goodwill,True
+R-50150,#1572,josh.dean437@example.com,2026-11-07 18:46:42,118.85,cancelled,False
+R-50151,#5792,chloe.kaur3626@example.com,2026-11-23 15:45:00,108.83,return,False
+R-50152,#3992,isla.ali2267@example.com,2026-11-19 06:15:36,34.86,return,False
+R-50153,#2257,mei.mills950@example.com,2026-11-06 23:33:16,98.59,return,False
+R-50154,#4691,omar.mills2797@example.com,2026-11-10 05:33:35,20.06,cancelled,False
+R-50155,#1138,maya.scott105@example.com,2026-11-07 22:51:57,72.71,return,False
+R-50156,#6641,tom.smith4267@example.com,2026-11-12 05:40:27,39.33,return,False
+R-50157,#6358,fatima.mills4053@example.com,2026-11-01 21:48:07,89.88,cancelled,False
+R-50158,#6572,nina.gray4219@example.com,2026-11-21 13:55:39,35.72,goodwill,True
+R-50159,#4366,hana.scott2548@example.com,2026-11-21 08:30:17,19.17,return,False
+R-50160,#7486,aisha.young4888@example.com,2026-11-21 06:56:58,116.39,return,False
+R-50161,#6420,dan.price4101@example.com,2026-11-19 07:26:30,70.56,cancelled,False
+R-50162,#6307,ella.walker4018@example.com,2026-11-12 09:03:25,95.92,return,False
+R-50163,#1290,leah.smith221@example.com,2026-11-17 08:03:27,72.3,return,False
+R-50164,#1186,dan.baker140@example.com,2026-11-03 09:55:04,23.68,return,False
+R-50165,#3502,lucy.ward1900@example.com,2026-11-07 13:28:15,97.0,return,False
+R-50166,#3488,isla.wilson1889@example.com,2026-11-04 03:32:17,5.84,goodwill,True
+R-50167,#4209,lucy.evans2429@example.com,2026-11-09 07:04:39,26.7,return,False
+R-50168,#8847,adam.brown5899@example.com,2026-11-21 13:22:54,21.48,goodwill,True
+R-50169,#8750,kai.bell5826@example.com,2026-11-05 06:51:47,82.43,return,False
+R-50170,#4721,omar.taylor2821@example.com,2026-11-09 02:22:57,5.34,goodwill,True
+R-50171,#8597,josh.baker5714@example.com,2026-11-25 15:26:18,14.81,goodwill,True
+R-50172,#3005,omar.gray1521@example.com,2026-11-04 22:23:18,52.56,return,False
+R-50173,#2335,fatima.lloyd1011@example.com,2026-11-11 15:40:14,18.86,goodwill,True
+R-50174,#8887,tom.mills5928@example.com,2026-11-09 19:34:13,44.86,return,False
+R-50175,#1325,anya.walker248@example.com,2026-11-09 19:37:57,82.89,return,False
+R-50176,#4648,anya.ali2762@example.com,2026-11-14 22:06:01,22.88,return,False
+R-50177,#8026,erin.wilson5283@example.com,2026-11-13 02:09:57,105.41,return,False
+R-50178,#2730,yusuf.hussain1314@example.com,2026-11-12 01:33:05,16.25,return,False
+R-50179,#2830,max.wood1386@example.com,2026-11-18 14:11:57,27.07,goodwill,True
+R-50180,#7011,ben.patel4541@example.com,2026-11-15 14:07:19,104.68,cancelled,False
+R-50181,#5714,amira.gray3570@example.com,2026-11-20 01:42:36,18.26,return,False
+R-50182,#1365,hana.baker277@example.com,2026-11-18T08:22:59Z,79.26,return,False
+R-50183,#8274,yusuf.hill5464@example.com,2026-11-21 09:55:21,97.23,return,False
+R-50184,#1530,priya.ward405@example.com,2026-11-17 18:22:26,85.33,return,False
+R-50185,#8900,ben.mills5938@example.com,2026-11-07T14:56:30Z,113.63,return,False
+R-50186,#4810,holly.reid2888@example.com,2026-11-24 21:27:34,45.96,return,False
+R-50187,#2057,ali.wood798@example.com,2026-11-14 02:00:37,4.08,goodwill,True
+R-50188,#6699,omar.mills4308@example.com,2026-11-05 18:11:41,37.66,cancelled,False
+R-50189,#3687,anya.lloyd2035@example.com,2026-11-22 13:46:42,106.26,return,False
+R-50190,#2582,ella.price1199@example.com,2026-11-02 11:41:09,52.24,cancelled,False
+R-50191,#3147,fatima.smith1628@example.com,2026-11-08 08:34:43,33.94,goodwill,True
+R-50192,#4575,ella.scott2709@example.com,2026-11-06T17:44:32Z,31.41,goodwill,True
+R-50193,#1536,joe.hughes410@example.com,2026-11-07 05:14:50,28.8,return,False
+R-50194,#7924,aisha.scott5205@example.com,2026-11-19 22:21:27,2.99,goodwill,True
+R-50195,#2097,ali.turner829@example.com,2026-11-11 05:43:50,117.12,return,False
+R-50196,#5182,sofia.ali3163@example.com,2026-11-05 05:08:38,94.4,return,False
+R-50197,#8459,zara.dean5605@example.com,2026-11-14 22:53:41,76.81,cancelled,False
+R-50198,#4337,zara.bell2525@example.com,2026-11-22 09:35:15,35.82,return,False
+R-50199,#2671,isla.brown1263@example.com,2026-11-20 04:16:38,7.99,goodwill,True
+R-50200,#5829,amira.mills3653@example.com,2026-11-15 00:09:26,22.15,goodwill,True
+R-50201,#5269,leah.begum3232@example.com,2026-11-04 22:26:00,95.18,return,False
+R-50202,#5166,adam.rose3152@example.com,2026-11-10 00:37:27,57.02,return,False
+R-50203,#6219,holly.patel3947@example.com,2026-11-14T08:31:51Z,94.53,return,False
+R-50204,#3729,kai.mills2069@example.com,2026-11-23 12:41:00,48.16,return,False
+R-50205,#1914,theo.hall696@example.com,2026-11-16 04:30:57,25.33,goodwill,True
+R-50206,#7398,adam.smith4822@example.com,2026-11-09T06:57:50Z,87.79,return,False
+R-50207,#3556,maya.hall1939@example.com,2026-11-15 02:13:49,21.93,return,False
+R-50208,#2174,joe.jones886@example.com,2026-11-10 07:17:10,103.7,return,False
+R-50209,#4750,isla.begum2842@example.com,2026-11-20 12:59:02,19.55,price adjustment,True
+R-50210,#2831,ali.clarke1387@example.com,2026-11-15 04:24:02,15.7,price adjustment,True
+R-50211,#6788,tom.price4374@example.com,2026-11-06 22:55:49,19.83,price adjustment,True
+R-50212,#3587,ali.hussain1958@example.com,2026-11-09T03:28:08Z,22.03,price adjustment,True
+R-50213,#2837,yusuf.lewis1392@example.com,2026-11-19 11:58:01,37.09,price adjustment,True
+R-50214,#8978,priya.hussain5993@example.com,2026-11-26 18:38:24,42.49,price adjustment,True
+R-50215,#8312,ryan.reid5490@example.com,2026-11-19 07:30:39,11.76,price adjustment,True
+R-50216,#1151,leo.gray113@example.com,2026-11-21 04:24:51,4.15,price adjustment,True
+R-50217,#2598,kai.lloyd1211@example.com,2026-11-19 06:47:43,10.48,price adjustment,True
+R-50218,#7061,priya.shah4577@example.com,2026-11-24 04:58:49,34.94,price adjustment,True
+R-50219,#4338,theo.young2526@example.com,2026-11-12 10:02:40,14.94,price adjustment,True
+R-50220,#6749,aisha.jones4345@example.com,2026-11-19 23:55:51,6.19,price adjustment,True
+R-50221,#5128,omar.rose3124@example.com,2026-11-23 09:24:19,13.46,price adjustment,True
+R-50222,#4585,zara.bell2716@example.com,2026-11-20 10:40:02,13.82,price adjustment,True
+R-50223,#6842,ravi.mills4414@example.com,2026-11-21 05:44:07,9.07,price adjustment,True
+R-50224,#5824,imran.price3649@example.com,2026-11-22 06:53:37,23.86,price adjustment,True
+R-50225,#2828,leah.young1385@example.com,2026-11-30 15:38:28,4.32,price adjustment,True
+R-50226,#4407,josh.brown2581@example.com,2026-11-11T18:32:51Z,15.28,price adjustment,True
+R-50227,#1970,priya.reid735@example.com,2026-11-15 10:37:31,29.31,price adjustment,True
+R-50228,#4293,hana.wright2492@example.com,2026-11-13 07:19:04,10.62,price adjustment,True
+R-50229,#6868,aisha.turner4433@example.com,2026-11-19 06:04:58,4.33,price adjustment,True
+R-50230,#6720,grace.khan4323@example.com,2026-11-23 07:32:19,4.1,price adjustment,True
+R-50231,#7784,imran.gray5107@example.com,2026-11-03 21:14:54,18.93,price adjustment,True
+R-50232,#1554,chloe.begum424@example.com,2026-11-06 09:12:36,23.15,price adjustment,True
+R-50233,#1591,ben.scott452@example.com,2026-11-03 00:25:51,18.03,price adjustment,True
+R-50234,#6122,yusuf.shah3874@example.com,2026-11-04 18:42:27,34.94,price adjustment,True
+R-50235,#3523,holly.wilson1915@example.com,2026-11-07 17:17:48,23.25,price adjustment,True
+R-50236,#3641,finn.hill2000@example.com,2026-11-16 06:51:18,19.71,price adjustment,True
+R-50237,#5524,anya.young3423@example.com,2026-11-04 22:09:26,27.98,price adjustment,True
+R-50238,#2168,leah.begum883@example.com,2026-11-19 19:26:19,10.86,price adjustment,True
+R-50239,#7242,amira.patel4704@example.com,2026-11-22 17:04:34,18.47,price adjustment,True
+R-50240,#3284,imran.rose1730@example.com,2026-11-10 21:19:47,34.24,price adjustment,True
+R-50241,#4154,fatima.mills2386@example.com,2026-11-10 05:18:32,30.58,price adjustment,True
+R-50242,#5014,theo.wilson3038@example.com,2026-11-12 05:03:25,4.66,price adjustment,True
+R-50243,#2788,hana.walker1356@example.com,2026-11-14 20:50:21,6.94,price adjustment,True
+R-50244,#7519,maya.baker4912@example.com,2026-11-26 13:21:31,8.78,price adjustment,True
+R-50245,#3558,erin.rose1941@example.com,2026-11-03 22:51:58,12.87,price adjustment,True
+R-50246,#2242,priya.kaur940@example.com,2026-11-10 04:47:48,24.05,price adjustment,True
+R-50247,#6757,sam.dean4350@example.com,2026-11-13 18:55:10,16.94,price adjustment,True
+R-50248,#1747,finn.wood569@example.com,2026-11-08 15:21:26,11.63,price adjustment,True
+R-50249,#7452,chloe.reid4860@example.com,2026-11-12 16:38:16,32.86,price adjustment,True
+R-50250,#7772,zara.hughes5097@example.com,2026-11-26 02:21:06,2.05,price adjustment,True
+R-50251,#8457,ella.khan5603@example.com,2026-11-02 19:16:24,16.52,price adjustment,True
+R-50252,#5663,erin.hughes3529@example.com,2026-11-07 18:05:45,10.38,price adjustment,True
+R-50253,#8983,anya.jones5997@example.com,2026-11-27 14:11:59,37.68,price adjustment,True
+R-50254,#6118,josh.khan3871@example.com,2026-11-20 12:59:38,8.87,price adjustment,True
+R-50255,#4581,luke.hussain2713@example.com,2026-11-22 22:10:09,23.58,price adjustment,True
+R-50256,#6317,ella.wilson4025@example.com,2026-11-09 11:58:21,31.73,price adjustment,True
+R-50257,#4423,ben.brown2592@example.com,2026-11-01 04:54:02,6.05,price adjustment,True
+R-50258,#4632,holly.young2750@example.com,2026-11-05 14:36:29,19.72,price adjustment,True
+R-50259,#3544,ella.khan1932@example.com,2026-11-20 11:32:57,36.76,price adjustment,True
+R-50260,#5624,tom.jones3499@example.com,2026-11-26T04:18:45Z,20.2,price adjustment,True
+R-50261,#4962,ali.cox3001@example.com,2026-11-04 17:23:23,5.97,price adjustment,True
+R-50262,#2063,ryan.smith803@example.com,2026-11-06 21:47:58,12.46,price adjustment,True
+R-50263,#1539,holly.hart413@example.com,2026-11-08 10:26:44,35.53,price adjustment,True
+R-50264,#8245,leo.moore5441@example.com,2026-11-27 16:09:29,32.92,price adjustment,True
+R-50265,#4217,ali.hart2435@example.com,2026-11-15 04:48:49,14.12,price adjustment,True
+R-50266,#5479,jack.mills3392@example.com,2026-11-01 05:56:43,6.88,price adjustment,True
+R-50267,#5061,ella.kaur3075@example.com,2026-11-27 20:06:06,7.47,price adjustment,True
+R-50268,#8648,ruby.bell5753@example.com,2026-11-25 01:15:09,14.73,price adjustment,True

@@ -1,0 +1,2 @@
+ticket_id,refund_id,amount_gbp,partial,reason,match_rule,ai_caused,confidence,route,policy_section,truth
+T-10636,R-50062,58.32,False,"The AI approved a return of liners based only on the 30-day window, but the policy allows opened liners back within 30 days only if faulty. The customer did not mention a fault, so the approval contradicts policy and explains the refund.",order_number,True,0.85,auto,Returns,False
