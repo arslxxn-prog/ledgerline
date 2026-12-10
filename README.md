@@ -6,14 +6,16 @@ AI support vendors bill per "resolution", but their dashboards count a ticket as
 
 > All data in this repo is synthetic, generated with known ground truth so every step can be measured.
 
-## Status: week 2 of 3 complete (AI judgement layer)
+## Status: week 3 in progress (human review)
 
-| Done | Next (week 3) |
+| Done | Next |
 | --- | --- |
-| Synthetic month with ground truth, matcher, formulas, baselines | Review-queue UI (Streamlit) with human overrides |
-| Repeat-contact classifier and policy checker (rules and Claude) | One-page PDF report |
-| Policy retrieval, confidence routing, error quarantine, audit log | Second workflow on the same core: energy invoice checking |
-| Evaluation harness, 40 hard cases, threshold experiment, 19 tests | MCP server over the data (stretch) |
+| Synthetic month with ground truth, matcher, formulas, baselines | One-page PDF report |
+| Repeat-contact classifier and policy checker (rules and Claude) | MCP server over the data (stretch) |
+| Policy retrieval, confidence routing, error quarantine, audit log | |
+| Evaluation harness, 40 hard cases, threshold experiment | |
+| Review-queue UI (Streamlit) with human overrides | |
+| **Workflow 2: energy invoice checking (rules and Claude readers), 35 tests** | |
 
 ## Results (seed 42, Claude Haiku, threshold 0.6)
 
@@ -50,6 +52,29 @@ The rules look strong on the synthetic month because it is generated from templa
 
 **What went wrong along the way:** see [FAILURE_LOG.md](FAILURE_LOG.md). The biggest lesson was that low precision came from mislabelled ground truth, not the model: fixing the data took repeat precision from 0.76 to 1.00 without touching the prompt.
 
+## Workflow 2: energy invoice checking
+
+The same core idea applied to a different back office. A business with 24 sites receives 12 monthly electricity bills per site from three suppliers, each with its own invoice layout (a table, a letter with rates in £/kWh, a machine export in MWh). Suppliers make mistakes: wrong unit rate, estimated reads far above the meter, wrong standing-charge days, the levy charged at the wrong rate, and duplicate bills.
+
+- **Reading (the LLM's job):** Claude turns each invoice into a validated `InvoiceFields` record in fixed units. A regex reader is the baseline: exact on the layouts someone wrote patterns for, and it refuses the rest rather than guessing.
+- **Checking (code's job):** a reading gate first confirms the invoice adds up on its own numbers (otherwise it goes to review). Then the bill is recomputed from the contract rates and metered kWh, and the difference is split into causes (rate, volume, standing charge, levy) in £ including VAT. Duplicates are charged in full.
+- **Output:** `runs/energy_<reader>_claims.csv`, a dispute list with the site, the £ to claim back and a one-line reason (e.g. *"day rate 25.890p vs contract 23.160p"*).
+
+| Reader (seed 42, 294 invoices, £46,459 truly overcharged) | Precision | Recall | Sent to review | £ found |
+| --- | --- | --- | --- | --- |
+| Perfect reading (answer key): tests the checker alone | 1.00 | 1.00 | 0% | £46,459 |
+| Regex rules | 1.00 | 0.66 | 34% (the unfamiliar layout) | £26,850 |
+| **Claude Haiku** (all three layouts, 57 s, ~460k in / 110k out tokens) | **1.00** | **1.00** | **0%** | **£46,459** |
+
+Claude closed the whole gap the regex reader left: same precision, every overcharge found, nothing left for a person to read. With prompt v1, the levy and VAT were left blank on a quarter of one supplier's invoices (it labels them `levy=` and `tax=`). The results were still right, because the checker recomputes every bill, but a one-line fix in prompt v2 took both fields to 100% (failure log #7).
+
+```bash
+python -m ledgerline.energy.generate --seed 42
+python -m ledgerline.energy.run --extractor rules
+python -m ledgerline.energy.run --extractor llm --limit 30   # cheap smoke test
+python -m ledgerline.energy.run --extractor llm
+```
+
 ## Run it
 
 ```bash
@@ -69,6 +94,14 @@ python -m ledgerline.eval --judge llm --limit 80    # cheap smoke test of the fu
 python -m ledgerline.eval --judge llm               # full month; answers are cached, reruns are free
 ```
 
+Then review the calls the model wasn't sure about:
+
+```bash
+streamlit run app.py
+```
+
+The queue shows the least confident calls first, with both conversations side by side and the model's answer, confidence and reason. Each decision is stored as a new row in the audit log's `overrides` table, next to the model's original verdict (which is never edited). The report at the bottom shows the numbers **before review**, **after review**, and against the **answer key** (synthetic data only).
+
 Each `eval` run appends a row to `evals.csv` (scores, review share, tokens, time) and saves its wrong calls to `runs/` for the failure log.
 
 ## Layout
@@ -84,6 +117,10 @@ ledgerline/llm.py        RulesJudge and LLMJudge (forced tool call, validation r
 ledgerline/retrieval.py  picks the relevant policy section for the policy checker
 ledgerline/judging.py    runs a judge over the evidence, routes by confidence, quarantines errors
 ledgerline/audit.py      append-only SQLite log of every decision
+ledgerline/review.py     review queue logic: pending items, human overrides, report before/after review
+app.py                   Streamlit review screen (a thin layer over review.py)
+ledgerline/energy/       workflow 2: generate.py (portfolio + invoices + answer key), extract.py (rules / Claude readers),
+                         check.py (reading gate, expected bill, cause breakdown), run.py (dispute list + scores)
 ledgerline/eval.py       end-to-end evaluation against ground truth, appends to evals.csv
 ledgerline/hard_eval.py  scores a judge on data/hard_cases.csv
 FAILURE_LOG.md           every wrong result, its cause, fix and lesson
@@ -103,4 +140,5 @@ tests/                   window edges, refund timing, alias emails, formulas, ro
 - **Every link is explainable.** Each match records its rule (`email`, `name`, `order_number`).
 - **Measured, not assumed.** Ground truth from the generator means every change gets a precision and recall score.
 - **Confidence gates the numbers.** Only decisions above the threshold count; the rest wait in a review queue, and failed calls are quarantined rather than guessed.
+- **Humans decide the uncertain calls, and the log keeps both answers.** An unreviewed item never counts. A human decision is a new row, never an edit, and the latest review wins, so every number in the report can be traced to who decided it.
 - **Retrieval sized to the problem.** The policy is short, so keyword retrieval picks the section; embeddings are the upgrade for a long policy library.

@@ -3,6 +3,13 @@
 Every wrong result found while building Ledgerline: what happened, why, the fix, and the lesson.
 Newest first.
 
+## 7. Claude left the levy and VAT blank on one supplier's invoices
+- **Symptom:** in the energy workflow, the full Claude run was perfect on the money (all 44 overcharges, £46,459) but read the levy and VAT exactly on only 91-92% of invoices.
+- **Investigation:** the run now prints every wrong field with the supplier and what was read. All 26 levy misses and all 25 VAT misses were blank values on Corewell invoices, which label them `levy=` and `tax=`. The prompt never said those words mean CCL and VAT, so the model declined to guess. The reading gate stayed quiet because a blank is filled from arithmetic, not trusted.
+- **Fix:** prompt v2 adds one line naming the label synonyms (levy, tax, gross). Prompt v1 is kept for comparison, and `--prompt` and `--supplier` let one supplier be re-measured on its own.
+- **Result:** on Corewell's 99 invoices, levy 74% to **100%** and VAT 75% to **100%**, with the same results and no new errors. The re-test cost about a third of a full run.
+- **Lesson:** a perfect headline number can hide a weak field. Measuring every field, split by source, turned "it works" into a specific, one-line fix. A blank that admits it doesn't know is safer than a confident guess, but it still needs fixing.
+
 ## 6. Repeat-contact precision 0.76: the labels were wrong, not the model
 - **Symptom:** Claude's same-issue precision was 0.76, lower than the keyword rules (0.84).
 - **Investigation:** read all 12 wrong calls in `runs/*_repeat_errors.csv`. Eleven were cases where Claude said "same issue" and the ground truth said no. Most were coincidental second tickets from the same customer ("Where is my order? It's been a week" after a promised replacement), which plainly *are* the same issue. The generator labelled anything it had not deliberately planted as "not the same". One more was a generator bug: a timothy-hay question paired with a "the liner doesn't fit" follow-up.

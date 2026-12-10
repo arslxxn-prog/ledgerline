@@ -1,0 +1,16 @@
+invoice_id,site,status,error_type,overcharge_gbp,why,mpan,period_start
+INV-70165,Wolverhampton store,flagged,estimated_read,602.64,"billed £4,514.18, expected £3,911.54: billed 16,050 kWh vs metered 13,893 kWh (estimated read). Causes: volume £602.65",1462704828148,2026-11-01
+INV-70294,Derby store,flagged,duplicate,3055.78,same supply point and period already billed on INV-70285,3542784980841,2026-01-01
+INV-70330,Derby store,flagged,standing_days,4.26,"billed £2,186.95, expected £2,182.69: 37 days at 50.77p vs 30 days at 50.77p. Causes: standing £4.26",3542784980841,2026-09-01
+INV-70523,Solihull store,flagged,estimated_read,446.58,"billed £2,483.40, expected £2,036.82: billed 8,537 kWh vs metered 6,990 kWh (estimated read). Causes: volume £446.59",6763201632870,2026-07-01
+INV-70537,Solihull store,flagged,estimated_read,615.74,"billed £3,079.52, expected £2,463.78: billed 10,602 kWh vs metered 8,469 kWh (estimated read). Causes: volume £615.76",6763201632870,2026-10-01
+INV-70544,Solihull store,flagged,estimated_read,835.14,"billed £3,185.38, expected £2,350.24: billed 10,971 kWh vs metered 8,078 kWh (estimated read). Causes: volume £835.13",6763201632870,2026-11-01
+INV-70837,Nuneaton store,flagged,estimated_read,1260.31,"billed £7,201.27, expected £5,940.96: billed 27,138 kWh vs metered 22,371 kWh (estimated read). Causes: volume £1,260.31",9027874296717,2026-02-01
+INV-70854,Nuneaton store,flagged,wrong_rate,795.64,"billed £6,377.58, expected £5,581.94: day rate 28.168p vs contract 23.784p. Causes: rate £795.64",9027874296717,2026-04-01
+INV-70868,Nuneaton store,flagged,duplicate,5153.56,same supply point and period already billed on INV-70860,9027874296717,2026-05-01
+INV-70880,Nuneaton store,flagged,standing_days,6.59,"billed £4,510.55, expected £4,503.96: 38 days at 78.51p vs 31 days at 78.51p. Causes: standing £6.59",9027874296717,2026-07-01
+INV-70888,Nuneaton store,flagged,estimated_read,2097.41,"billed £7,394.64, expected £5,297.23: billed 27,862 kWh vs metered 19,929 kWh (estimated read). Causes: volume £2,097.41",9027874296717,2026-11-01
+INV-71044,Stafford store,flagged,duplicate,3866.53,same supply point and period already billed on INV-71041,0748217594647,2026-05-01
+INV-71058,Stafford store,flagged,estimated_read,858.13,"billed £4,716.38, expected £3,858.25: billed 15,826 kWh vs metered 12,932 kWh (estimated read). Causes: volume £858.13",0748217594647,2026-08-01
+INV-71067,Stafford store,flagged,standing_days,6.17,"billed £3,836.41, expected £3,830.24: 38 days at 64.23p vs 30 days at 64.23p. Causes: standing £6.17",0748217594647,2026-09-01
+INV-71389,Burton store,flagged,standing_days,5.07,"billed £2,443.10, expected £2,438.03: 34 days at 70.52p vs 28 days at 70.52p. Causes: standing £5.08",1613696816453,2026-02-01

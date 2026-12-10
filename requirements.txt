@@ -3,3 +3,4 @@ duckdb>=1.0
 pydantic>=2.6
 anthropic>=0.40
 pytest>=8
+streamlit>=1.40

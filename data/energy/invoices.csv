@@ -1,0 +1,2542 @@
+invoice_id,mpan,supplier,text
+INV-70007,1043321819600,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70007
+Supply point (MPAN): 1043321819600
+Billing period: 01/12/2025 to 31/12/2025
+Meter read type: A
+----------------------------------------------------
+Day units        14,064 kWh @ 21.750 p/kWh   £3,058.92
+Night units       5,469 kWh @ 14.163 p/kWh   £774.57
+Standing charge 31 days @ 75.10 p/day      £23.28
+Climate Change Levy                         £156.46
+Net amount                                  £4,013.23
+VAT @ 20%                                   £802.65
+TOTAL DUE                                   £4,815.88"
+INV-70008,1043321819600,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70008
+Supply point (MPAN): 1043321819600
+Billing period: 01/01/2026 to 31/01/2026
+Meter read type: A
+----------------------------------------------------
+Day units        12,728 kWh @ 21.750 p/kWh   £2,768.34
+Night units       4,950 kWh @ 14.163 p/kWh   £701.07
+Standing charge 31 days @ 75.10 p/day      £23.28
+Climate Change Levy                         £141.60
+Net amount                                  £3,634.29
+VAT @ 20%                                   £726.86
+TOTAL DUE                                   £4,361.15"
+INV-70013,1043321819600,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70013
+Supply point (MPAN): 1043321819600
+Billing period: 01/02/2026 to 28/02/2026
+Meter read type: A
+----------------------------------------------------
+Day units        14,180 kWh @ 21.750 p/kWh   £3,084.15
+Night units       5,514 kWh @ 14.163 p/kWh   £780.95
+Standing charge 28 days @ 75.10 p/day      £21.03
+Climate Change Levy                         £260.95
+Net amount                                  £4,147.08
+VAT @ 20%                                   £829.42
+TOTAL DUE                                   £4,976.50"
+INV-70019,1043321819600,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70019
+Supply point (MPAN): 1043321819600
+Billing period: 01/03/2026 to 31/03/2026
+Meter read type: A
+----------------------------------------------------
+Day units        10,042 kWh @ 21.750 p/kWh   £2,184.14
+Night units       3,905 kWh @ 14.163 p/kWh   £553.07
+Standing charge 31 days @ 75.10 p/day      £23.28
+Climate Change Levy                         £111.72
+Net amount                                  £2,872.20
+VAT @ 20%                                   £574.44
+TOTAL DUE                                   £3,446.64"
+INV-70025,1043321819600,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70025
+Supply point (MPAN): 1043321819600
+Billing period: 01/04/2026 to 30/04/2026
+Meter read type: A
+----------------------------------------------------
+Day units         9,927 kWh @ 21.750 p/kWh   £2,159.12
+Night units       3,861 kWh @ 14.163 p/kWh   £546.83
+Standing charge 30 days @ 75.10 p/day      £22.53
+Climate Change Levy                         £110.44
+Net amount                                  £2,838.93
+VAT @ 20%                                   £567.79
+TOTAL DUE                                   £3,406.72"
+INV-70026,1043321819600,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70026
+Supply point (MPAN): 1043321819600
+Billing period: 01/05/2026 to 31/05/2026
+Meter read type: A
+----------------------------------------------------
+Day units        11,535 kWh @ 21.750 p/kWh   £2,508.86
+Night units       4,486 kWh @ 14.163 p/kWh   £635.35
+Standing charge 31 days @ 75.10 p/day      £23.28
+Climate Change Levy                         £128.33
+Net amount                                  £3,295.82
+VAT @ 20%                                   £659.16
+TOTAL DUE                                   £3,954.98"
+INV-70033,1043321819600,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70033
+Supply point (MPAN): 1043321819600
+Billing period: 01/06/2026 to 30/06/2026
+Meter read type: A
+----------------------------------------------------
+Day units        10,153 kWh @ 21.750 p/kWh   £2,208.28
+Night units       3,948 kWh @ 14.163 p/kWh   £559.16
+Standing charge 30 days @ 75.10 p/day      £22.53
+Climate Change Levy                         £112.95
+Net amount                                  £2,902.91
+VAT @ 20%                                   £580.58
+TOTAL DUE                                   £3,483.49"
+INV-70039,1043321819600,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70039
+Supply point (MPAN): 1043321819600
+Billing period: 01/07/2026 to 31/07/2026
+Meter read type: A
+----------------------------------------------------
+Day units         8,889 kWh @ 21.750 p/kWh   £1,933.36
+Night units       3,457 kWh @ 14.163 p/kWh   £489.61
+Standing charge 31 days @ 75.10 p/day      £23.28
+Climate Change Levy                         £98.89
+Net amount                                  £2,545.14
+VAT @ 20%                                   £509.03
+TOTAL DUE                                   £3,054.17"
+INV-70040,1043321819600,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70040
+Supply point (MPAN): 1043321819600
+Billing period: 01/08/2026 to 31/08/2026
+Meter read type: A
+----------------------------------------------------
+Day units         9,857 kWh @ 21.750 p/kWh   £2,143.90
+Night units       3,833 kWh @ 14.163 p/kWh   £542.87
+Standing charge 31 days @ 75.10 p/day      £23.28
+Climate Change Levy                         £109.66
+Net amount                                  £2,819.71
+VAT @ 20%                                   £563.94
+TOTAL DUE                                   £3,383.65"
+INV-70042,1043321819600,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70042
+Supply point (MPAN): 1043321819600
+Billing period: 01/09/2026 to 30/09/2026
+Meter read type: A
+----------------------------------------------------
+Day units        11,133 kWh @ 21.750 p/kWh   £2,421.43
+Night units       4,330 kWh @ 14.163 p/kWh   £613.26
+Standing charge 30 days @ 75.10 p/day      £22.53
+Climate Change Levy                         £123.86
+Net amount                                  £3,181.08
+VAT @ 20%                                   £636.22
+TOTAL DUE                                   £3,817.30"
+INV-70049,1043321819600,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70049
+Supply point (MPAN): 1043321819600
+Billing period: 01/10/2026 to 31/10/2026
+Meter read type: A
+----------------------------------------------------
+Day units        11,552 kWh @ 21.750 p/kWh   £2,512.56
+Night units       4,492 kWh @ 14.163 p/kWh   £636.20
+Standing charge 31 days @ 75.10 p/day      £23.28
+Climate Change Levy                         £128.51
+Net amount                                  £3,300.55
+VAT @ 20%                                   £660.11
+TOTAL DUE                                   £3,960.66"
+INV-70055,1043321819600,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70055
+Supply point (MPAN): 1043321819600
+Billing period: 01/11/2026 to 30/11/2026
+Meter read type: A
+----------------------------------------------------
+Day units        10,307 kWh @ 21.750 p/kWh   £2,241.77
+Night units       4,008 kWh @ 14.163 p/kWh   £567.65
+Standing charge 30 days @ 75.10 p/day      £22.53
+Climate Change Levy                         £114.66
+Net amount                                  £2,946.62
+VAT @ 20%                                   £589.32
+TOTAL DUE                                   £3,535.94"
+INV-70056,2553419283276,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70056
+Hello, here is your electricity bill for meter point 2553419283276 covering 01 December 2025 - 31 December 2025.
+Reading: actual reading.
+You used 8,262 kWh during the day at £0.23160 per kWh and 3,213 kWh overnight at £0.17627 per kWh.
+Daily charge: £0.7941 x 31 days.
+CCL: £91.91. VAT (20%): £519.27.
+Amount to pay: £3,115.63"
+INV-70061,2553419283276,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70061
+Hello, here is your electricity bill for meter point 2553419283276 covering 01 January 2026 - 31 January 2026.
+Reading: actual reading.
+You used 8,098 kWh during the day at £0.25890 per kWh and 3,149 kWh overnight at £0.17627 per kWh.
+Daily charge: £0.7941 x 31 days.
+CCL: £90.09. VAT (20%): £553.27.
+Amount to pay: £3,319.63"
+INV-70067,2553419283276,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70067
+Hello, here is your electricity bill for meter point 2553419283276 covering 01 February 2026 - 28 February 2026.
+Reading: actual reading.
+You used 7,820 kWh during the day at £0.23160 per kWh and 3,041 kWh overnight at £0.17627 per kWh.
+Daily charge: £0.7941 x 28 days.
+CCL: £87.00. VAT (20%): £491.28.
+Amount to pay: £2,947.66"
+INV-70075,2553419283276,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70075
+Hello, here is your electricity bill for meter point 2553419283276 covering 01 March 2026 - 31 March 2026.
+Reading: actual reading.
+You used 6,456 kWh during the day at £0.23160 per kWh and 2,511 kWh overnight at £0.17627 per kWh.
+Daily charge: £0.7941 x 31 days.
+CCL: £71.83. VAT (20%): £406.85.
+Amount to pay: £2,441.12"
+INV-70082,2553419283276,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70082
+Hello, here is your electricity bill for meter point 2553419283276 covering 01 April 2026 - 30 April 2026.
+Reading: actual reading.
+You used 6,361 kWh during the day at £0.23160 per kWh and 2,474 kWh overnight at £0.17627 per kWh.
+Daily charge: £0.7941 x 37 days.
+CCL: £70.77. VAT (20%): £401.89.
+Amount to pay: £2,411.34"
+INV-70086,2553419283276,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70086
+Hello, here is your electricity bill for meter point 2553419283276 covering 01 May 2026 - 31 May 2026.
+Reading: actual reading.
+You used 7,395 kWh during the day at £0.23160 per kWh and 2,876 kWh overnight at £0.17627 per kWh.
+Daily charge: £0.7941 x 31 days.
+CCL: £82.27. VAT (20%): £465.30.
+Amount to pay: £2,791.82"
+INV-70088,2553419283276,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70088
+Hello, here is your electricity bill for meter point 2553419283276 covering 01 June 2026 - 30 June 2026.
+Reading: actual reading.
+You used 6,778 kWh during the day at £0.23160 per kWh and 2,636 kWh overnight at £0.17627 per kWh.
+Daily charge: £0.7941 x 40 days.
+CCL: £75.41. VAT (20%): £428.32.
+Amount to pay: £2,569.92"
+INV-70091,2553419283276,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70091
+Hello, here is your electricity bill for meter point 2553419283276 covering 01 July 2026 - 31 July 2026.
+Reading: actual reading.
+You used 6,480 kWh during the day at £0.23160 per kWh and 2,520 kWh overnight at £0.17627 per kWh.
+Daily charge: £0.7941 x 31 days.
+CCL: £72.09. VAT (20%): £408.34.
+Amount to pay: £2,450.02"
+INV-70098,2553419283276,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70098
+Hello, here is your electricity bill for meter point 2553419283276 covering 01 August 2026 - 31 August 2026.
+Reading: actual reading.
+You used 6,322 kWh during the day at £0.23160 per kWh and 2,459 kWh overnight at £0.17627 per kWh.
+Daily charge: £0.7941 x 31 days.
+CCL: £70.34. VAT (20%): £398.52.
+Amount to pay: £2,391.10"
+INV-70106,2553419283276,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70106
+Hello, here is your electricity bill for meter point 2553419283276 covering 01 September 2026 - 30 September 2026.
+Reading: actual reading.
+You used 6,982 kWh during the day at £0.23160 per kWh and 2,715 kWh overnight at £0.17627 per kWh.
+Daily charge: £0.7941 x 30 days.
+CCL: £77.67. VAT (20%): £439.42.
+Amount to pay: £2,636.51"
+INV-70107,2553419283276,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70107
+Hello, here is your electricity bill for meter point 2553419283276 covering 01 October 2026 - 31 October 2026.
+Reading: actual reading.
+You used 6,890 kWh during the day at £0.23160 per kWh and 2,679 kWh overnight at £0.17627 per kWh.
+Daily charge: £0.7941 x 31 days.
+CCL: £76.65. VAT (20%): £433.84.
+Amount to pay: £2,603.06"
+INV-70113,2553419283276,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70113
+Hello, here is your electricity bill for meter point 2553419283276 covering 01 November 2026 - 30 November 2026.
+Reading: actual reading.
+You used 7,097 kWh during the day at £0.23160 per kWh and 2,760 kWh overnight at £0.17627 per kWh.
+Daily charge: £0.7941 x 37 days.
+CCL: £78.95. VAT (20%): £447.70.
+Amount to pay: £2,686.20"
+INV-70114,1462704828148,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70114; SUPPLY=1462704828148
+FROM=2025-12-01; TO=2025-12-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=13.901 offpeak=5.406
+TARIFF: peak 25.872p offpeak 13.764p fixed 83.13p/d
+CHARGES_GBP: energy=4340.55 fixed=25.77 levy=154.65 tax=904.19 gross=5425.16"
+INV-70116,1462704828148,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70116; SUPPLY=1462704828148
+FROM=2026-01-01; TO=2026-01-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=13.428 offpeak=5.222
+TARIFF: peak 25.872p offpeak 13.764p fixed 83.13p/d
+CHARGES_GBP: energy=4192.85 fixed=25.77 levy=149.39 tax=873.60 gross=5241.61"
+INV-70121,1462704828148,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70121; SUPPLY=1462704828148
+FROM=2026-02-01; TO=2026-02-28; DAYS=28; READ=ACT
+CONSUMPTION_MWH: peak=14.297 offpeak=5.560
+TARIFF: peak 25.872p offpeak 13.764p fixed 83.13p/d
+CHARGES_GBP: energy=4464.20 fixed=23.28 levy=159.05 tax=929.31 gross=5575.84"
+INV-70123,1462704828148,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70123; SUPPLY=1462704828148
+FROM=2026-03-01; TO=2026-03-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=9.985 offpeak=3.883
+TARIFF: peak 25.872p offpeak 13.764p fixed 83.13p/d
+CHARGES_GBP: energy=3117.78 fixed=25.77 levy=111.08 tax=650.93 gross=3905.56"
+INV-70125,1462704828148,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70125; SUPPLY=1462704828148
+FROM=2026-04-01; TO=2026-04-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=9.661 offpeak=3.757
+TARIFF: peak 25.872p offpeak 13.764p fixed 83.13p/d
+CHARGES_GBP: energy=3016.61 fixed=24.94 levy=107.48 tax=629.81 gross=3778.84"
+INV-70128,1462704828148,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70128; SUPPLY=1462704828148
+FROM=2026-05-01; TO=2026-05-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=11.541 offpeak=4.488
+TARIFF: peak 25.872p offpeak 13.764p fixed 83.13p/d
+CHARGES_GBP: energy=3603.62 fixed=25.77 levy=128.39 tax=751.56 gross=4509.34"
+INV-70137,1462704828148,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70137; SUPPLY=1462704828148
+FROM=2026-06-01; TO=2026-06-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=8.776 offpeak=3.413
+TARIFF: peak 25.872p offpeak 13.764p fixed 83.13p/d
+CHARGES_GBP: energy=2740.29 fixed=24.94 levy=97.63 tax=572.57 gross=3435.43"
+INV-70144,1462704828148,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70144; SUPPLY=1462704828148
+FROM=2026-07-01; TO=2026-07-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=8.845 offpeak=3.440
+TARIFF: peak 25.872p offpeak 13.764p fixed 83.13p/d
+CHARGES_GBP: energy=2761.86 fixed=25.77 levy=98.40 tax=577.21 gross=3463.24"
+INV-70148,1462704828148,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70148; SUPPLY=1462704828148
+FROM=2026-08-01; TO=2026-08-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=10.361 offpeak=4.029
+TARIFF: peak 25.872p offpeak 13.764p fixed 83.13p/d
+CHARGES_GBP: energy=3235.15 fixed=25.77 levy=115.26 tax=675.24 gross=4051.42"
+INV-70154,1462704828148,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70154; SUPPLY=1462704828148
+FROM=2026-09-01; TO=2026-09-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=10.982 offpeak=4.271
+TARIFF: peak 25.872p offpeak 13.764p fixed 83.13p/d
+CHARGES_GBP: energy=3429.12 fixed=24.94 levy=122.18 tax=715.25 gross=4291.49"
+INV-70156,1462704828148,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70156; SUPPLY=1462704828148
+FROM=2026-10-01; TO=2026-10-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=10.403 offpeak=4.046
+TARIFF: peak 25.872p offpeak 13.764p fixed 83.13p/d
+CHARGES_GBP: energy=3248.36 fixed=25.77 levy=115.74 tax=677.97 gross=4067.84"
+INV-70165,1462704828148,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70165; SUPPLY=1462704828148
+FROM=2026-11-01; TO=2026-11-30; DAYS=30; READ=EST
+CONSUMPTION_MWH: peak=11.556 offpeak=4.494
+TARIFF: peak 25.872p offpeak 13.764p fixed 83.13p/d
+CHARGES_GBP: energy=3608.32 fixed=24.94 levy=128.56 tax=752.36 gross=4514.18"
+INV-70169,3930103105183,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70169
+Supply point (MPAN): 3930103105183
+Billing period: 01/12/2025 to 31/12/2025
+Meter read type: A
+----------------------------------------------------
+Day units        17,026 kWh @ 23.228 p/kWh   £3,954.80
+Night units       6,621 kWh @ 15.427 p/kWh   £1,021.42
+Standing charge 31 days @ 71.96 p/day      £22.31
+Climate Change Levy                         £189.41
+Net amount                                  £5,187.94
+VAT @ 20%                                   £1,037.59
+TOTAL DUE                                   £6,225.53"
+INV-70173,3930103105183,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70173
+Supply point (MPAN): 3930103105183
+Billing period: 01/01/2026 to 31/01/2026
+Meter read type: A
+----------------------------------------------------
+Day units        16,717 kWh @ 23.228 p/kWh   £3,883.02
+Night units       6,501 kWh @ 15.427 p/kWh   £1,002.91
+Standing charge 31 days @ 71.96 p/day      £22.31
+Climate Change Levy                         £185.98
+Net amount                                  £5,094.22
+VAT @ 20%                                   £1,018.84
+TOTAL DUE                                   £6,113.06"
+INV-70179,3930103105183,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70179
+Supply point (MPAN): 3930103105183
+Billing period: 01/02/2026 to 28/02/2026
+Meter read type: A
+----------------------------------------------------
+Day units        14,533 kWh @ 23.228 p/kWh   £3,375.73
+Night units       5,652 kWh @ 15.427 p/kWh   £871.93
+Standing charge 28 days @ 71.96 p/day      £20.15
+Climate Change Levy                         £161.68
+Net amount                                  £4,429.49
+VAT @ 20%                                   £885.90
+TOTAL DUE                                   £5,315.39"
+INV-70180,3930103105183,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70180
+Supply point (MPAN): 3930103105183
+Billing period: 01/03/2026 to 31/03/2026
+Meter read type: A
+----------------------------------------------------
+Day units        12,460 kWh @ 23.228 p/kWh   £2,894.21
+Night units       4,845 kWh @ 15.427 p/kWh   £747.44
+Standing charge 31 days @ 71.96 p/day      £22.31
+Climate Change Levy                         £138.61
+Net amount                                  £3,802.57
+VAT @ 20%                                   £760.51
+TOTAL DUE                                   £4,563.08"
+INV-70182,3930103105183,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70182
+Supply point (MPAN): 3930103105183
+Billing period: 01/04/2026 to 30/04/2026
+Meter read type: A
+----------------------------------------------------
+Day units        13,092 kWh @ 23.228 p/kWh   £3,041.01
+Night units       5,091 kWh @ 15.427 p/kWh   £785.39
+Standing charge 30 days @ 71.96 p/day      £21.59
+Climate Change Levy                         £145.65
+Net amount                                  £3,993.64
+VAT @ 20%                                   £798.73
+TOTAL DUE                                   £4,792.37"
+INV-70184,3930103105183,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70184
+Supply point (MPAN): 3930103105183
+Billing period: 01/05/2026 to 31/05/2026
+Meter read type: A
+----------------------------------------------------
+Day units        11,541 kWh @ 23.228 p/kWh   £2,680.74
+Night units       4,488 kWh @ 15.427 p/kWh   £692.36
+Standing charge 31 days @ 71.96 p/day      £22.31
+Climate Change Levy                         £128.39
+Net amount                                  £3,523.81
+VAT @ 20%                                   £704.76
+TOTAL DUE                                   £4,228.57"
+INV-70192,3930103105183,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70192
+Supply point (MPAN): 3930103105183
+Billing period: 01/06/2026 to 30/06/2026
+Meter read type: A
+----------------------------------------------------
+Day units        10,815 kWh @ 23.228 p/kWh   £2,512.11
+Night units       4,206 kWh @ 15.427 p/kWh   £648.86
+Standing charge 30 days @ 71.96 p/day      £21.59
+Climate Change Levy                         £120.32
+Net amount                                  £3,302.88
+VAT @ 20%                                   £660.58
+TOTAL DUE                                   £3,963.46"
+INV-70195,3930103105183,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70195
+Supply point (MPAN): 3930103105183
+Billing period: 01/06/2026 to 30/06/2026
+Meter read type: A
+----------------------------------------------------
+Day units        10,815 kWh @ 23.228 p/kWh   £2,512.11
+Night units       4,206 kWh @ 15.427 p/kWh   £648.86
+Standing charge 30 days @ 71.96 p/day      £21.59
+Climate Change Levy                         £120.32
+Net amount                                  £3,302.88
+VAT @ 20%                                   £660.58
+TOTAL DUE                                   £3,963.46"
+INV-70199,3930103105183,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70199
+Supply point (MPAN): 3930103105183
+Billing period: 01/07/2026 to 31/07/2026
+Meter read type: A
+----------------------------------------------------
+Day units        11,210 kWh @ 23.228 p/kWh   £2,603.86
+Night units       4,359 kWh @ 15.427 p/kWh   £672.46
+Standing charge 31 days @ 71.96 p/day      £22.31
+Climate Change Levy                         £124.71
+Net amount                                  £3,423.34
+VAT @ 20%                                   £684.67
+TOTAL DUE                                   £4,108.01"
+INV-70208,3930103105183,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70208
+Supply point (MPAN): 3930103105183
+Billing period: 01/08/2026 to 31/08/2026
+Meter read type: E
+----------------------------------------------------
+Day units        16,550 kWh @ 23.228 p/kWh   £3,844.23
+Night units       6,436 kWh @ 15.427 p/kWh   £992.88
+Standing charge 31 days @ 71.96 p/day      £22.31
+Climate Change Levy                         £184.12
+Net amount                                  £5,043.55
+VAT @ 20%                                   £1,008.71
+TOTAL DUE                                   £6,052.26"
+INV-70217,3930103105183,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70217
+Supply point (MPAN): 3930103105183
+Billing period: 01/09/2026 to 30/09/2026
+Meter read type: A
+----------------------------------------------------
+Day units        11,635 kWh @ 23.228 p/kWh   £2,702.58
+Night units       4,525 kWh @ 15.427 p/kWh   £698.07
+Standing charge 30 days @ 71.96 p/day      £21.59
+Climate Change Levy                         £129.44
+Net amount                                  £3,551.68
+VAT @ 20%                                   £710.34
+TOTAL DUE                                   £4,262.02"
+INV-70221,3930103105183,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70221
+Supply point (MPAN): 3930103105183
+Billing period: 01/10/2026 to 31/10/2026
+Meter read type: A
+----------------------------------------------------
+Day units        13,503 kWh @ 23.228 p/kWh   £3,136.48
+Night units       5,251 kWh @ 15.427 p/kWh   £810.07
+Standing charge 31 days @ 71.96 p/day      £22.31
+Climate Change Levy                         £150.22
+Net amount                                  £4,119.08
+VAT @ 20%                                   £823.82
+TOTAL DUE                                   £4,942.90"
+INV-70225,3930103105183,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70225
+Supply point (MPAN): 3930103105183
+Billing period: 01/11/2026 to 30/11/2026
+Meter read type: A
+----------------------------------------------------
+Day units        11,809 kWh @ 23.228 p/kWh   £2,742.99
+Night units       4,592 kWh @ 15.427 p/kWh   £708.41
+Standing charge 30 days @ 71.96 p/day      £21.59
+Climate Change Levy                         £131.37
+Net amount                                  £3,604.36
+VAT @ 20%                                   £720.87
+TOTAL DUE                                   £4,325.23"
+INV-70226,6026064746872,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70226
+Hello, here is your electricity bill for meter point 6026064746872 covering 01 December 2025 - 31 December 2025.
+Reading: actual reading.
+You used 14,590 kWh during the day at £0.22519 per kWh and 5,674 kWh overnight at £0.14089 per kWh.
+Daily charge: £0.4792 x 31 days.
+CCL: £162.31. VAT (20%): £852.42.
+Amount to pay: £5,114.52"
+INV-70235,6026064746872,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70235
+Hello, here is your electricity bill for meter point 6026064746872 covering 01 January 2026 - 31 January 2026.
+Reading: actual reading.
+You used 16,264 kWh during the day at £0.22519 per kWh and 6,325 kWh overnight at £0.14089 per kWh.
+Daily charge: £0.4792 x 31 days.
+CCL: £180.94. VAT (20%): £949.88.
+Amount to pay: £5,699.30"
+INV-70237,6026064746872,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70237
+Hello, here is your electricity bill for meter point 6026064746872 covering 01 February 2026 - 28 February 2026.
+Reading: actual reading.
+You used 14,899 kWh during the day at £0.22519 per kWh and 5,794 kWh overnight at £0.14089 per kWh.
+Daily charge: £0.4792 x 28 days.
+CCL: £165.75. VAT (20%): £870.12.
+Amount to pay: £5,220.71"
+INV-70241,6026064746872,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70241
+Hello, here is your electricity bill for meter point 6026064746872 covering 01 March 2026 - 31 March 2026.
+Reading: ESTIMATED reading.
+You used 15,982 kWh during the day at £0.22519 per kWh and 6,215 kWh overnight at £0.14089 per kWh.
+Daily charge: £0.4792 x 31 days.
+CCL: £177.80. VAT (20%): £933.46.
+Amount to pay: £5,600.74"
+INV-70245,6026064746872,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70245
+Hello, here is your electricity bill for meter point 6026064746872 covering 01 April 2026 - 30 April 2026.
+Reading: actual reading.
+You used 12,549 kWh during the day at £0.22519 per kWh and 4,880 kWh overnight at £0.14089 per kWh.
+Daily charge: £0.4792 x 30 days.
+CCL: £139.61. VAT (20%): £733.49.
+Amount to pay: £4,400.93"
+INV-70254,6026064746872,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70254
+Hello, here is your electricity bill for meter point 6026064746872 covering 01 May 2026 - 31 May 2026.
+Reading: actual reading.
+You used 12,998 kWh during the day at £0.24542 per kWh and 5,055 kWh overnight at £0.14089 per kWh.
+Daily charge: £0.4792 x 31 days.
+CCL: £144.60. VAT (20%): £812.33.
+Amount to pay: £4,873.96"
+INV-70260,6026064746872,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70260
+Hello, here is your electricity bill for meter point 6026064746872 covering 01 June 2026 - 30 June 2026.
+Reading: actual reading.
+You used 11,093 kWh during the day at £0.22519 per kWh and 4,314 kWh overnight at £0.14089 per kWh.
+Daily charge: £0.4792 x 30 days.
+CCL: £123.41. VAT (20%): £648.72.
+Amount to pay: £3,892.34"
+INV-70265,6026064746872,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70265
+Hello, here is your electricity bill for meter point 6026064746872 covering 01 July 2026 - 31 July 2026.
+Reading: actual reading.
+You used 10,914 kWh during the day at £0.22519 per kWh and 4,244 kWh overnight at £0.14089 per kWh.
+Daily charge: £0.4792 x 31 days.
+CCL: £121.42. VAT (20%): £638.39.
+Amount to pay: £3,830.33"
+INV-70267,6026064746872,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70267
+Hello, here is your electricity bill for meter point 6026064746872 covering 01 August 2026 - 31 August 2026.
+Reading: actual reading.
+You used 11,418 kWh during the day at £0.22519 per kWh and 4,440 kWh overnight at £0.14089 per kWh.
+Daily charge: £0.4792 x 31 days.
+CCL: £127.02. VAT (20%): £667.73.
+Amount to pay: £4,006.38"
+INV-70269,6026064746872,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70269
+Hello, here is your electricity bill for meter point 6026064746872 covering 01 September 2026 - 30 September 2026.
+Reading: actual reading.
+You used 11,540 kWh during the day at £0.22519 per kWh and 4,488 kWh overnight at £0.14089 per kWh.
+Daily charge: £0.4792 x 30 days.
+CCL: £128.38. VAT (20%): £674.75.
+Amount to pay: £4,048.52"
+INV-70274,6026064746872,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70274
+Hello, here is your electricity bill for meter point 6026064746872 covering 01 October 2026 - 31 October 2026.
+Reading: actual reading.
+You used 11,704 kWh during the day at £0.22519 per kWh and 4,551 kWh overnight at £0.14089 per kWh.
+Daily charge: £0.4792 x 31 days.
+CCL: £130.20. VAT (20%): £684.37.
+Amount to pay: £4,106.24"
+INV-70276,6026064746872,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70276
+Hello, here is your electricity bill for meter point 6026064746872 covering 01 November 2026 - 30 November 2026.
+Reading: actual reading.
+You used 11,855 kWh during the day at £0.22519 per kWh and 4,610 kWh overnight at £0.14089 per kWh.
+Daily charge: £0.4792 x 30 days.
+CCL: £131.88. VAT (20%): £693.08.
+Amount to pay: £4,158.47"
+INV-70280,3542784980841,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70280; SUPPLY=3542784980841
+FROM=2025-12-01; TO=2025-12-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=7.015 offpeak=2.728
+TARIFF: peak 28.511p offpeak 13.671p fixed 50.77p/d
+CHARGES_GBP: energy=2372.99 fixed=15.74 levy=78.04 tax=493.35 gross=2960.12"
+INV-70285,3542784980841,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70285; SUPPLY=3542784980841
+FROM=2026-01-01; TO=2026-01-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=7.243 offpeak=2.817
+TARIFF: peak 28.511p offpeak 13.671p fixed 50.77p/d
+CHARGES_GBP: energy=2450.16 fixed=15.74 levy=80.58 tax=509.30 gross=3055.78"
+INV-70294,3542784980841,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70294; SUPPLY=3542784980841
+FROM=2026-01-01; TO=2026-01-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=7.243 offpeak=2.817
+TARIFF: peak 28.511p offpeak 13.671p fixed 50.77p/d
+CHARGES_GBP: energy=2450.16 fixed=15.74 levy=80.58 tax=509.30 gross=3055.78"
+INV-70295,3542784980841,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70295; SUPPLY=3542784980841
+FROM=2026-02-01; TO=2026-02-28; DAYS=28; READ=ACT
+CONSUMPTION_MWH: peak=6.925 offpeak=2.693
+TARIFF: peak 28.511p offpeak 13.671p fixed 50.77p/d
+CHARGES_GBP: energy=2342.55 fixed=14.22 levy=77.04 tax=486.76 gross=2920.57"
+INV-70300,3542784980841,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70300; SUPPLY=3542784980841
+FROM=2026-03-01; TO=2026-03-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=5.100 offpeak=1.983
+TARIFF: peak 28.511p offpeak 13.671p fixed 50.77p/d
+CHARGES_GBP: energy=1725.16 fixed=15.74 levy=56.73 tax=359.53 gross=2157.16"
+INV-70303,3542784980841,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70303; SUPPLY=3542784980841
+FROM=2026-04-01; TO=2026-04-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=5.047 offpeak=1.963
+TARIFF: peak 28.511p offpeak 13.671p fixed 50.77p/d
+CHARGES_GBP: energy=1707.31 fixed=15.23 levy=56.15 tax=355.74 gross=2134.43"
+INV-70311,3542784980841,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70311; SUPPLY=3542784980841
+FROM=2026-05-01; TO=2026-05-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=5.705 offpeak=2.219
+TARIFF: peak 28.511p offpeak 13.671p fixed 50.77p/d
+CHARGES_GBP: energy=1929.91 fixed=15.74 levy=63.47 tax=401.82 gross=2410.94"
+INV-70312,3542784980841,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70312; SUPPLY=3542784980841
+FROM=2026-06-01; TO=2026-06-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=5.049 offpeak=1.964
+TARIFF: peak 28.511p offpeak 13.671p fixed 50.77p/d
+CHARGES_GBP: energy=1708.02 fixed=15.23 levy=56.17 tax=355.88 gross=2135.30"
+INV-70315,3542784980841,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70315; SUPPLY=3542784980841
+FROM=2026-07-01; TO=2026-07-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=4.610 offpeak=1.793
+TARIFF: peak 28.511p offpeak 13.671p fixed 50.77p/d
+CHARGES_GBP: energy=1559.48 fixed=15.74 levy=51.29 tax=325.30 gross=1951.81"
+INV-70324,3542784980841,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70324; SUPPLY=3542784980841
+FROM=2026-08-01; TO=2026-08-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=5.043 offpeak=1.961
+TARIFF: peak 28.511p offpeak 13.671p fixed 50.77p/d
+CHARGES_GBP: energy=1705.90 fixed=15.74 levy=56.10 tax=355.55 gross=2133.29"
+INV-70330,3542784980841,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70330; SUPPLY=3542784980841
+FROM=2026-09-01; TO=2026-09-30; DAYS=37; READ=ACT
+CONSUMPTION_MWH: peak=5.162 offpeak=2.008
+TARIFF: peak 28.511p offpeak 13.671p fixed 50.77p/d
+CHARGES_GBP: energy=1746.25 fixed=18.78 levy=57.43 tax=364.49 gross=2186.95"
+INV-70331,3542784980841,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70331; SUPPLY=3542784980841
+FROM=2026-10-01; TO=2026-10-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=5.996 offpeak=2.332
+TARIFF: peak 28.511p offpeak 13.671p fixed 50.77p/d
+CHARGES_GBP: energy=2028.33 fixed=15.74 levy=66.71 tax=422.16 gross=2532.94"
+INV-70335,3542784980841,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70335; SUPPLY=3542784980841
+FROM=2026-11-01; TO=2026-11-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=5.996 offpeak=2.332
+TARIFF: peak 28.511p offpeak 13.671p fixed 50.77p/d
+CHARGES_GBP: energy=2028.33 fixed=15.23 levy=66.71 tax=422.05 gross=2532.32"
+INV-70342,1586923226025,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70342
+Supply point (MPAN): 1586923226025
+Billing period: 01/12/2025 to 31/12/2025
+Meter read type: A
+----------------------------------------------------
+Day units        15,180 kWh @ 27.259 p/kWh   £4,137.92
+Night units       5,903 kWh @ 15.059 p/kWh   £888.93
+Standing charge 31 days @ 78.50 p/day      £24.34
+Climate Change Levy                         £307.39
+Net amount                                  £5,358.58
+VAT @ 20%                                   £1,071.72
+TOTAL DUE                                   £6,430.30"
+INV-70346,1586923226025,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70346
+Supply point (MPAN): 1586923226025
+Billing period: 01/01/2026 to 31/01/2026
+Meter read type: A
+----------------------------------------------------
+Day units        17,175 kWh @ 27.259 p/kWh   £4,681.73
+Night units       6,679 kWh @ 15.059 p/kWh   £1,005.79
+Standing charge 31 days @ 78.50 p/day      £24.34
+Climate Change Levy                         £191.07
+Net amount                                  £5,902.93
+VAT @ 20%                                   £1,180.59
+TOTAL DUE                                   £7,083.52"
+INV-70352,1586923226025,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70352
+Supply point (MPAN): 1586923226025
+Billing period: 01/02/2026 to 28/02/2026
+Meter read type: A
+----------------------------------------------------
+Day units        15,024 kWh @ 27.259 p/kWh   £4,095.39
+Night units       5,843 kWh @ 15.059 p/kWh   £879.90
+Standing charge 28 days @ 78.50 p/day      £21.98
+Climate Change Levy                         £167.14
+Net amount                                  £5,164.41
+VAT @ 20%                                   £1,032.88
+TOTAL DUE                                   £6,197.29"
+INV-70356,1586923226025,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70356
+Supply point (MPAN): 1586923226025
+Billing period: 01/03/2026 to 31/03/2026
+Meter read type: A
+----------------------------------------------------
+Day units        12,290 kWh @ 27.259 p/kWh   £3,350.13
+Night units       4,779 kWh @ 15.059 p/kWh   £719.67
+Standing charge 31 days @ 78.50 p/day      £24.34
+Climate Change Levy                         £136.72
+Net amount                                  £4,230.86
+VAT @ 20%                                   £846.17
+TOTAL DUE                                   £5,077.03"
+INV-70363,1586923226025,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70363
+Supply point (MPAN): 1586923226025
+Billing period: 01/04/2026 to 30/04/2026
+Meter read type: A
+----------------------------------------------------
+Day units        12,079 kWh @ 27.259 p/kWh   £3,292.61
+Night units       4,697 kWh @ 15.059 p/kWh   £707.32
+Standing charge 30 days @ 78.50 p/day      £23.55
+Climate Change Levy                         £134.38
+Net amount                                  £4,157.87
+VAT @ 20%                                   £831.57
+TOTAL DUE                                   £4,989.44"
+INV-70368,1586923226025,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70368
+Supply point (MPAN): 1586923226025
+Billing period: 01/05/2026 to 31/05/2026
+Meter read type: A
+----------------------------------------------------
+Day units        12,349 kWh @ 27.259 p/kWh   £3,366.21
+Night units       4,802 kWh @ 15.059 p/kWh   £723.13
+Standing charge 31 days @ 78.50 p/day      £24.34
+Climate Change Levy                         £137.38
+Net amount                                  £4,251.07
+VAT @ 20%                                   £850.21
+TOTAL DUE                                   £5,101.28"
+INV-70377,1586923226025,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70377
+Supply point (MPAN): 1586923226025
+Billing period: 01/06/2026 to 30/06/2026
+Meter read type: A
+----------------------------------------------------
+Day units        11,166 kWh @ 27.259 p/kWh   £3,043.74
+Night units       4,343 kWh @ 15.059 p/kWh   £654.01
+Standing charge 30 days @ 78.50 p/day      £23.55
+Climate Change Levy                         £124.23
+Net amount                                  £3,845.53
+VAT @ 20%                                   £769.11
+TOTAL DUE                                   £4,614.64"
+INV-70382,1586923226025,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70382
+Supply point (MPAN): 1586923226025
+Billing period: 01/07/2026 to 31/07/2026
+Meter read type: A
+----------------------------------------------------
+Day units        11,120 kWh @ 32.309 p/kWh   £3,592.76
+Night units       4,325 kWh @ 15.059 p/kWh   £651.30
+Standing charge 31 days @ 78.50 p/day      £24.34
+Climate Change Levy                         £123.71
+Net amount                                  £4,392.11
+VAT @ 20%                                   £878.42
+TOTAL DUE                                   £5,270.53"
+INV-70387,1586923226025,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70387
+Supply point (MPAN): 1586923226025
+Billing period: 01/08/2026 to 31/08/2026
+Meter read type: A
+----------------------------------------------------
+Day units        10,769 kWh @ 27.259 p/kWh   £2,935.52
+Night units       4,188 kWh @ 15.059 p/kWh   £630.67
+Standing charge 31 days @ 78.50 p/day      £24.34
+Climate Change Levy                         £119.81
+Net amount                                  £3,710.34
+VAT @ 20%                                   £742.07
+TOTAL DUE                                   £4,452.41"
+INV-70393,1586923226025,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70393
+Supply point (MPAN): 1586923226025
+Billing period: 01/09/2026 to 30/09/2026
+Meter read type: A
+----------------------------------------------------
+Day units        11,607 kWh @ 27.259 p/kWh   £3,163.95
+Night units       4,514 kWh @ 15.059 p/kWh   £679.76
+Standing charge 30 days @ 78.50 p/day      £23.55
+Climate Change Levy                         £129.13
+Net amount                                  £3,996.40
+VAT @ 20%                                   £799.28
+TOTAL DUE                                   £4,795.68"
+INV-70402,1586923226025,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70402
+Supply point (MPAN): 1586923226025
+Billing period: 01/10/2026 to 31/10/2026
+Meter read type: A
+----------------------------------------------------
+Day units        13,372 kWh @ 27.259 p/kWh   £3,645.07
+Night units       5,200 kWh @ 15.059 p/kWh   £783.07
+Standing charge 31 days @ 78.50 p/day      £24.34
+Climate Change Levy                         £148.76
+Net amount                                  £4,601.24
+VAT @ 20%                                   £920.25
+TOTAL DUE                                   £5,521.49"
+INV-70406,1586923226025,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70406
+Supply point (MPAN): 1586923226025
+Billing period: 01/11/2026 to 30/11/2026
+Meter read type: A
+----------------------------------------------------
+Day units        11,805 kWh @ 27.259 p/kWh   £3,217.92
+Night units       4,591 kWh @ 15.059 p/kWh   £691.36
+Standing charge 30 days @ 78.50 p/day      £23.55
+Climate Change Levy                         £131.33
+Net amount                                  £4,064.16
+VAT @ 20%                                   £812.83
+TOTAL DUE                                   £4,876.99"
+INV-70411,4060883561595,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70411
+Hello, here is your electricity bill for meter point 4060883561595 covering 01 December 2025 - 31 December 2025.
+Reading: actual reading.
+You used 13,127 kWh during the day at £0.26307 per kWh and 5,105 kWh overnight at £0.13623 per kWh.
+Daily charge: £0.9000 x 31 days.
+CCL: £146.04. VAT (20%): £864.54.
+Amount to pay: £5,187.25"
+INV-70418,4060883561595,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70418
+Hello, here is your electricity bill for meter point 4060883561595 covering 01 January 2026 - 31 January 2026.
+Reading: actual reading.
+You used 12,841 kWh during the day at £0.26307 per kWh and 4,994 kWh overnight at £0.13623 per kWh.
+Daily charge: £0.9000 x 31 days.
+CCL: £142.86. VAT (20%): £845.83.
+Amount to pay: £5,075.00"
+INV-70421,4060883561595,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70421
+Hello, here is your electricity bill for meter point 4060883561595 covering 01 January 2026 - 31 January 2026.
+Reading: actual reading.
+You used 12,841 kWh during the day at £0.26307 per kWh and 4,994 kWh overnight at £0.13623 per kWh.
+Daily charge: £0.9000 x 31 days.
+CCL: £142.86. VAT (20%): £845.83.
+Amount to pay: £5,075.00"
+INV-70430,4060883561595,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70430
+Hello, here is your electricity bill for meter point 4060883561595 covering 01 February 2026 - 28 February 2026.
+Reading: actual reading.
+You used 12,996 kWh during the day at £0.26307 per kWh and 5,054 kWh overnight at £0.13623 per kWh.
+Daily charge: £0.9000 x 28 days.
+CCL: £144.58. VAT (20%): £855.43.
+Amount to pay: £5,132.57"
+INV-70434,4060883561595,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70434
+Hello, here is your electricity bill for meter point 4060883561595 covering 01 March 2026 - 31 March 2026.
+Reading: actual reading.
+You used 10,840 kWh during the day at £0.26307 per kWh and 4,216 kWh overnight at £0.13623 per kWh.
+Daily charge: £0.9000 x 31 days.
+CCL: £120.60. VAT (20%): £714.90.
+Amount to pay: £4,289.42"
+INV-70440,4060883561595,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70440
+Hello, here is your electricity bill for meter point 4060883561595 covering 01 April 2026 - 30 April 2026.
+Reading: actual reading.
+You used 10,020 kWh during the day at £0.26307 per kWh and 3,896 kWh overnight at £0.13623 per kWh.
+Daily charge: £0.9000 x 30 days.
+CCL: £111.47. VAT (20%): £661.04.
+Amount to pay: £3,966.22"
+INV-70444,4060883561595,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70444
+Hello, here is your electricity bill for meter point 4060883561595 covering 01 May 2026 - 31 May 2026.
+Reading: actual reading.
+You used 10,091 kWh during the day at £0.26307 per kWh and 3,924 kWh overnight at £0.13623 per kWh.
+Daily charge: £0.9000 x 31 days.
+CCL: £112.26. VAT (20%): £665.87.
+Amount to pay: £3,995.24"
+INV-70447,4060883561595,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70447
+Hello, here is your electricity bill for meter point 4060883561595 covering 01 June 2026 - 30 June 2026.
+Reading: actual reading.
+You used 9,166 kWh during the day at £0.26307 per kWh and 3,565 kWh overnight at £0.13623 per kWh.
+Daily charge: £0.9000 x 30 days.
+CCL: £101.98. VAT (20%): £605.19.
+Amount to pay: £3,631.13"
+INV-70453,4060883561595,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70453
+Hello, here is your electricity bill for meter point 4060883561595 covering 01 July 2026 - 31 July 2026.
+Reading: actual reading.
+You used 9,436 kWh during the day at £0.26307 per kWh and 3,670 kWh overnight at £0.13623 per kWh.
+Daily charge: £0.9000 x 31 days.
+CCL: £104.98. VAT (20%): £623.03.
+Amount to pay: £3,738.20"
+INV-70457,4060883561595,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70457
+Hello, here is your electricity bill for meter point 4060883561595 covering 01 August 2026 - 31 August 2026.
+Reading: actual reading.
+You used 8,402 kWh during the day at £0.26307 per kWh and 3,267 kWh overnight at £0.13623 per kWh.
+Daily charge: £0.9000 x 31 days.
+CCL: £93.47. VAT (20%): £555.35.
+Amount to pay: £3,332.10"
+INV-70461,4060883561595,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70461
+Hello, here is your electricity bill for meter point 4060883561595 covering 01 September 2026 - 30 September 2026.
+Reading: actual reading.
+You used 10,513 kWh during the day at £0.26307 per kWh and 4,088 kWh overnight at £0.13623 per kWh.
+Daily charge: £0.9000 x 30 days.
+CCL: £116.95. VAT (20%): £693.30.
+Amount to pay: £4,159.81"
+INV-70463,4060883561595,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70463
+Hello, here is your electricity bill for meter point 4060883561595 covering 01 October 2026 - 31 October 2026.
+Reading: actual reading.
+You used 9,445 kWh during the day at £0.31518 per kWh and 3,673 kWh overnight at £0.13623 per kWh.
+Daily charge: £0.9000 x 31 days.
+CCL: £105.08. VAT (20%): £722.05.
+Amount to pay: £4,332.28"
+INV-70467,4060883561595,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70467
+Hello, here is your electricity bill for meter point 4060883561595 covering 01 November 2026 - 30 November 2026.
+Reading: actual reading.
+You used 10,071 kWh during the day at £0.26307 per kWh and 3,917 kWh overnight at £0.13623 per kWh.
+Daily charge: £0.9000 x 30 days.
+CCL: £112.04. VAT (20%): £664.41.
+Amount to pay: £3,986.44"
+INV-70476,6763201632870,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70476; SUPPLY=6763201632870
+FROM=2025-12-01; TO=2025-12-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=7.268 offpeak=2.827
+TARIFF: peak 25.459p offpeak 17.587p fixed 51.07p/d
+CHARGES_GBP: energy=2347.54 fixed=15.83 levy=80.86 tax=488.85 gross=2933.08"
+INV-70484,6763201632870,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70484; SUPPLY=6763201632870
+FROM=2026-01-01; TO=2026-01-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=7.460 offpeak=2.901
+TARIFF: peak 25.459p offpeak 17.587p fixed 51.07p/d
+CHARGES_GBP: energy=2409.44 fixed=15.83 levy=82.99 tax=501.65 gross=3009.91"
+INV-70493,6763201632870,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70493; SUPPLY=6763201632870
+FROM=2026-02-01; TO=2026-02-28; DAYS=28; READ=ACT
+CONSUMPTION_MWH: peak=7.485 offpeak=2.911
+TARIFF: peak 25.459p offpeak 17.587p fixed 51.07p/d
+CHARGES_GBP: energy=2417.56 fixed=14.30 levy=83.27 tax=503.03 gross=3018.16"
+INV-70501,6763201632870,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70501; SUPPLY=6763201632870
+FROM=2026-03-01; TO=2026-03-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=5.770 offpeak=2.244
+TARIFF: peak 25.459p offpeak 17.587p fixed 51.07p/d
+CHARGES_GBP: energy=1863.64 fixed=15.83 levy=64.19 tax=388.73 gross=2332.39"
+INV-70509,6763201632870,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70509; SUPPLY=6763201632870
+FROM=2026-04-01; TO=2026-04-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=6.321 offpeak=2.458
+TARIFF: peak 25.459p offpeak 17.587p fixed 51.07p/d
+CHARGES_GBP: energy=2041.55 fixed=15.32 levy=70.32 tax=425.44 gross=2552.63"
+INV-70514,6763201632870,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70514; SUPPLY=6763201632870
+FROM=2026-05-01; TO=2026-05-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=5.798 offpeak=2.255
+TARIFF: peak 25.459p offpeak 17.587p fixed 51.07p/d
+CHARGES_GBP: energy=1872.70 fixed=15.83 levy=64.50 tax=390.61 gross=2343.64"
+INV-70518,6763201632870,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70518; SUPPLY=6763201632870
+FROM=2026-06-01; TO=2026-06-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=5.551 offpeak=2.159
+TARIFF: peak 25.459p offpeak 17.587p fixed 51.07p/d
+CHARGES_GBP: energy=1792.93 fixed=15.32 levy=61.76 tax=374.00 gross=2244.01"
+INV-70523,6763201632870,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70523; SUPPLY=6763201632870
+FROM=2026-07-01; TO=2026-07-31; DAYS=31; READ=EST
+CONSUMPTION_MWH: peak=6.147 offpeak=2.390
+TARIFF: peak 25.459p offpeak 17.587p fixed 51.07p/d
+CHARGES_GBP: energy=1985.29 fixed=15.83 levy=68.38 tax=413.90 gross=2483.40"
+INV-70525,6763201632870,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70525; SUPPLY=6763201632870
+FROM=2026-08-01; TO=2026-08-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=5.097 offpeak=1.982
+TARIFF: peak 25.459p offpeak 17.587p fixed 51.07p/d
+CHARGES_GBP: energy=1646.22 fixed=15.83 levy=56.70 tax=343.75 gross=2062.50"
+INV-70528,6763201632870,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70528; SUPPLY=6763201632870
+FROM=2026-09-01; TO=2026-09-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=5.433 offpeak=2.113
+TARIFF: peak 25.459p offpeak 17.587p fixed 51.07p/d
+CHARGES_GBP: energy=1754.80 fixed=15.32 levy=60.44 tax=366.11 gross=2196.67"
+INV-70537,6763201632870,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70537; SUPPLY=6763201632870
+FROM=2026-10-01; TO=2026-10-31; DAYS=31; READ=EST
+CONSUMPTION_MWH: peak=7.634 offpeak=2.968
+TARIFF: peak 25.459p offpeak 17.587p fixed 51.07p/d
+CHARGES_GBP: energy=2465.52 fixed=15.83 levy=84.92 tax=513.25 gross=3079.52"
+INV-70544,6763201632870,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70544; SUPPLY=6763201632870
+FROM=2026-11-01; TO=2026-11-30; DAYS=30; READ=EST
+CONSUMPTION_MWH: peak=7.899 offpeak=3.072
+TARIFF: peak 25.459p offpeak 17.587p fixed 51.07p/d
+CHARGES_GBP: energy=2551.28 fixed=15.32 levy=87.88 tax=530.90 gross=3185.38"
+INV-70551,9096705466889,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70551
+Supply point (MPAN): 9096705466889
+Billing period: 01/12/2025 to 31/12/2025
+Meter read type: A
+----------------------------------------------------
+Day units        12,118 kWh @ 28.182 p/kWh   £3,415.09
+Night units       4,712 kWh @ 15.441 p/kWh   £727.58
+Standing charge 31 days @ 58.65 p/day      £18.18
+Climate Change Levy                         £134.81
+Net amount                                  £4,295.66
+VAT @ 20%                                   £859.13
+TOTAL DUE                                   £5,154.79"
+INV-70554,9096705466889,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70554
+Supply point (MPAN): 9096705466889
+Billing period: 01/01/2026 to 31/01/2026
+Meter read type: A
+----------------------------------------------------
+Day units        12,949 kWh @ 28.182 p/kWh   £3,649.29
+Night units       5,036 kWh @ 15.441 p/kWh   £777.61
+Standing charge 31 days @ 58.65 p/day      £18.18
+Climate Change Levy                         £144.06
+Net amount                                  £4,589.14
+VAT @ 20%                                   £917.83
+TOTAL DUE                                   £5,506.97"
+INV-70561,9096705466889,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70561
+Supply point (MPAN): 9096705466889
+Billing period: 01/02/2026 to 28/02/2026
+Meter read type: A
+----------------------------------------------------
+Day units        13,585 kWh @ 28.182 p/kWh   £3,828.52
+Night units       5,283 kWh @ 15.441 p/kWh   £815.75
+Standing charge 28 days @ 58.65 p/day      £16.42
+Climate Change Levy                         £151.13
+Net amount                                  £4,811.82
+VAT @ 20%                                   £962.36
+TOTAL DUE                                   £5,774.18"
+INV-70563,9096705466889,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70563
+Supply point (MPAN): 9096705466889
+Billing period: 01/03/2026 to 31/03/2026
+Meter read type: A
+----------------------------------------------------
+Day units        10,097 kWh @ 28.182 p/kWh   £2,845.54
+Night units       3,927 kWh @ 15.441 p/kWh   £606.37
+Standing charge 31 days @ 58.65 p/day      £18.18
+Climate Change Levy                         £112.33
+Net amount                                  £3,582.41
+VAT @ 20%                                   £716.48
+TOTAL DUE                                   £4,298.89"
+INV-70566,9096705466889,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70566
+Supply point (MPAN): 9096705466889
+Billing period: 01/04/2026 to 30/04/2026
+Meter read type: A
+----------------------------------------------------
+Day units        10,198 kWh @ 28.182 p/kWh   £2,874.00
+Night units       3,966 kWh @ 15.441 p/kWh   £612.39
+Standing charge 40 days @ 58.65 p/day      £23.46
+Climate Change Levy                         £113.45
+Net amount                                  £3,623.30
+VAT @ 20%                                   £724.66
+TOTAL DUE                                   £4,347.96"
+INV-70570,9096705466889,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70570
+Supply point (MPAN): 9096705466889
+Billing period: 01/05/2026 to 31/05/2026
+Meter read type: A
+----------------------------------------------------
+Day units         9,023 kWh @ 28.182 p/kWh   £2,542.86
+Night units       3,509 kWh @ 15.441 p/kWh   £541.82
+Standing charge 31 days @ 58.65 p/day      £18.18
+Climate Change Levy                         £100.38
+Net amount                                  £3,203.25
+VAT @ 20%                                   £640.65
+TOTAL DUE                                   £3,843.90"
+INV-70577,9096705466889,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70577
+Supply point (MPAN): 9096705466889
+Billing period: 01/06/2026 to 30/06/2026
+Meter read type: A
+----------------------------------------------------
+Day units         8,842 kWh @ 28.182 p/kWh   £2,491.85
+Night units       3,439 kWh @ 15.441 p/kWh   £531.02
+Standing charge 30 days @ 58.65 p/day      £17.60
+Climate Change Levy                         £98.37
+Net amount                                  £3,138.84
+VAT @ 20%                                   £627.77
+TOTAL DUE                                   £3,766.61"
+INV-70584,9096705466889,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70584
+Supply point (MPAN): 9096705466889
+Billing period: 01/07/2026 to 31/07/2026
+Meter read type: A
+----------------------------------------------------
+Day units         8,527 kWh @ 28.182 p/kWh   £2,403.08
+Night units       3,316 kWh @ 15.441 p/kWh   £512.02
+Standing charge 31 days @ 58.65 p/day      £18.18
+Climate Change Levy                         £94.86
+Net amount                                  £3,028.14
+VAT @ 20%                                   £605.63
+TOTAL DUE                                   £3,633.77"
+INV-70593,9096705466889,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70593
+Supply point (MPAN): 9096705466889
+Billing period: 01/08/2026 to 31/08/2026
+Meter read type: E
+----------------------------------------------------
+Day units         9,794 kWh @ 28.182 p/kWh   £2,760.15
+Night units       3,809 kWh @ 15.441 p/kWh   £588.15
+Standing charge 31 days @ 58.65 p/day      £18.18
+Climate Change Levy                         £108.96
+Net amount                                  £3,475.43
+VAT @ 20%                                   £695.09
+TOTAL DUE                                   £4,170.52"
+INV-70597,9096705466889,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70597
+Supply point (MPAN): 9096705466889
+Billing period: 01/09/2026 to 30/09/2026
+Meter read type: A
+----------------------------------------------------
+Day units         9,026 kWh @ 28.182 p/kWh   £2,543.71
+Night units       3,510 kWh @ 15.441 p/kWh   £541.98
+Standing charge 30 days @ 58.65 p/day      £17.60
+Climate Change Levy                         £100.41
+Net amount                                  £3,203.70
+VAT @ 20%                                   £640.74
+TOTAL DUE                                   £3,844.44"
+INV-70598,9096705466889,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70598
+Supply point (MPAN): 9096705466889
+Billing period: 01/10/2026 to 31/10/2026
+Meter read type: A
+----------------------------------------------------
+Day units        10,212 kWh @ 28.182 p/kWh   £2,877.95
+Night units       3,971 kWh @ 15.441 p/kWh   £613.16
+Standing charge 31 days @ 58.65 p/day      £18.18
+Climate Change Levy                         £113.61
+Net amount                                  £3,622.90
+VAT @ 20%                                   £724.58
+TOTAL DUE                                   £4,347.48"
+INV-70602,9096705466889,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70602
+Supply point (MPAN): 9096705466889
+Billing period: 01/11/2026 to 30/11/2026
+Meter read type: A
+----------------------------------------------------
+Day units        10,419 kWh @ 28.182 p/kWh   £2,936.28
+Night units       4,052 kWh @ 15.441 p/kWh   £625.67
+Standing charge 30 days @ 58.65 p/day      £17.60
+Climate Change Levy                         £115.91
+Net amount                                  £3,695.46
+VAT @ 20%                                   £739.09
+TOTAL DUE                                   £4,434.55"
+INV-70603,0923271937452,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70603
+Hello, here is your electricity bill for meter point 0923271937452 covering 01 December 2025 - 31 December 2025.
+Reading: actual reading.
+You used 15,484 kWh during the day at £0.25847 per kWh and 6,022 kWh overnight at £0.17819 per kWh.
+Daily charge: £0.8092 x 31 days.
+CCL: £172.26. VAT (20%): £1,054.51.
+Amount to pay: £6,327.07"
+INV-70610,0923271937452,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70610
+Hello, here is your electricity bill for meter point 0923271937452 covering 01 January 2026 - 31 January 2026.
+Reading: actual reading.
+You used 18,024 kWh during the day at £0.25847 per kWh and 7,009 kWh overnight at £0.17819 per kWh.
+Daily charge: £0.8092 x 31 days.
+CCL: £200.51. VAT (20%): £1,226.64.
+Amount to pay: £7,359.84"
+INV-70612,0923271937452,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70612
+Hello, here is your electricity bill for meter point 0923271937452 covering 01 February 2026 - 28 February 2026.
+Reading: actual reading.
+You used 16,257 kWh during the day at £0.25847 per kWh and 6,322 kWh overnight at £0.17819 per kWh.
+Daily charge: £0.8092 x 28 days.
+CCL: £180.86. VAT (20%): £1,106.40.
+Amount to pay: £6,638.38"
+INV-70616,0923271937452,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70616
+Hello, here is your electricity bill for meter point 0923271937452 covering 01 March 2026 - 31 March 2026.
+Reading: actual reading.
+You used 13,525 kWh during the day at £0.25847 per kWh and 5,260 kWh overnight at £0.17819 per kWh.
+Daily charge: £0.8092 x 31 days.
+CCL: £150.47. VAT (20%): £921.73.
+Amount to pay: £5,530.38"
+INV-70618,0923271937452,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70618
+Hello, here is your electricity bill for meter point 0923271937452 covering 01 April 2026 - 30 April 2026.
+Reading: actual reading.
+You used 12,223 kWh during the day at £0.25847 per kWh and 4,753 kWh overnight at £0.17819 per kWh.
+Daily charge: £0.8092 x 30 days.
+CCL: £135.98. VAT (20%): £833.30.
+Amount to pay: £4,999.78"
+INV-70619,0923271937452,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70619
+Hello, here is your electricity bill for meter point 0923271937452 covering 01 May 2026 - 31 May 2026.
+Reading: actual reading.
+You used 14,067 kWh during the day at £0.25847 per kWh and 5,470 kWh overnight at £0.17819 per kWh.
+Daily charge: £0.8092 x 31 days.
+CCL: £156.49. VAT (20%): £958.44.
+Amount to pay: £5,750.62"
+INV-70625,0923271937452,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70625
+Hello, here is your electricity bill for meter point 0923271937452 covering 01 June 2026 - 30 June 2026.
+Reading: actual reading.
+You used 11,587 kWh during the day at £0.25847 per kWh and 4,506 kWh overnight at £0.17819 per kWh.
+Daily charge: £0.8092 x 30 days.
+CCL: £128.90. VAT (20%): £790.20.
+Amount to pay: £4,741.20"
+INV-70626,0923271937452,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70626
+Hello, here is your electricity bill for meter point 0923271937452 covering 01 July 2026 - 31 July 2026.
+Reading: actual reading.
+You used 10,922 kWh during the day at £0.25847 per kWh and 4,247 kWh overnight at £0.17819 per kWh.
+Daily charge: £0.8092 x 31 days.
+CCL: £121.50. VAT (20%): £745.27.
+Amount to pay: £4,471.64"
+INV-70628,0923271937452,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70628
+Hello, here is your electricity bill for meter point 0923271937452 covering 01 August 2026 - 31 August 2026.
+Reading: actual reading.
+You used 12,788 kWh during the day at £0.25847 per kWh and 4,973 kWh overnight at £0.17819 per kWh.
+Daily charge: £0.8092 x 31 days.
+CCL: £142.27. VAT (20%): £871.76.
+Amount to pay: £5,230.57"
+INV-70636,0923271937452,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70636
+Hello, here is your electricity bill for meter point 0923271937452 covering 01 September 2026 - 30 September 2026.
+Reading: actual reading.
+You used 13,104 kWh during the day at £0.25847 per kWh and 5,096 kWh overnight at £0.17819 per kWh.
+Daily charge: £0.8092 x 30 days.
+CCL: £145.78. VAT (20%): £893.02.
+Amount to pay: £5,358.13"
+INV-70645,0923271937452,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70645
+Hello, here is your electricity bill for meter point 0923271937452 covering 01 October 2026 - 31 October 2026.
+Reading: actual reading.
+You used 13,831 kWh during the day at £0.25847 per kWh and 5,379 kWh overnight at £0.17819 per kWh.
+Daily charge: £0.8092 x 31 days.
+CCL: £153.87. VAT (20%): £942.47.
+Amount to pay: £5,654.81"
+INV-70654,0923271937452,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70654
+Hello, here is your electricity bill for meter point 0923271937452 covering 01 November 2026 - 30 November 2026.
+Reading: actual reading.
+You used 14,516 kWh during the day at £0.25847 per kWh and 5,645 kWh overnight at £0.17819 per kWh.
+Daily charge: £0.8092 x 30 days.
+CCL: £161.49. VAT (20%): £988.72.
+Amount to pay: £5,932.32"
+INV-70659,7769453147379,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70659; SUPPLY=7769453147379
+FROM=2025-12-01; TO=2025-12-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=16.530 offpeak=6.428
+TARIFF: peak 25.883p offpeak 14.895p fixed 46.43p/d
+CHARGES_GBP: energy=5235.91 fixed=14.39 levy=183.89 tax=1086.84 gross=6521.03"
+INV-70664,7769453147379,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70664; SUPPLY=7769453147379
+FROM=2026-01-01; TO=2026-01-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=17.090 offpeak=6.646
+TARIFF: peak 25.883p offpeak 14.895p fixed 46.43p/d
+CHARGES_GBP: energy=5413.33 fixed=14.39 levy=190.13 tax=1123.57 gross=6741.42"
+INV-70668,7769453147379,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70668; SUPPLY=7769453147379
+FROM=2026-02-01; TO=2026-02-28; DAYS=28; READ=ACT
+CONSUMPTION_MWH: peak=17.851 offpeak=6.942
+TARIFF: peak 25.883p offpeak 14.895p fixed 46.43p/d
+CHARGES_GBP: energy=5654.39 fixed=13.00 levy=198.59 tax=1173.20 gross=7039.18"
+INV-70676,7769453147379,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70676; SUPPLY=7769453147379
+FROM=2026-03-01; TO=2026-03-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=12.953 offpeak=5.037
+TARIFF: peak 25.883p offpeak 14.895p fixed 46.43p/d
+CHARGES_GBP: energy=4102.89 fixed=14.39 levy=144.10 tax=852.28 gross=5113.66"
+INV-70684,7769453147379,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70684; SUPPLY=7769453147379
+FROM=2026-04-01; TO=2026-04-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=14.279 offpeak=5.553
+TARIFF: peak 25.883p offpeak 14.895p fixed 46.43p/d
+CHARGES_GBP: energy=4522.95 fixed=13.93 levy=158.85 tax=939.15 gross=5634.88"
+INV-70685,7769453147379,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70685; SUPPLY=7769453147379
+FROM=2026-05-01; TO=2026-05-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=14.535 offpeak=5.653
+TARIFF: peak 25.883p offpeak 14.895p fixed 46.43p/d
+CHARGES_GBP: energy=4604.11 fixed=14.39 levy=161.71 tax=956.04 gross=5736.25"
+INV-70689,7769453147379,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70689; SUPPLY=7769453147379
+FROM=2026-06-01; TO=2026-06-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=11.676 offpeak=4.541
+TARIFF: peak 25.883p offpeak 14.895p fixed 46.43p/d
+CHARGES_GBP: energy=3698.48 fixed=13.93 levy=129.90 tax=768.46 gross=4610.77"
+INV-70697,7769453147379,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70697; SUPPLY=7769453147379
+FROM=2026-07-01; TO=2026-07-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=12.218 offpeak=4.751
+TARIFF: peak 25.883p offpeak 14.895p fixed 46.43p/d
+CHARGES_GBP: energy=3870.05 fixed=14.39 levy=135.92 tax=804.07 gross=4824.43"
+INV-70706,7769453147379,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70706; SUPPLY=7769453147379
+FROM=2026-08-01; TO=2026-08-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=12.847 offpeak=4.996
+TARIFF: peak 25.883p offpeak 14.895p fixed 46.43p/d
+CHARGES_GBP: energy=4069.34 fixed=14.39 levy=142.92 tax=845.33 gross=5071.98"
+INV-70711,7769453147379,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70711; SUPPLY=7769453147379
+FROM=2026-09-01; TO=2026-09-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=13.645 offpeak=5.306
+TARIFF: peak 25.883p offpeak 14.895p fixed 46.43p/d
+CHARGES_GBP: energy=4322.06 fixed=13.93 levy=151.80 tax=897.56 gross=5385.35"
+INV-70715,7769453147379,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70715; SUPPLY=7769453147379
+FROM=2026-10-01; TO=2026-10-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=13.577 offpeak=5.280
+TARIFF: peak 25.883p offpeak 14.895p fixed 46.43p/d
+CHARGES_GBP: energy=4300.59 fixed=14.39 levy=151.04 tax=893.20 gross=5359.22"
+INV-70718,7769453147379,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70718; SUPPLY=7769453147379
+FROM=2026-11-01; TO=2026-11-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=13.602 offpeak=5.290
+TARIFF: peak 25.883p offpeak 14.895p fixed 46.43p/d
+CHARGES_GBP: energy=4308.55 fixed=13.93 levy=151.32 tax=894.76 gross=5368.56"
+INV-70721,3374989413435,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70721
+Supply point (MPAN): 3374989413435
+Billing period: 01/12/2025 to 31/12/2025
+Meter read type: A
+----------------------------------------------------
+Day units        10,237 kWh @ 22.436 p/kWh   £2,296.77
+Night units       3,981 kWh @ 13.071 p/kWh   £520.36
+Standing charge 31 days @ 71.71 p/day      £22.23
+Climate Change Levy                         £113.89
+Net amount                                  £2,953.25
+VAT @ 20%                                   £590.65
+TOTAL DUE                                   £3,543.90"
+INV-70723,3374989413435,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70723
+Supply point (MPAN): 3374989413435
+Billing period: 01/01/2026 to 31/01/2026
+Meter read type: A
+----------------------------------------------------
+Day units         9,608 kWh @ 22.436 p/kWh   £2,155.65
+Night units       3,736 kWh @ 13.071 p/kWh   £488.33
+Standing charge 31 days @ 71.71 p/day      £22.23
+Climate Change Levy                         £106.89
+Net amount                                  £2,773.10
+VAT @ 20%                                   £554.62
+TOTAL DUE                                   £3,327.72"
+INV-70731,3374989413435,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70731
+Supply point (MPAN): 3374989413435
+Billing period: 01/02/2026 to 28/02/2026
+Meter read type: A
+----------------------------------------------------
+Day units        10,047 kWh @ 22.436 p/kWh   £2,254.14
+Night units       3,907 kWh @ 13.071 p/kWh   £510.68
+Standing charge 28 days @ 71.71 p/day      £20.08
+Climate Change Levy                         £111.77
+Net amount                                  £2,896.68
+VAT @ 20%                                   £579.34
+TOTAL DUE                                   £3,476.02"
+INV-70732,3374989413435,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70732
+Supply point (MPAN): 3374989413435
+Billing period: 01/03/2026 to 31/03/2026
+Meter read type: A
+----------------------------------------------------
+Day units         7,448 kWh @ 22.436 p/kWh   £1,671.03
+Night units       2,897 kWh @ 13.071 p/kWh   £378.67
+Standing charge 31 days @ 71.71 p/day      £22.23
+Climate Change Levy                         £82.86
+Net amount                                  £2,154.79
+VAT @ 20%                                   £430.96
+TOTAL DUE                                   £2,585.75"
+INV-70734,3374989413435,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70734
+Supply point (MPAN): 3374989413435
+Billing period: 01/04/2026 to 30/04/2026
+Meter read type: A
+----------------------------------------------------
+Day units         7,110 kWh @ 22.436 p/kWh   £1,595.20
+Night units       2,765 kWh @ 13.071 p/kWh   £361.41
+Standing charge 30 days @ 71.71 p/day      £21.51
+Climate Change Levy                         £79.10
+Net amount                                  £2,057.22
+VAT @ 20%                                   £411.44
+TOTAL DUE                                   £2,468.66"
+INV-70736,3374989413435,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70736
+Supply point (MPAN): 3374989413435
+Billing period: 01/05/2026 to 31/05/2026
+Meter read type: A
+----------------------------------------------------
+Day units         7,962 kWh @ 22.436 p/kWh   £1,786.35
+Night units       3,096 kWh @ 13.071 p/kWh   £404.68
+Standing charge 31 days @ 71.71 p/day      £22.23
+Climate Change Levy                         £88.57
+Net amount                                  £2,301.83
+VAT @ 20%                                   £460.37
+TOTAL DUE                                   £2,762.20"
+INV-70739,3374989413435,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70739
+Supply point (MPAN): 3374989413435
+Billing period: 01/06/2026 to 30/06/2026
+Meter read type: A
+----------------------------------------------------
+Day units         6,836 kWh @ 22.436 p/kWh   £1,533.72
+Night units       2,658 kWh @ 13.071 p/kWh   £347.43
+Standing charge 30 days @ 71.71 p/day      £21.51
+Climate Change Levy                         £76.05
+Net amount                                  £1,978.71
+VAT @ 20%                                   £395.74
+TOTAL DUE                                   £2,374.45"
+INV-70744,3374989413435,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70744
+Supply point (MPAN): 3374989413435
+Billing period: 01/07/2026 to 31/07/2026
+Meter read type: A
+----------------------------------------------------
+Day units         6,260 kWh @ 22.436 p/kWh   £1,404.49
+Night units       2,434 kWh @ 13.071 p/kWh   £318.15
+Standing charge 31 days @ 71.71 p/day      £22.23
+Climate Change Levy                         £69.64
+Net amount                                  £1,814.51
+VAT @ 20%                                   £362.90
+TOTAL DUE                                   £2,177.41"
+INV-70753,3374989413435,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70753
+Supply point (MPAN): 3374989413435
+Billing period: 01/08/2026 to 31/08/2026
+Meter read type: A
+----------------------------------------------------
+Day units         6,174 kWh @ 22.436 p/kWh   £1,385.20
+Night units       2,401 kWh @ 13.071 p/kWh   £313.83
+Standing charge 31 days @ 71.71 p/day      £22.23
+Climate Change Levy                         £68.69
+Net amount                                  £1,789.95
+VAT @ 20%                                   £357.99
+TOTAL DUE                                   £2,147.94"
+INV-70757,3374989413435,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70757
+Supply point (MPAN): 3374989413435
+Billing period: 01/09/2026 to 30/09/2026
+Meter read type: A
+----------------------------------------------------
+Day units         7,876 kWh @ 22.436 p/kWh   £1,767.06
+Night units       3,063 kWh @ 13.071 p/kWh   £400.36
+Standing charge 30 days @ 71.71 p/day      £21.51
+Climate Change Levy                         £87.62
+Net amount                                  £2,276.55
+VAT @ 20%                                   £455.31
+TOTAL DUE                                   £2,731.86"
+INV-70765,3374989413435,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70765
+Supply point (MPAN): 3374989413435
+Billing period: 01/10/2026 to 31/10/2026
+Meter read type: A
+----------------------------------------------------
+Day units         7,893 kWh @ 22.436 p/kWh   £1,770.87
+Night units       3,069 kWh @ 13.071 p/kWh   £401.15
+Standing charge 31 days @ 71.71 p/day      £22.23
+Climate Change Levy                         £87.81
+Net amount                                  £2,282.06
+VAT @ 20%                                   £456.41
+TOTAL DUE                                   £2,738.47"
+INV-70772,3374989413435,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70772
+Supply point (MPAN): 3374989413435
+Billing period: 01/11/2026 to 30/11/2026
+Meter read type: A
+----------------------------------------------------
+Day units         7,177 kWh @ 22.436 p/kWh   £1,610.23
+Night units       2,791 kWh @ 13.071 p/kWh   £364.81
+Standing charge 30 days @ 71.71 p/day      £21.51
+Climate Change Levy                         £79.84
+Net amount                                  £2,076.39
+VAT @ 20%                                   £415.28
+TOTAL DUE                                   £2,491.67"
+INV-70777,4990913341232,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70777
+Hello, here is your electricity bill for meter point 4990913341232 covering 01 December 2025 - 31 December 2025.
+Reading: actual reading.
+You used 15,235 kWh during the day at £0.28328 per kWh and 5,925 kWh overnight at £0.13783 per kWh.
+Daily charge: £0.6543 x 31 days.
+CCL: £169.49. VAT (20%): £1,064.44.
+Amount to pay: £6,386.62"
+INV-70781,4990913341232,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70781
+Hello, here is your electricity bill for meter point 4990913341232 covering 01 January 2026 - 31 January 2026.
+Reading: actual reading.
+You used 15,949 kWh during the day at £0.25416 per kWh and 6,202 kWh overnight at £0.13783 per kWh.
+Daily charge: £0.6543 x 31 days.
+CCL: £177.43. VAT (20%): £1,021.23.
+Amount to pay: £6,127.36"
+INV-70785,4990913341232,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70785
+Hello, here is your electricity bill for meter point 4990913341232 covering 01 February 2026 - 28 February 2026.
+Reading: actual reading.
+You used 16,626 kWh during the day at £0.25416 per kWh and 6,466 kWh overnight at £0.13783 per kWh.
+Daily charge: £0.6543 x 28 days.
+CCL: £184.97. VAT (20%): £1,064.03.
+Amount to pay: £6,384.19"
+INV-70788,4990913341232,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70788
+Hello, here is your electricity bill for meter point 4990913341232 covering 01 March 2026 - 31 March 2026.
+Reading: actual reading.
+You used 12,078 kWh during the day at £0.25416 per kWh and 4,697 kWh overnight at £0.13783 per kWh.
+Daily charge: £0.6543 x 31 days.
+CCL: £134.37. VAT (20%): £774.36.
+Amount to pay: £4,646.14"
+INV-70790,4990913341232,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70790
+Hello, here is your electricity bill for meter point 4990913341232 covering 01 April 2026 - 30 April 2026.
+Reading: actual reading.
+You used 13,263 kWh during the day at £0.25416 per kWh and 5,158 kWh overnight at £0.13783 per kWh.
+Daily charge: £0.6543 x 30 days.
+CCL: £147.55. VAT (20%): £849.81.
+Amount to pay: £5,098.84"
+INV-70795,4990913341232,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70795
+Hello, here is your electricity bill for meter point 4990913341232 covering 01 May 2026 - 31 May 2026.
+Reading: actual reading.
+You used 11,182 kWh during the day at £0.25416 per kWh and 4,348 kWh overnight at £0.13783 per kWh.
+Daily charge: £0.6543 x 31 days.
+CCL: £124.40. VAT (20%): £717.20.
+Amount to pay: £4,303.18"
+INV-70800,4990913341232,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70800
+Hello, here is your electricity bill for meter point 4990913341232 covering 01 June 2026 - 30 June 2026.
+Reading: actual reading.
+You used 10,901 kWh during the day at £0.25416 per kWh and 4,239 kWh overnight at £0.13783 per kWh.
+Daily charge: £0.6543 x 30 days.
+CCL: £121.27. VAT (20%): £699.15.
+Amount to pay: £4,194.91"
+INV-70809,4990913341232,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70809
+Hello, here is your electricity bill for meter point 4990913341232 covering 01 July 2026 - 31 July 2026.
+Reading: actual reading.
+You used 11,476 kWh during the day at £0.25416 per kWh and 4,463 kWh overnight at £0.13783 per kWh.
+Daily charge: £0.6543 x 31 days.
+CCL: £127.67. VAT (20%): £735.97.
+Amount to pay: £4,415.80"
+INV-70810,4990913341232,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70810
+Hello, here is your electricity bill for meter point 4990913341232 covering 01 August 2026 - 31 August 2026.
+Reading: actual reading.
+You used 11,124 kWh during the day at £0.25416 per kWh and 4,326 kWh overnight at £0.13783 per kWh.
+Daily charge: £0.6543 x 31 days.
+CCL: £123.75. VAT (20%): £713.51.
+Amount to pay: £4,281.07"
+INV-70815,4990913341232,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70815
+Hello, here is your electricity bill for meter point 4990913341232 covering 01 September 2026 - 30 September 2026.
+Reading: actual reading.
+You used 13,217 kWh during the day at £0.25416 per kWh and 5,140 kWh overnight at £0.13783 per kWh.
+Daily charge: £0.6543 x 30 days.
+CCL: £147.04. VAT (20%): £846.87.
+Amount to pay: £5,081.22"
+INV-70816,4990913341232,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70816
+Hello, here is your electricity bill for meter point 4990913341232 covering 01 October 2026 - 31 October 2026.
+Reading: actual reading.
+You used 11,099 kWh during the day at £0.25416 per kWh and 4,316 kWh overnight at £0.13783 per kWh.
+Daily charge: £0.6543 x 31 days.
+CCL: £123.47. VAT (20%): £711.91.
+Amount to pay: £4,271.46"
+INV-70821,4990913341232,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70821
+Hello, here is your electricity bill for meter point 4990913341232 covering 01 November 2026 - 30 November 2026.
+Reading: actual reading.
+You used 13,487 kWh during the day at £0.25416 per kWh and 5,245 kWh overnight at £0.13783 per kWh.
+Daily charge: £0.6543 x 30 days.
+CCL: £150.04. VAT (20%): £864.09.
+Amount to pay: £5,184.53"
+INV-70826,9027874296717,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70826; SUPPLY=9027874296717
+FROM=2025-12-01; TO=2025-12-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=17.147 offpeak=6.668
+TARIFF: peak 23.784p offpeak 14.667p fixed 78.51p/d
+CHARGES_GBP: energy=5056.24 fixed=24.34 levy=190.76 tax=1054.27 gross=6325.61"
+INV-70835,9027874296717,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70835; SUPPLY=9027874296717
+FROM=2026-01-01; TO=2026-01-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=18.329 offpeak=7.128
+TARIFF: peak 23.784p offpeak 14.667p fixed 78.51p/d
+CHARGES_GBP: energy=5404.83 fixed=24.34 levy=203.91 tax=1126.62 gross=6759.70"
+INV-70837,9027874296717,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70837; SUPPLY=9027874296717
+FROM=2026-02-01; TO=2026-02-28; DAYS=28; READ=EST
+CONSUMPTION_MWH: peak=19.539 offpeak=7.599
+TARIFF: peak 23.784p offpeak 14.667p fixed 78.51p/d
+CHARGES_GBP: energy=5761.70 fixed=21.98 levy=217.38 tax=1200.21 gross=7201.27"
+INV-70846,9027874296717,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70846; SUPPLY=9027874296717
+FROM=2026-03-01; TO=2026-03-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=15.537 offpeak=6.042
+TARIFF: peak 23.784p offpeak 14.667p fixed 78.51p/d
+CHARGES_GBP: energy=4581.50 fixed=24.34 levy=172.85 tax=955.74 gross=5734.43"
+INV-70854,9027874296717,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70854; SUPPLY=9027874296717
+FROM=2026-04-01; TO=2026-04-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=15.124 offpeak=5.882
+TARIFF: peak 28.168p offpeak 14.667p fixed 78.51p/d
+CHARGES_GBP: energy=5122.84 fixed=23.55 levy=168.26 tax=1062.93 gross=6377.58"
+INV-70860,9027874296717,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70860; SUPPLY=9027874296717
+FROM=2026-05-01; TO=2026-05-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=13.955 offpeak=5.427
+TARIFF: peak 23.784p offpeak 14.667p fixed 78.51p/d
+CHARGES_GBP: energy=4115.04 fixed=24.34 levy=155.25 tax=858.93 gross=5153.56"
+INV-70868,9027874296717,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70868; SUPPLY=9027874296717
+FROM=2026-05-01; TO=2026-05-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=13.955 offpeak=5.427
+TARIFF: peak 23.784p offpeak 14.667p fixed 78.51p/d
+CHARGES_GBP: energy=4115.04 fixed=24.34 levy=155.25 tax=858.93 gross=5153.56"
+INV-70872,9027874296717,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70872; SUPPLY=9027874296717
+FROM=2026-06-01; TO=2026-06-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=13.102 offpeak=5.095
+TARIFF: peak 23.784p offpeak 14.667p fixed 78.51p/d
+CHARGES_GBP: energy=3863.46 fixed=23.55 levy=145.76 tax=806.55 gross=4839.32"
+INV-70880,9027874296717,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70880; SUPPLY=9027874296717
+FROM=2026-07-01; TO=2026-07-31; DAYS=38; READ=ACT
+CONSUMPTION_MWH: peak=12.186 offpeak=4.739
+TARIFF: peak 23.784p offpeak 14.667p fixed 78.51p/d
+CHARGES_GBP: energy=3593.39 fixed=29.83 levy=135.57 tax=751.76 gross=4510.55"
+INV-70881,9027874296717,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70881; SUPPLY=9027874296717
+FROM=2026-08-01; TO=2026-08-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=13.754 offpeak=5.349
+TARIFF: peak 23.784p offpeak 14.667p fixed 78.51p/d
+CHARGES_GBP: energy=4055.79 fixed=24.34 levy=153.02 tax=846.63 gross=5079.78"
+INV-70885,9027874296717,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70885; SUPPLY=9027874296717
+FROM=2026-09-01; TO=2026-09-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=15.545 offpeak=6.045
+TARIFF: peak 23.784p offpeak 14.667p fixed 78.51p/d
+CHARGES_GBP: energy=4583.84 fixed=23.55 levy=172.94 tax=956.07 gross=5736.40"
+INV-70886,9027874296717,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70886; SUPPLY=9027874296717
+FROM=2026-10-01; TO=2026-10-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=14.797 offpeak=5.754
+TARIFF: peak 23.784p offpeak 14.667p fixed 78.51p/d
+CHARGES_GBP: energy=4363.26 fixed=24.34 levy=164.61 tax=910.44 gross=5462.65"
+INV-70888,9027874296717,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-70888; SUPPLY=9027874296717
+FROM=2026-11-01; TO=2026-11-30; DAYS=30; READ=EST
+CONSUMPTION_MWH: peak=20.061 offpeak=7.801
+TARIFF: peak 23.784p offpeak 14.667p fixed 78.51p/d
+CHARGES_GBP: energy=5915.48 fixed=23.55 levy=223.17 tax=1232.44 gross=7394.64"
+INV-70895,7127484677378,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70895
+Supply point (MPAN): 7127484677378
+Billing period: 01/12/2025 to 31/12/2025
+Meter read type: E
+----------------------------------------------------
+Day units        20,111 kWh @ 22.157 p/kWh   £4,455.99
+Night units       7,821 kWh @ 13.953 p/kWh   £1,091.26
+Standing charge 31 days @ 74.97 p/day      £23.24
+Climate Change Levy                         £223.74
+Net amount                                  £5,794.24
+VAT @ 20%                                   £1,158.85
+TOTAL DUE                                   £6,953.09"
+INV-70900,7127484677378,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70900
+Supply point (MPAN): 7127484677378
+Billing period: 01/01/2026 to 31/01/2026
+Meter read type: A
+----------------------------------------------------
+Day units        15,630 kWh @ 22.157 p/kWh   £3,463.14
+Night units       6,078 kWh @ 13.953 p/kWh   £848.06
+Standing charge 31 days @ 74.97 p/day      £23.24
+Climate Change Levy                         £173.88
+Net amount                                  £4,508.32
+VAT @ 20%                                   £901.66
+TOTAL DUE                                   £5,409.98"
+INV-70905,7127484677378,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70905
+Supply point (MPAN): 7127484677378
+Billing period: 01/02/2026 to 28/02/2026
+Meter read type: A
+----------------------------------------------------
+Day units        17,182 kWh @ 22.157 p/kWh   £3,807.02
+Night units       6,682 kWh @ 13.953 p/kWh   £932.34
+Standing charge 28 days @ 74.97 p/day      £20.99
+Climate Change Levy                         £191.15
+Net amount                                  £4,951.50
+VAT @ 20%                                   £990.30
+TOTAL DUE                                   £5,941.80"
+INV-70913,7127484677378,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70913
+Supply point (MPAN): 7127484677378
+Billing period: 01/03/2026 to 31/03/2026
+Meter read type: A
+----------------------------------------------------
+Day units        13,789 kWh @ 22.157 p/kWh   £3,055.23
+Night units       5,362 kWh @ 13.953 p/kWh   £748.16
+Standing charge 31 days @ 74.97 p/day      £23.24
+Climate Change Levy                         £153.40
+Net amount                                  £3,980.03
+VAT @ 20%                                   £796.01
+TOTAL DUE                                   £4,776.04"
+INV-70921,7127484677378,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70921
+Supply point (MPAN): 7127484677378
+Billing period: 01/04/2026 to 30/04/2026
+Meter read type: A
+----------------------------------------------------
+Day units        13,861 kWh @ 22.157 p/kWh   £3,071.18
+Night units       5,390 kWh @ 13.953 p/kWh   £752.07
+Standing charge 30 days @ 74.97 p/day      £22.49
+Climate Change Levy                         £154.20
+Net amount                                  £3,999.94
+VAT @ 20%                                   £799.99
+TOTAL DUE                                   £4,799.93"
+INV-70930,7127484677378,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70930
+Supply point (MPAN): 7127484677378
+Billing period: 01/05/2026 to 31/05/2026
+Meter read type: A
+----------------------------------------------------
+Day units        12,517 kWh @ 22.157 p/kWh   £2,773.39
+Night units       4,868 kWh @ 13.953 p/kWh   £679.23
+Standing charge 31 days @ 74.97 p/day      £23.24
+Climate Change Levy                         £139.25
+Net amount                                  £3,615.11
+VAT @ 20%                                   £723.02
+TOTAL DUE                                   £4,338.13"
+INV-70934,7127484677378,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70934
+Supply point (MPAN): 7127484677378
+Billing period: 01/06/2026 to 30/06/2026
+Meter read type: A
+----------------------------------------------------
+Day units        11,340 kWh @ 22.157 p/kWh   £2,512.60
+Night units       4,410 kWh @ 13.953 p/kWh   £615.33
+Standing charge 30 days @ 74.97 p/day      £22.49
+Climate Change Levy                         £126.16
+Net amount                                  £3,276.58
+VAT @ 20%                                   £655.32
+TOTAL DUE                                   £3,931.90"
+INV-70941,7127484677378,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70941
+Supply point (MPAN): 7127484677378
+Billing period: 01/07/2026 to 31/07/2026
+Meter read type: A
+----------------------------------------------------
+Day units        12,743 kWh @ 22.157 p/kWh   £2,823.47
+Night units       4,956 kWh @ 13.953 p/kWh   £691.51
+Standing charge 31 days @ 74.97 p/day      £23.24
+Climate Change Levy                         £141.77
+Net amount                                  £3,679.99
+VAT @ 20%                                   £736.00
+TOTAL DUE                                   £4,415.99"
+INV-70942,7127484677378,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70942
+Supply point (MPAN): 7127484677378
+Billing period: 01/08/2026 to 31/08/2026
+Meter read type: A
+----------------------------------------------------
+Day units        11,006 kWh @ 22.157 p/kWh   £2,438.60
+Night units       4,280 kWh @ 13.953 p/kWh   £597.19
+Standing charge 31 days @ 74.97 p/day      £23.24
+Climate Change Levy                         £122.44
+Net amount                                  £3,181.47
+VAT @ 20%                                   £636.29
+TOTAL DUE                                   £3,817.76"
+INV-70949,7127484677378,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70949
+Supply point (MPAN): 7127484677378
+Billing period: 01/09/2026 to 30/09/2026
+Meter read type: A
+----------------------------------------------------
+Day units        12,448 kWh @ 22.157 p/kWh   £2,758.10
+Night units       4,841 kWh @ 13.953 p/kWh   £675.46
+Standing charge 30 days @ 74.97 p/day      £22.49
+Climate Change Levy                         £138.48
+Net amount                                  £3,594.54
+VAT @ 20%                                   £718.91
+TOTAL DUE                                   £4,313.45"
+INV-70952,7127484677378,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70952
+Supply point (MPAN): 7127484677378
+Billing period: 01/10/2026 to 31/10/2026
+Meter read type: A
+----------------------------------------------------
+Day units        12,623 kWh @ 22.157 p/kWh   £2,796.88
+Night units       4,909 kWh @ 13.953 p/kWh   £684.95
+Standing charge 31 days @ 74.97 p/day      £23.24
+Climate Change Levy                         £140.43
+Net amount                                  £3,645.50
+VAT @ 20%                                   £729.10
+TOTAL DUE                                   £4,374.60"
+INV-70958,7127484677378,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-70958
+Supply point (MPAN): 7127484677378
+Billing period: 01/11/2026 to 30/11/2026
+Meter read type: A
+----------------------------------------------------
+Day units        12,905 kWh @ 25.265 p/kWh   £3,260.45
+Night units       5,019 kWh @ 13.953 p/kWh   £700.30
+Standing charge 30 days @ 74.97 p/day      £22.49
+Climate Change Levy                         £143.57
+Net amount                                  £4,126.81
+VAT @ 20%                                   £825.36
+TOTAL DUE                                   £4,952.17"
+INV-70964,1718702621745,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70964
+Hello, here is your electricity bill for meter point 1718702621745 covering 01 December 2025 - 31 December 2025.
+Reading: actual reading.
+You used 10,485 kWh during the day at £0.25986 per kWh and 4,077 kWh overnight at £0.14987 per kWh.
+Daily charge: £0.4902 x 31 days.
+CCL: £116.64. VAT (20%): £693.50.
+Amount to pay: £4,160.99"
+INV-70972,1718702621745,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70972
+Hello, here is your electricity bill for meter point 1718702621745 covering 01 January 2026 - 31 January 2026.
+Reading: actual reading.
+You used 10,388 kWh during the day at £0.25986 per kWh and 4,040 kWh overnight at £0.14987 per kWh.
+Daily charge: £0.4902 x 31 days.
+CCL: £115.57. VAT (20%): £687.13.
+Amount to pay: £4,122.80"
+INV-70977,1718702621745,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70977
+Hello, here is your electricity bill for meter point 1718702621745 covering 01 February 2026 - 28 February 2026.
+Reading: actual reading.
+You used 10,886 kWh during the day at £0.28278 per kWh and 4,233 kWh overnight at £0.14987 per kWh.
+Daily charge: £0.4902 x 28 days.
+CCL: £121.10. VAT (20%): £769.51.
+Amount to pay: £4,617.08"
+INV-70984,1718702621745,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70984
+Hello, here is your electricity bill for meter point 1718702621745 covering 01 March 2026 - 31 March 2026.
+Reading: actual reading.
+You used 8,911 kWh during the day at £0.25986 per kWh and 3,466 kWh overnight at £0.14987 per kWh.
+Daily charge: £0.4902 x 31 days.
+CCL: £99.14. VAT (20%): £589.88.
+Amount to pay: £3,539.28"
+INV-70986,1718702621745,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70986
+Hello, here is your electricity bill for meter point 1718702621745 covering 01 April 2026 - 30 April 2026.
+Reading: actual reading.
+You used 8,880 kWh during the day at £0.25986 per kWh and 3,454 kWh overnight at £0.14987 per kWh.
+Daily charge: £0.4902 x 30 days.
+CCL: £98.80. VAT (20%): £587.74.
+Amount to pay: £3,526.46"
+INV-70987,1718702621745,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70987
+Hello, here is your electricity bill for meter point 1718702621745 covering 01 May 2026 - 31 May 2026.
+Reading: actual reading.
+You used 8,014 kWh during the day at £0.25986 per kWh and 3,116 kWh overnight at £0.14987 per kWh.
+Daily charge: £0.4902 x 31 days.
+CCL: £89.15. VAT (20%): £530.77.
+Amount to pay: £3,184.63"
+INV-70992,1718702621745,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70992
+Hello, here is your electricity bill for meter point 1718702621745 covering 01 June 2026 - 30 June 2026.
+Reading: actual reading.
+You used 6,632 kWh during the day at £0.25986 per kWh and 2,579 kWh overnight at £0.14987 per kWh.
+Daily charge: £0.4902 x 30 days.
+CCL: £73.78. VAT (20%): £439.68.
+Amount to pay: £2,638.08"
+INV-70996,1718702621745,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70996
+Hello, here is your electricity bill for meter point 1718702621745 covering 01 July 2026 - 31 July 2026.
+Reading: actual reading.
+You used 7,088 kWh during the day at £0.25986 per kWh and 2,756 kWh overnight at £0.14987 per kWh.
+Daily charge: £0.4902 x 31 days.
+CCL: £78.85. VAT (20%): £469.80.
+Amount to pay: £2,818.78"
+INV-70999,1718702621745,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-70999
+Hello, here is your electricity bill for meter point 1718702621745 covering 01 August 2026 - 31 August 2026.
+Reading: actual reading.
+You used 7,340 kWh during the day at £0.25986 per kWh and 2,854 kWh overnight at £0.14987 per kWh.
+Daily charge: £0.4902 x 31 days.
+CCL: £81.65. VAT (20%): £486.39.
+Amount to pay: £2,918.34"
+INV-71003,1718702621745,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71003
+Hello, here is your electricity bill for meter point 1718702621745 covering 01 September 2026 - 30 September 2026.
+Reading: ESTIMATED reading.
+You used 10,354 kWh during the day at £0.25986 per kWh and 4,027 kWh overnight at £0.14987 per kWh.
+Daily charge: £0.4902 x 30 days.
+CCL: £115.19. VAT (20%): £684.80.
+Amount to pay: £4,108.82"
+INV-71007,1718702621745,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71007
+Hello, here is your electricity bill for meter point 1718702621745 covering 01 October 2026 - 31 October 2026.
+Reading: actual reading.
+You used 8,101 kWh during the day at £0.25986 per kWh and 3,151 kWh overnight at £0.14987 per kWh.
+Daily charge: £0.4902 x 31 days.
+CCL: £90.13. VAT (20%): £536.54.
+Amount to pay: £3,219.24"
+INV-71012,1718702621745,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71012
+Hello, here is your electricity bill for meter point 1718702621745 covering 01 November 2026 - 30 November 2026.
+Reading: actual reading.
+You used 8,042 kWh during the day at £0.25986 per kWh and 3,127 kWh overnight at £0.14987 per kWh.
+Daily charge: £0.4902 x 30 days.
+CCL: £89.46. VAT (20%): £532.52.
+Amount to pay: £3,195.13"
+INV-71017,0748217594647,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71017; SUPPLY=0748217594647
+FROM=2025-12-01; TO=2025-12-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=11.709 offpeak=4.553
+TARIFF: peak 27.762p offpeak 13.996p fixed 64.23p/d
+CHARGES_GBP: energy=3887.89 fixed=19.91 levy=130.26 tax=807.61 gross=4845.67"
+INV-71024,0748217594647,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71024; SUPPLY=0748217594647
+FROM=2026-01-01; TO=2026-01-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=13.576 offpeak=5.280
+TARIFF: peak 27.762p offpeak 13.996p fixed 64.23p/d
+CHARGES_GBP: energy=4507.96 fixed=19.91 levy=151.04 tax=935.78 gross=5614.69"
+INV-71025,0748217594647,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71025; SUPPLY=0748217594647
+FROM=2026-02-01; TO=2026-02-28; DAYS=28; READ=ACT
+CONSUMPTION_MWH: peak=11.801 offpeak=4.589
+TARIFF: peak 27.762p offpeak 13.996p fixed 64.23p/d
+CHARGES_GBP: energy=3918.47 fixed=17.98 levy=131.28 tax=813.55 gross=4881.28"
+INV-71030,0748217594647,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71030; SUPPLY=0748217594647
+FROM=2026-03-01; TO=2026-03-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=10.698 offpeak=4.161
+TARIFF: peak 27.762p offpeak 13.996p fixed 64.23p/d
+CHARGES_GBP: energy=3552.35 fixed=19.91 levy=119.02 tax=738.26 gross=4429.54"
+INV-71036,0748217594647,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71036; SUPPLY=0748217594647
+FROM=2026-04-01; TO=2026-04-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=10.432 offpeak=4.057
+TARIFF: peak 27.762p offpeak 13.996p fixed 64.23p/d
+CHARGES_GBP: energy=3463.95 fixed=19.27 levy=116.06 tax=719.86 gross=4319.14"
+INV-71041,0748217594647,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71041; SUPPLY=0748217594647
+FROM=2026-05-01; TO=2026-05-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=9.331 offpeak=3.629
+TARIFF: peak 27.762p offpeak 13.996p fixed 64.23p/d
+CHARGES_GBP: energy=3098.39 fixed=19.91 levy=103.81 tax=644.42 gross=3866.53"
+INV-71044,0748217594647,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71044; SUPPLY=0748217594647
+FROM=2026-05-01; TO=2026-05-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=9.331 offpeak=3.629
+TARIFF: peak 27.762p offpeak 13.996p fixed 64.23p/d
+CHARGES_GBP: energy=3098.39 fixed=19.91 levy=103.81 tax=644.42 gross=3866.53"
+INV-71045,0748217594647,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71045; SUPPLY=0748217594647
+FROM=2026-06-01; TO=2026-06-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=9.126 offpeak=3.549
+TARIFF: peak 27.762p offpeak 13.996p fixed 64.23p/d
+CHARGES_GBP: energy=3030.28 fixed=19.27 levy=101.53 tax=630.22 gross=3781.30"
+INV-71051,0748217594647,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71051; SUPPLY=0748217594647
+FROM=2026-07-01; TO=2026-07-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=8.558 offpeak=3.328
+TARIFF: peak 27.762p offpeak 13.996p fixed 64.23p/d
+CHARGES_GBP: energy=2841.66 fixed=19.91 levy=95.21 tax=591.36 gross=3548.14"
+INV-71058,0748217594647,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71058; SUPPLY=0748217594647
+FROM=2026-08-01; TO=2026-08-31; DAYS=31; READ=EST
+CONSUMPTION_MWH: peak=11.395 offpeak=4.431
+TARIFF: peak 27.762p offpeak 13.996p fixed 64.23p/d
+CHARGES_GBP: energy=3783.64 fixed=19.91 levy=126.77 tax=786.06 gross=4716.38"
+INV-71067,0748217594647,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71067; SUPPLY=0748217594647
+FROM=2026-09-01; TO=2026-09-30; DAYS=38; READ=ACT
+CONSUMPTION_MWH: peak=9.245 offpeak=3.595
+TARIFF: peak 27.762p offpeak 13.996p fixed 64.23p/d
+CHARGES_GBP: energy=3069.75 fixed=24.41 levy=102.85 tax=639.40 gross=3836.41"
+INV-71070,0748217594647,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71070; SUPPLY=0748217594647
+FROM=2026-10-01; TO=2026-10-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=9.890 offpeak=3.846
+TARIFF: peak 27.762p offpeak 13.996p fixed 64.23p/d
+CHARGES_GBP: energy=3283.95 fixed=19.91 levy=110.03 tax=682.78 gross=4096.67"
+INV-71078,0748217594647,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71078; SUPPLY=0748217594647
+FROM=2026-11-01; TO=2026-11-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=9.406 offpeak=3.658
+TARIFF: peak 27.762p offpeak 13.996p fixed 64.23p/d
+CHARGES_GBP: energy=3123.27 fixed=19.27 levy=104.64 tax=649.44 gross=3896.62"
+INV-71084,4517123685160,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-71084
+Supply point (MPAN): 4517123685160
+Billing period: 01/12/2025 to 31/12/2025
+Meter read type: A
+----------------------------------------------------
+Day units        15,416 kWh @ 23.116 p/kWh   £3,563.56
+Night units       5,995 kWh @ 13.618 p/kWh   £816.40
+Standing charge 31 days @ 63.43 p/day      £19.66
+Climate Change Levy                         £171.50
+Net amount                                  £4,571.12
+VAT @ 20%                                   £914.22
+TOTAL DUE                                   £5,485.34"
+INV-71085,4517123685160,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-71085
+Supply point (MPAN): 4517123685160
+Billing period: 01/01/2026 to 31/01/2026
+Meter read type: A
+----------------------------------------------------
+Day units        14,918 kWh @ 23.116 p/kWh   £3,448.44
+Night units       5,801 kWh @ 13.618 p/kWh   £789.98
+Standing charge 31 days @ 63.43 p/day      £19.66
+Climate Change Levy                         £165.96
+Net amount                                  £4,424.05
+VAT @ 20%                                   £884.81
+TOTAL DUE                                   £5,308.86"
+INV-71091,4517123685160,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-71091
+Supply point (MPAN): 4517123685160
+Billing period: 01/02/2026 to 28/02/2026
+Meter read type: A
+----------------------------------------------------
+Day units        16,573 kWh @ 23.116 p/kWh   £3,831.01
+Night units       6,445 kWh @ 13.618 p/kWh   £877.68
+Standing charge 28 days @ 63.43 p/day      £17.76
+Climate Change Levy                         £184.37
+Net amount                                  £4,910.82
+VAT @ 20%                                   £982.16
+TOTAL DUE                                   £5,892.98"
+INV-71093,4517123685160,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-71093
+Supply point (MPAN): 4517123685160
+Billing period: 01/03/2026 to 31/03/2026
+Meter read type: A
+----------------------------------------------------
+Day units        14,024 kWh @ 23.116 p/kWh   £3,241.79
+Night units       5,454 kWh @ 13.618 p/kWh   £742.73
+Standing charge 31 days @ 63.43 p/day      £19.66
+Climate Change Levy                         £156.02
+Net amount                                  £4,160.19
+VAT @ 20%                                   £832.04
+TOTAL DUE                                   £4,992.23"
+INV-71098,4517123685160,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-71098
+Supply point (MPAN): 4517123685160
+Billing period: 01/04/2026 to 30/04/2026
+Meter read type: A
+----------------------------------------------------
+Day units        13,299 kWh @ 23.116 p/kWh   £3,074.20
+Night units       5,172 kWh @ 13.618 p/kWh   £704.32
+Standing charge 30 days @ 63.43 p/day      £19.03
+Climate Change Levy                         £147.95
+Net amount                                  £3,945.50
+VAT @ 20%                                   £789.10
+TOTAL DUE                                   £4,734.60"
+INV-71099,4517123685160,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-71099
+Supply point (MPAN): 4517123685160
+Billing period: 01/05/2026 to 31/05/2026
+Meter read type: A
+----------------------------------------------------
+Day units        13,335 kWh @ 23.116 p/kWh   £3,082.52
+Night units       5,186 kWh @ 13.618 p/kWh   £706.23
+Standing charge 34 days @ 63.43 p/day      £21.57
+Climate Change Levy                         £148.35
+Net amount                                  £3,958.67
+VAT @ 20%                                   £791.73
+TOTAL DUE                                   £4,750.40"
+INV-71101,4517123685160,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-71101
+Supply point (MPAN): 4517123685160
+Billing period: 01/06/2026 to 30/06/2026
+Meter read type: A
+----------------------------------------------------
+Day units        11,198 kWh @ 23.116 p/kWh   £2,588.53
+Night units       4,355 kWh @ 13.618 p/kWh   £593.06
+Standing charge 30 days @ 63.43 p/day      £19.03
+Climate Change Levy                         £124.58
+Net amount                                  £3,325.20
+VAT @ 20%                                   £665.04
+TOTAL DUE                                   £3,990.24"
+INV-71108,4517123685160,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-71108
+Supply point (MPAN): 4517123685160
+Billing period: 01/07/2026 to 31/07/2026
+Meter read type: A
+----------------------------------------------------
+Day units        11,036 kWh @ 23.116 p/kWh   £2,551.08
+Night units       4,292 kWh @ 13.618 p/kWh   £584.48
+Standing charge 31 days @ 63.43 p/day      £19.66
+Climate Change Levy                         £122.78
+Net amount                                  £3,278.01
+VAT @ 20%                                   £655.60
+TOTAL DUE                                   £3,933.61"
+INV-71117,4517123685160,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-71117
+Supply point (MPAN): 4517123685160
+Billing period: 01/08/2026 to 31/08/2026
+Meter read type: A
+----------------------------------------------------
+Day units        11,546 kWh @ 23.116 p/kWh   £2,668.97
+Night units       4,490 kWh @ 13.618 p/kWh   £611.45
+Standing charge 31 days @ 63.43 p/day      £19.66
+Climate Change Levy                         £128.45
+Net amount                                  £3,428.53
+VAT @ 20%                                   £685.71
+TOTAL DUE                                   £4,114.24"
+INV-71120,4517123685160,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-71120
+Supply point (MPAN): 4517123685160
+Billing period: 01/09/2026 to 30/09/2026
+Meter read type: A
+----------------------------------------------------
+Day units        12,739 kWh @ 23.116 p/kWh   £2,944.75
+Night units       4,954 kWh @ 13.618 p/kWh   £674.64
+Standing charge 30 days @ 63.43 p/day      £19.03
+Climate Change Levy                         £141.72
+Net amount                                  £3,780.13
+VAT @ 20%                                   £756.03
+TOTAL DUE                                   £4,536.16"
+INV-71128,4517123685160,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-71128
+Supply point (MPAN): 4517123685160
+Billing period: 01/10/2026 to 31/10/2026
+Meter read type: A
+----------------------------------------------------
+Day units        13,947 kWh @ 23.116 p/kWh   £3,223.99
+Night units       5,424 kWh @ 13.618 p/kWh   £738.64
+Standing charge 31 days @ 63.43 p/day      £19.66
+Climate Change Levy                         £155.16
+Net amount                                  £4,137.45
+VAT @ 20%                                   £827.49
+TOTAL DUE                                   £4,964.94"
+INV-71133,4517123685160,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-71133
+Supply point (MPAN): 4517123685160
+Billing period: 01/11/2026 to 30/11/2026
+Meter read type: A
+----------------------------------------------------
+Day units        13,248 kWh @ 23.116 p/kWh   £3,062.41
+Night units       5,152 kWh @ 13.618 p/kWh   £701.60
+Standing charge 30 days @ 63.43 p/day      £19.03
+Climate Change Levy                         £147.38
+Net amount                                  £3,930.42
+VAT @ 20%                                   £786.08
+TOTAL DUE                                   £4,716.50"
+INV-71134,0537735158506,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71134
+Hello, here is your electricity bill for meter point 0537735158506 covering 01 December 2025 - 31 December 2025.
+Reading: actual reading.
+You used 15,858 kWh during the day at £0.23207 per kWh and 6,167 kWh overnight at £0.17841 per kWh.
+Daily charge: £0.9245 x 31 days.
+CCL: £176.42. VAT (20%): £997.10.
+Amount to pay: £5,982.60"
+INV-71137,0537735158506,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71137
+Hello, here is your electricity bill for meter point 0537735158506 covering 01 January 2026 - 31 January 2026.
+Reading: actual reading.
+You used 15,716 kWh during the day at £0.23207 per kWh and 6,112 kWh overnight at £0.17841 per kWh.
+Daily charge: £0.9245 x 31 days.
+CCL: £174.84. VAT (20%): £988.23.
+Amount to pay: £5,929.38"
+INV-71146,0537735158506,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71146
+Hello, here is your electricity bill for meter point 0537735158506 covering 01 February 2026 - 28 February 2026.
+Reading: actual reading.
+You used 18,259 kWh during the day at £0.23207 per kWh and 7,101 kWh overnight at £0.17841 per kWh.
+Daily charge: £0.9245 x 28 days.
+CCL: £203.13. VAT (20%): £1,146.66.
+Amount to pay: £6,879.94"
+INV-71150,0537735158506,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71150
+Hello, here is your electricity bill for meter point 0537735158506 covering 01 February 2026 - 28 February 2026.
+Reading: actual reading.
+You used 18,259 kWh during the day at £0.23207 per kWh and 7,101 kWh overnight at £0.17841 per kWh.
+Daily charge: £0.9245 x 28 days.
+CCL: £203.13. VAT (20%): £1,146.66.
+Amount to pay: £6,879.94"
+INV-71154,0537735158506,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71154
+Hello, here is your electricity bill for meter point 0537735158506 covering 01 March 2026 - 31 March 2026.
+Reading: actual reading.
+You used 14,053 kWh during the day at £0.23207 per kWh and 5,465 kWh overnight at £0.17841 per kWh.
+Daily charge: £0.9245 x 31 days.
+CCL: £156.34. VAT (20%): £884.26.
+Amount to pay: £5,305.55"
+INV-71159,0537735158506,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71159
+Hello, here is your electricity bill for meter point 0537735158506 covering 01 April 2026 - 30 April 2026.
+Reading: actual reading.
+You used 13,341 kWh during the day at £0.23207 per kWh and 5,188 kWh overnight at £0.17841 per kWh.
+Daily charge: £0.9245 x 33 days.
+CCL: £148.42. VAT (20%): £840.11.
+Amount to pay: £5,040.68"
+INV-71168,0537735158506,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71168
+Hello, here is your electricity bill for meter point 0537735158506 covering 01 May 2026 - 31 May 2026.
+Reading: actual reading.
+You used 14,805 kWh during the day at £0.23207 per kWh and 5,757 kWh overnight at £0.17841 per kWh.
+Daily charge: £0.9245 x 36 days.
+CCL: £164.70. VAT (20%): £932.18.
+Amount to pay: £5,593.06"
+INV-71169,0537735158506,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71169
+Hello, here is your electricity bill for meter point 0537735158506 covering 01 June 2026 - 30 June 2026.
+Reading: actual reading.
+You used 11,813 kWh during the day at £0.23207 per kWh and 4,594 kWh overnight at £0.17841 per kWh.
+Daily charge: £0.9245 x 30 days.
+CCL: £236.10. VAT (20%): £764.98.
+Amount to pay: £4,589.88"
+INV-71173,0537735158506,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71173
+Hello, here is your electricity bill for meter point 0537735158506 covering 01 July 2026 - 31 July 2026.
+Reading: actual reading.
+You used 11,518 kWh during the day at £0.23207 per kWh and 4,479 kWh overnight at £0.17841 per kWh.
+Daily charge: £0.9245 x 31 days.
+CCL: £128.14. VAT (20%): £725.78.
+Amount to pay: £4,354.66"
+INV-71176,0537735158506,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71176
+Hello, here is your electricity bill for meter point 0537735158506 covering 01 August 2026 - 31 August 2026.
+Reading: actual reading.
+You used 12,654 kWh during the day at £0.25803 per kWh and 4,921 kWh overnight at £0.17841 per kWh.
+Daily charge: £0.9245 x 31 days.
+CCL: £140.78. VAT (20%): £862.50.
+Amount to pay: £5,175.01"
+INV-71178,0537735158506,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71178
+Hello, here is your electricity bill for meter point 0537735158506 covering 01 September 2026 - 30 September 2026.
+Reading: actual reading.
+You used 14,483 kWh during the day at £0.23207 per kWh and 5,632 kWh overnight at £0.17841 per kWh.
+Daily charge: £0.9245 x 30 days.
+CCL: £161.12. VAT (20%): £910.95.
+Amount to pay: £5,465.68"
+INV-71187,0537735158506,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71187
+Hello, here is your electricity bill for meter point 0537735158506 covering 01 October 2026 - 31 October 2026.
+Reading: actual reading.
+You used 13,749 kWh during the day at £0.23207 per kWh and 5,347 kWh overnight at £0.17841 per kWh.
+Daily charge: £0.9245 x 31 days.
+CCL: £152.96. VAT (20%): £865.26.
+Amount to pay: £5,191.57"
+INV-71191,0537735158506,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71191
+Hello, here is your electricity bill for meter point 0537735158506 covering 01 November 2026 - 30 November 2026.
+Reading: actual reading.
+You used 14,073 kWh during the day at £0.23207 per kWh and 5,473 kWh overnight at £0.17841 per kWh.
+Daily charge: £0.9245 x 30 days.
+CCL: £156.56. VAT (20%): £885.33.
+Amount to pay: £5,311.99"
+INV-71200,9084700766177,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71200; SUPPLY=9084700766177
+FROM=2025-12-01; TO=2025-12-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=6.060 offpeak=2.357
+TARIFF: peak 21.588p offpeak 13.404p fixed 75.41p/d
+CHARGES_GBP: energy=1624.17 fixed=23.38 levy=67.42 tax=342.99 gross=2057.96"
+INV-71209,9084700766177,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71209; SUPPLY=9084700766177
+FROM=2026-01-01; TO=2026-01-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=6.615 offpeak=2.573
+TARIFF: peak 21.588p offpeak 13.404p fixed 75.41p/d
+CHARGES_GBP: energy=1772.93 fixed=23.38 levy=73.60 tax=373.98 gross=2243.89"
+INV-71216,9084700766177,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71216; SUPPLY=9084700766177
+FROM=2026-02-01; TO=2026-02-28; DAYS=28; READ=ACT
+CONSUMPTION_MWH: peak=6.086 offpeak=2.367
+TARIFF: peak 21.588p offpeak 13.404p fixed 75.41p/d
+CHARGES_GBP: energy=1631.12 fixed=21.11 levy=67.71 tax=343.99 gross=2063.93"
+INV-71225,9084700766177,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71225; SUPPLY=9084700766177
+FROM=2026-03-01; TO=2026-03-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=4.670 offpeak=1.816
+TARIFF: peak 21.588p offpeak 13.404p fixed 75.41p/d
+CHARGES_GBP: energy=1251.58 fixed=23.38 levy=51.95 tax=265.38 gross=1592.29"
+INV-71233,9084700766177,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71233; SUPPLY=9084700766177
+FROM=2026-04-01; TO=2026-04-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=5.301 offpeak=2.061
+TARIFF: peak 21.588p offpeak 13.404p fixed 75.41p/d
+CHARGES_GBP: energy=1420.64 fixed=22.62 levy=58.97 tax=300.45 gross=1802.68"
+INV-71241,9084700766177,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71241; SUPPLY=9084700766177
+FROM=2026-05-01; TO=2026-05-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=5.471 offpeak=2.127
+TARIFF: peak 21.588p offpeak 13.404p fixed 75.41p/d
+CHARGES_GBP: energy=1466.18 fixed=23.38 levy=60.86 tax=310.08 gross=1860.50"
+INV-71247,9084700766177,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71247; SUPPLY=9084700766177
+FROM=2026-06-01; TO=2026-06-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=4.476 offpeak=1.741
+TARIFF: peak 21.588p offpeak 13.404p fixed 75.41p/d
+CHARGES_GBP: energy=1199.64 fixed=22.62 levy=49.80 tax=254.41 gross=1526.47"
+INV-71253,9084700766177,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71253; SUPPLY=9084700766177
+FROM=2026-07-01; TO=2026-07-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=4.502 offpeak=1.751
+TARIFF: peak 21.588p offpeak 13.404p fixed 75.41p/d
+CHARGES_GBP: energy=1206.60 fixed=23.38 levy=50.09 tax=256.01 gross=1536.08"
+INV-71261,9084700766177,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71261; SUPPLY=9084700766177
+FROM=2026-08-01; TO=2026-08-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=4.983 offpeak=1.938
+TARIFF: peak 21.588p offpeak 13.404p fixed 75.41p/d
+CHARGES_GBP: energy=1335.50 fixed=23.38 levy=55.44 tax=282.86 gross=1697.18"
+INV-71263,9084700766177,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71263; SUPPLY=9084700766177
+FROM=2026-09-01; TO=2026-09-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=4.637 offpeak=1.803
+TARIFF: peak 21.588p offpeak 13.404p fixed 75.41p/d
+CHARGES_GBP: energy=1242.71 fixed=22.62 levy=51.58 tax=263.38 gross=1580.29"
+INV-71269,9084700766177,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71269; SUPPLY=9084700766177
+FROM=2026-10-01; TO=2026-10-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=5.007 offpeak=1.947
+TARIFF: peak 21.588p offpeak 13.404p fixed 75.41p/d
+CHARGES_GBP: energy=1341.89 fixed=23.38 levy=55.70 tax=284.19 gross=1705.16"
+INV-71278,9084700766177,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71278; SUPPLY=9084700766177
+FROM=2026-11-01; TO=2026-11-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=5.393 offpeak=2.097
+TARIFF: peak 21.588p offpeak 13.404p fixed 75.41p/d
+CHARGES_GBP: energy=1445.32 fixed=22.62 levy=59.99 tax=305.59 gross=1833.52"
+INV-71280,8516560494519,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-71280
+Supply point (MPAN): 8516560494519
+Billing period: 01/12/2025 to 31/12/2025
+Meter read type: A
+----------------------------------------------------
+Day units        17,073 kWh @ 25.059 p/kWh   £4,278.32
+Night units       6,640 kWh @ 13.774 p/kWh   £914.59
+Standing charge 31 days @ 69.11 p/day      £21.42
+Climate Change Levy                         £189.94
+Net amount                                  £5,404.28
+VAT @ 20%                                   £1,080.86
+TOTAL DUE                                   £6,485.14"
+INV-71287,8516560494519,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-71287
+Supply point (MPAN): 8516560494519
+Billing period: 01/01/2026 to 31/01/2026
+Meter read type: A
+----------------------------------------------------
+Day units        18,525 kWh @ 25.059 p/kWh   £4,642.18
+Night units       7,204 kWh @ 13.774 p/kWh   £992.28
+Standing charge 31 days @ 69.11 p/day      £21.42
+Climate Change Levy                         £206.09
+Net amount                                  £5,861.97
+VAT @ 20%                                   £1,172.39
+TOTAL DUE                                   £7,034.36"
+INV-71296,8516560494519,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-71296
+Supply point (MPAN): 8516560494519
+Billing period: 01/02/2026 to 28/02/2026
+Meter read type: A
+----------------------------------------------------
+Day units        18,816 kWh @ 25.059 p/kWh   £4,715.10
+Night units       7,317 kWh @ 13.774 p/kWh   £1,007.84
+Standing charge 28 days @ 69.11 p/day      £19.35
+Climate Change Levy                         £209.33
+Net amount                                  £5,951.63
+VAT @ 20%                                   £1,190.33
+TOTAL DUE                                   £7,141.96"
+INV-71301,8516560494519,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-71301
+Supply point (MPAN): 8516560494519
+Billing period: 01/03/2026 to 31/03/2026
+Meter read type: A
+----------------------------------------------------
+Day units        12,746 kWh @ 25.059 p/kWh   £3,194.02
+Night units       4,957 kWh @ 13.774 p/kWh   £682.78
+Standing charge 31 days @ 69.11 p/day      £21.42
+Climate Change Levy                         £141.80
+Net amount                                  £4,040.02
+VAT @ 20%                                   £808.00
+TOTAL DUE                                   £4,848.02"
+INV-71306,8516560494519,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-71306
+Supply point (MPAN): 8516560494519
+Billing period: 01/04/2026 to 30/04/2026
+Meter read type: A
+----------------------------------------------------
+Day units        12,754 kWh @ 25.059 p/kWh   £3,196.02
+Night units       4,960 kWh @ 13.774 p/kWh   £683.19
+Standing charge 30 days @ 69.11 p/day      £20.73
+Climate Change Levy                         £141.89
+Net amount                                  £4,041.84
+VAT @ 20%                                   £808.37
+TOTAL DUE                                   £4,850.21"
+INV-71309,8516560494519,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-71309
+Supply point (MPAN): 8516560494519
+Billing period: 01/05/2026 to 31/05/2026
+Meter read type: A
+----------------------------------------------------
+Day units        15,268 kWh @ 25.059 p/kWh   £3,826.01
+Night units       5,937 kWh @ 13.774 p/kWh   £817.76
+Standing charge 31 days @ 69.11 p/day      £21.42
+Climate Change Levy                         £169.85
+Net amount                                  £4,835.04
+VAT @ 20%                                   £967.01
+TOTAL DUE                                   £5,802.05"
+INV-71316,8516560494519,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-71316
+Supply point (MPAN): 8516560494519
+Billing period: 01/06/2026 to 30/06/2026
+Meter read type: A
+----------------------------------------------------
+Day units        13,610 kWh @ 25.059 p/kWh   £3,410.53
+Night units       5,293 kWh @ 13.774 p/kWh   £729.06
+Standing charge 30 days @ 69.11 p/day      £20.73
+Climate Change Levy                         £151.41
+Net amount                                  £4,311.73
+VAT @ 20%                                   £862.35
+TOTAL DUE                                   £5,174.08"
+INV-71317,8516560494519,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-71317
+Supply point (MPAN): 8516560494519
+Billing period: 01/07/2026 to 31/07/2026
+Meter read type: A
+----------------------------------------------------
+Day units        11,582 kWh @ 25.059 p/kWh   £2,902.33
+Night units       4,504 kWh @ 13.774 p/kWh   £620.38
+Standing charge 31 days @ 69.11 p/day      £21.42
+Climate Change Levy                         £128.85
+Net amount                                  £3,672.98
+VAT @ 20%                                   £734.60
+TOTAL DUE                                   £4,407.58"
+INV-71324,8516560494519,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-71324
+Supply point (MPAN): 8516560494519
+Billing period: 01/08/2026 to 31/08/2026
+Meter read type: A
+----------------------------------------------------
+Day units        11,638 kWh @ 25.059 p/kWh   £2,916.37
+Night units       4,526 kWh @ 13.774 p/kWh   £623.41
+Standing charge 31 days @ 69.11 p/day      £21.42
+Climate Change Levy                         £129.47
+Net amount                                  £3,690.67
+VAT @ 20%                                   £738.13
+TOTAL DUE                                   £4,428.80"
+INV-71330,8516560494519,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-71330
+Supply point (MPAN): 8516560494519
+Billing period: 01/09/2026 to 30/09/2026
+Meter read type: A
+----------------------------------------------------
+Day units        13,855 kWh @ 25.059 p/kWh   £3,471.92
+Night units       5,388 kWh @ 13.774 p/kWh   £742.14
+Standing charge 30 days @ 69.11 p/day      £20.73
+Climate Change Levy                         £154.14
+Net amount                                  £4,388.94
+VAT @ 20%                                   £877.79
+TOTAL DUE                                   £5,266.73"
+INV-71332,8516560494519,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-71332
+Supply point (MPAN): 8516560494519
+Billing period: 01/10/2026 to 31/10/2026
+Meter read type: A
+----------------------------------------------------
+Day units        13,550 kWh @ 25.059 p/kWh   £3,395.49
+Night units       5,270 kWh @ 13.774 p/kWh   £725.89
+Standing charge 31 days @ 69.11 p/day      £21.42
+Climate Change Levy                         £150.75
+Net amount                                  £4,293.55
+VAT @ 20%                                   £858.71
+TOTAL DUE                                   £5,152.26"
+INV-71333,8516560494519,Northgrid Energy,"NORTHGRID ENERGY - Business Electricity Invoice
+Invoice number: INV-71333
+Supply point (MPAN): 8516560494519
+Billing period: 01/11/2026 to 30/11/2026
+Meter read type: A
+----------------------------------------------------
+Day units        15,160 kWh @ 25.059 p/kWh   £3,798.94
+Night units       5,896 kWh @ 13.774 p/kWh   £812.12
+Standing charge 30 days @ 69.11 p/day      £20.73
+Climate Change Levy                         £312.47
+Net amount                                  £4,944.26
+VAT @ 20%                                   £988.85
+TOTAL DUE                                   £5,933.11"
+INV-71334,1476797643815,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71334
+Hello, here is your electricity bill for meter point 1476797643815 covering 01 December 2025 - 31 December 2025.
+Reading: actual reading.
+You used 12,822 kWh during the day at £0.27553 per kWh and 4,986 kWh overnight at £0.14416 per kWh.
+Daily charge: £0.7892 x 31 days.
+CCL: £142.64. VAT (20%): £883.75.
+Amount to pay: £5,302.49"
+INV-71338,1476797643815,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71338
+Hello, here is your electricity bill for meter point 1476797643815 covering 01 January 2026 - 31 January 2026.
+Reading: actual reading.
+You used 11,186 kWh during the day at £0.24439 per kWh and 4,350 kWh overnight at £0.14416 per kWh.
+Daily charge: £0.7892 x 31 days.
+CCL: £124.44. VAT (20%): £701.95.
+Amount to pay: £4,211.70"
+INV-71343,1476797643815,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71343
+Hello, here is your electricity bill for meter point 1476797643815 covering 01 February 2026 - 28 February 2026.
+Reading: actual reading.
+You used 13,071 kWh during the day at £0.24439 per kWh and 5,083 kWh overnight at £0.14416 per kWh.
+Daily charge: £0.7892 x 28 days.
+CCL: £145.41. VAT (20%): £818.94.
+Amount to pay: £4,913.64"
+INV-71346,1476797643815,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71346
+Hello, here is your electricity bill for meter point 1476797643815 covering 01 March 2026 - 31 March 2026.
+Reading: actual reading.
+You used 9,585 kWh during the day at £0.28585 per kWh and 3,727 kWh overnight at £0.14416 per kWh.
+Daily charge: £0.7892 x 31 days.
+CCL: £106.63. VAT (20%): £681.65.
+Amount to pay: £4,089.91"
+INV-71350,1476797643815,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71350
+Hello, here is your electricity bill for meter point 1476797643815 covering 01 April 2026 - 30 April 2026.
+Reading: actual reading.
+You used 9,190 kWh during the day at £0.24439 per kWh and 3,574 kWh overnight at £0.14416 per kWh.
+Daily charge: £0.7892 x 30 days.
+CCL: £102.24. VAT (20%): £577.42.
+Amount to pay: £3,464.51"
+INV-71356,1476797643815,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71356
+Hello, here is your electricity bill for meter point 1476797643815 covering 01 May 2026 - 31 May 2026.
+Reading: actual reading.
+You used 9,927 kWh during the day at £0.24439 per kWh and 3,860 kWh overnight at £0.14416 per kWh.
+Daily charge: £0.7892 x 31 days.
+CCL: £110.43. VAT (20%): £623.48.
+Amount to pay: £3,740.90"
+INV-71357,1476797643815,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71357
+Hello, here is your electricity bill for meter point 1476797643815 covering 01 June 2026 - 30 June 2026.
+Reading: actual reading.
+You used 8,169 kWh during the day at £0.24439 per kWh and 3,177 kWh overnight at £0.14416 per kWh.
+Daily charge: £0.7892 x 30 days.
+CCL: £90.88. VAT (20%): £513.80.
+Amount to pay: £3,082.78"
+INV-71359,1476797643815,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71359
+Hello, here is your electricity bill for meter point 1476797643815 covering 01 July 2026 - 31 July 2026.
+Reading: actual reading.
+You used 8,819 kWh during the day at £0.24439 per kWh and 3,430 kWh overnight at £0.14416 per kWh.
+Daily charge: £0.7892 x 31 days.
+CCL: £98.11. VAT (20%): £554.46.
+Amount to pay: £3,326.78"
+INV-71366,1476797643815,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71366
+Hello, here is your electricity bill for meter point 1476797643815 covering 01 August 2026 - 31 August 2026.
+Reading: actual reading.
+You used 9,580 kWh during the day at £0.24439 per kWh and 3,726 kWh overnight at £0.14416 per kWh.
+Daily charge: £0.7892 x 31 days.
+CCL: £106.58. VAT (20%): £601.89.
+Amount to pay: £3,611.34"
+INV-71368,1476797643815,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71368
+Hello, here is your electricity bill for meter point 1476797643815 covering 01 September 2026 - 30 September 2026.
+Reading: actual reading.
+You used 10,342 kWh during the day at £0.24439 per kWh and 4,022 kWh overnight at £0.14416 per kWh.
+Daily charge: £0.7892 x 30 days.
+CCL: £115.06. VAT (20%): £649.21.
+Amount to pay: £3,895.24"
+INV-71371,1476797643815,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71371
+Hello, here is your electricity bill for meter point 1476797643815 covering 01 October 2026 - 31 October 2026.
+Reading: actual reading.
+You used 9,737 kWh during the day at £0.24439 per kWh and 3,787 kWh overnight at £0.14416 per kWh.
+Daily charge: £0.7892 x 31 days.
+CCL: £108.33. VAT (20%): £611.67.
+Amount to pay: £3,670.03"
+INV-71377,1476797643815,Brightwatt Supply,"Brightwatt Supply  |  Your bill ref INV-71377
+Hello, here is your electricity bill for meter point 1476797643815 covering 01 November 2026 - 30 November 2026.
+Reading: actual reading.
+You used 10,524 kWh during the day at £0.24439 per kWh and 4,093 kWh overnight at £0.14416 per kWh.
+Daily charge: £0.7892 x 30 days.
+CCL: £117.08. VAT (20%): £660.55.
+Amount to pay: £3,963.32"
+INV-71383,1613696816453,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71383; SUPPLY=1613696816453
+FROM=2025-12-01; TO=2025-12-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=7.056 offpeak=2.744
+TARIFF: peak 23.665p offpeak 13.841p fixed 70.52p/d
+CHARGES_GBP: energy=2049.60 fixed=21.86 levy=78.50 tax=429.99 gross=2579.95"
+INV-71386,1613696816453,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71386; SUPPLY=1613696816453
+FROM=2026-01-01; TO=2026-01-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=6.832 offpeak=2.657
+TARIFF: peak 23.665p offpeak 13.841p fixed 70.52p/d
+CHARGES_GBP: energy=1984.55 fixed=21.86 levy=76.01 tax=416.48 gross=2498.90"
+INV-71389,1613696816453,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71389; SUPPLY=1613696816453
+FROM=2026-02-01; TO=2026-02-28; DAYS=34; READ=ACT
+CONSUMPTION_MWH: peak=6.671 offpeak=2.594
+TARIFF: peak 23.665p offpeak 13.841p fixed 70.52p/d
+CHARGES_GBP: energy=1937.73 fixed=23.98 levy=74.21 tax=407.18 gross=2443.10"
+INV-71391,1613696816453,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71391; SUPPLY=1613696816453
+FROM=2026-03-01; TO=2026-03-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=5.749 offpeak=2.236
+TARIFF: peak 23.665p offpeak 13.841p fixed 70.52p/d
+CHARGES_GBP: energy=1669.99 fixed=21.86 levy=63.96 tax=351.16 gross=2106.97"
+INV-71399,1613696816453,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71399; SUPPLY=1613696816453
+FROM=2026-04-01; TO=2026-04-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=5.270 offpeak=2.049
+TARIFF: peak 23.665p offpeak 13.841p fixed 70.52p/d
+CHARGES_GBP: energy=1530.75 fixed=21.16 levy=58.63 tax=322.11 gross=1932.65"
+INV-71407,1613696816453,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71407; SUPPLY=1613696816453
+FROM=2026-05-01; TO=2026-05-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=5.593 offpeak=2.175
+TARIFF: peak 23.665p offpeak 13.841p fixed 70.52p/d
+CHARGES_GBP: energy=1624.63 fixed=21.86 levy=62.22 tax=341.74 gross=2050.45"
+INV-71413,1613696816453,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71413; SUPPLY=1613696816453
+FROM=2026-06-01; TO=2026-06-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=5.254 offpeak=2.043
+TARIFF: peak 23.665p offpeak 13.841p fixed 70.52p/d
+CHARGES_GBP: energy=1526.13 fixed=21.16 levy=58.45 tax=321.15 gross=1926.89"
+INV-71416,1613696816453,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71416; SUPPLY=1613696816453
+FROM=2026-07-01; TO=2026-07-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=5.440 offpeak=2.115
+TARIFF: peak 23.665p offpeak 13.841p fixed 70.52p/d
+CHARGES_GBP: energy=1580.11 fixed=21.86 levy=60.52 tax=332.50 gross=1994.99"
+INV-71421,1613696816453,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71421; SUPPLY=1613696816453
+FROM=2026-08-01; TO=2026-08-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=5.009 offpeak=1.948
+TARIFF: peak 23.665p offpeak 13.841p fixed 70.52p/d
+CHARGES_GBP: energy=1455.00 fixed=21.86 levy=55.73 tax=306.52 gross=1839.11"
+INV-71427,1613696816453,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71427; SUPPLY=1613696816453
+FROM=2026-09-01; TO=2026-09-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=5.967 offpeak=2.321
+TARIFF: peak 23.665p offpeak 13.841p fixed 70.52p/d
+CHARGES_GBP: energy=1733.34 fixed=21.16 levy=66.39 tax=364.18 gross=2185.07"
+INV-71435,1613696816453,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71435; SUPPLY=1613696816453
+FROM=2026-10-01; TO=2026-10-31; DAYS=31; READ=ACT
+CONSUMPTION_MWH: peak=5.642 offpeak=2.194
+TARIFF: peak 23.665p offpeak 13.841p fixed 70.52p/d
+CHARGES_GBP: energy=1638.85 fixed=21.86 levy=62.77 tax=344.70 gross=2068.18"
+INV-71440,1613696816453,Corewell Power,"COREWELL POWER LTD :: STATEMENT
+DOC#=INV-71440; SUPPLY=1613696816453
+FROM=2026-11-01; TO=2026-11-30; DAYS=30; READ=ACT
+CONSUMPTION_MWH: peak=5.113 offpeak=1.988
+TARIFF: peak 23.665p offpeak 13.841p fixed 70.52p/d
+CHARGES_GBP: energy=1485.15 fixed=21.16 levy=56.88 tax=312.64 gross=1875.83"

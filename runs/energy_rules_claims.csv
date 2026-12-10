@@ -1,0 +1,129 @@
+invoice_id,site,status,error_type,overcharge_gbp,why,mpan,period_start
+INV-70013,Birmingham store,flagged,ccl_rate,123.84,"billed £4,976.50, expected £4,852.66: levy £260.95 vs £157.75 at the statutory rate. Causes: ccl £123.84",1043321819600,2026-02-01
+INV-70061,Coventry store,flagged,wrong_rate,265.29,"billed £3,319.63, expected £3,054.34: day rate 25.890p vs contract 23.160p. Causes: rate £265.29",2553419283276,2026-01-01
+INV-70082,Coventry store,flagged,standing_days,6.67,"billed £2,411.34, expected £2,404.67: 37.0 days at 79.41p vs 30 days at 79.41p. Causes: standing £6.67",2553419283276,2026-04-01
+INV-70088,Coventry store,flagged,standing_days,9.53,"billed £2,569.92, expected £2,560.39: 40.0 days at 79.41p vs 30 days at 79.41p. Causes: standing £9.53",2553419283276,2026-06-01
+INV-70113,Coventry store,flagged,standing_days,6.67,"billed £2,686.20, expected £2,679.53: 37.0 days at 79.41p vs 30 days at 79.41p. Causes: standing £6.67",2553419283276,2026-11-01
+INV-70114,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70116,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70121,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70123,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70125,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70128,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70137,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70144,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70148,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70154,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70156,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70165,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70195,Leicester store,flagged,duplicate,3963.46,same supply point and period already billed on INV-70192,3930103105183,2026-06-01
+INV-70208,Leicester store,flagged,estimated_read,1568.88,"billed £6,052.26, expected £4,483.38: billed 22,986 kWh vs metered 17,001 kWh (estimated read). Causes: volume £1,568.87",3930103105183,2026-08-01
+INV-70241,Nottingham store,flagged,estimated_read,798.84,"billed £5,600.74, expected £4,801.90: billed 22,197 kWh vs metered 19,021 kWh (estimated read). Causes: volume £798.84",6026064746872,2026-03-01
+INV-70254,Nottingham store,flagged,wrong_rate,315.54,"billed £4,873.96, expected £4,558.42: day rate 24.542p vs contract 22.519p. Causes: rate £315.54",6026064746872,2026-05-01
+INV-70280,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70285,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70294,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70295,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70300,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70303,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70311,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70312,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70315,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70324,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70330,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70331,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70335,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70342,Stoke store,flagged,ccl_rate,166.23,"billed £6,430.30, expected £6,264.07: levy £307.39 vs £168.87 at the statutory rate. Causes: ccl £166.22",1586923226025,2025-12-01
+INV-70382,Stoke store,flagged,wrong_rate,673.87,"billed £5,270.53, expected £4,596.66: day rate 32.309p vs contract 27.259p. Causes: rate £673.87",1586923226025,2026-07-01
+INV-70421,Walsall store,flagged,duplicate,5075.0,same supply point and period already billed on INV-70418,4060883561595,2026-01-01
+INV-70463,Walsall store,flagged,wrong_rate,590.62,"billed £4,332.28, expected £3,741.66: day rate 31.518p vs contract 26.307p. Causes: rate £590.61",4060883561595,2026-10-01
+INV-70476,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70484,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70493,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70501,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70509,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70514,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70518,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70523,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70525,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70528,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70537,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70544,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70566,Worcester store,flagged,standing_days,7.03,"billed £4,347.96, expected £4,340.93: 40.0 days at 58.65p vs 30 days at 58.65p. Causes: standing £7.04",9096705466889,2026-04-01
+INV-70593,Worcester store,flagged,estimated_read,556.25,"billed £4,170.52, expected £3,614.27: billed 13,603 kWh vs metered 11,779 kWh (estimated read). Causes: volume £556.25",9096705466889,2026-08-01
+INV-70659,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70664,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70668,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70676,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70684,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70685,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70689,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70697,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70706,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70711,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70715,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70718,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70777,Tamworth store,flagged,wrong_rate,532.37,"billed £6,386.62, expected £5,854.25: day rate 28.328p vs contract 25.416p. Causes: rate £532.37",4990913341232,2025-12-01
+INV-70826,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70835,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70837,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70846,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70854,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70860,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70868,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70872,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70880,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70881,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70885,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70886,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70888,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-70895,Rugby store,flagged,estimated_read,1769.25,"billed £6,953.09, expected £5,183.84: billed 27,932 kWh vs metered 20,796 kWh (estimated read). Causes: volume £1,769.24",7127484677378,2025-12-01
+INV-70958,Rugby store,flagged,wrong_rate,481.31,"billed £4,952.17, expected £4,470.86: day rate 25.265p vs contract 22.157p. Causes: rate £481.30",7127484677378,2026-11-01
+INV-70977,Kidderminster store,flagged,wrong_rate,299.4,"billed £4,617.08, expected £4,317.68: day rate 28.278p vs contract 25.986p. Causes: rate £299.41",1718702621745,2026-02-01
+INV-71003,Kidderminster store,flagged,estimated_read,1100.07,"billed £4,108.82, expected £3,008.75: billed 14,381 kWh vs metered 10,514 kWh (estimated read). Causes: volume £1,100.08",1718702621745,2026-09-01
+INV-71017,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71024,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71025,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71030,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71036,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71041,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71044,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71045,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71051,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71058,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71067,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71070,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71078,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71099,Hereford store,flagged,standing_days,2.29,"billed £4,750.40, expected £4,748.11: 34.0 days at 63.43p vs 31 days at 63.43p. Causes: standing £2.28",4517123685160,2026-05-01
+INV-71150,Shrewsbury store,flagged,duplicate,6879.94,same supply point and period already billed on INV-71146,0537735158506,2026-02-01
+INV-71159,Shrewsbury store,flagged,standing_days,3.32,"billed £5,040.68, expected £5,037.36: 33.0 days at 92.45p vs 30 days at 92.45p. Causes: standing £3.33",0537735158506,2026-04-01
+INV-71168,Shrewsbury store,flagged,standing_days,5.55,"billed £5,593.06, expected £5,587.51: 36.0 days at 92.45p vs 31 days at 92.45p. Causes: standing £5.55",0537735158506,2026-05-01
+INV-71169,Shrewsbury store,flagged,ccl_rate,125.62,"billed £4,589.88, expected £4,464.26: levy £236.10 vs £131.42 at the statutory rate. Causes: ccl £125.62",0537735158506,2026-06-01
+INV-71176,Shrewsbury store,flagged,wrong_rate,394.2,"billed £5,175.01, expected £4,780.81: day rate 25.803p vs contract 23.207p. Causes: rate £394.20",0537735158506,2026-08-01
+INV-71200,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71209,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71216,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71225,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71233,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71241,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71247,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71253,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71261,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71263,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71269,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71278,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71333,Sutton Coldfield store,flagged,ccl_rate,172.57,"billed £5,933.11, expected £5,760.54: levy £312.47 vs £168.66 at the statutory rate. Causes: ccl £172.57",8516560494519,2026-11-01
+INV-71334,Bromsgrove store,flagged,wrong_rate,479.14,"billed £5,302.49, expected £4,823.35: day rate 27.553p vs contract 24.439p. Causes: rate £479.13",1476797643815,2025-12-01
+INV-71346,Bromsgrove store,flagged,wrong_rate,476.88,"billed £4,089.91, expected £3,613.03: day rate 28.585p vs contract 24.439p. Causes: rate £476.87",1476797643815,2026-03-01
+INV-71383,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71386,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71389,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71391,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71399,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71407,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71413,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71416,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71421,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71427,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71435,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
+INV-71440,,review,unreadable,0.0,ValueError: unknown invoice layout: no rules written for this supplier,,
