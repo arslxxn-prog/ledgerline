@@ -75,6 +75,14 @@ python -m ledgerline.energy.run --extractor llm --limit 30   # cheap smoke test
 python -m ledgerline.energy.run --extractor llm
 ```
 
+## Learning notebooks: building energy data
+
+Notebooks that build up the building-energy side of the domain (HVAC, BMS, metering) on real data.
+
+- [`notebooks/01_reading_building_energy.ipynb`](notebooks/01_reading_building_energy.ipynb): a year of hourly electricity for two London offices. Checks data quality (one meter flatlined for a whole summer and is excluded), reads the schedule from a heat map, measures baseload and the night-to-day ratio, and sizes the out-of-hours opportunity against a peer building.
+
+Data: [Building Data Genome Project 2](https://github.com/buds-lab/building-data-genome-project-2), Miller et al. 2020, CC BY-SA 4.0 (the two-building extract in `data/bdg2/` is shared under the same licence). Run with `pip install notebook matplotlib`, then `jupyter notebook notebooks/`.
+
 ## Run it
 
 ```bash

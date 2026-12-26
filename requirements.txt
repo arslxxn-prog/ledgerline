@@ -4,3 +4,5 @@ pydantic>=2.6
 anthropic>=0.40
 pytest>=8
 streamlit>=1.40
+matplotlib>=3.8
+notebook>=7
